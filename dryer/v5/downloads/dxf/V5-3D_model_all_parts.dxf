@@ -5,11 +5,11 @@ HEADER
   9
 $ACADVER
   1
-AC1032
+AC1027
   9
 $ACADMAINTVER
- 90
-4
+ 70
+105
   9
 $DWGCODEPAGE
   3
@@ -33,19 +33,19 @@ $INSBASE
   9
 $EXTMIN
  10
-1e+20
+-5.0
  20
-1e+20
+-196.9615506024416
  30
-1e+20
+-8.0
   9
 $EXTMAX
  10
--1e+20
+1422.0
  20
--1e+20
+435.0
  30
--1e+20
+960.0
   9
 $LIMMIN
  10
@@ -493,7 +493,7 @@ $SKPOLY
   9
 $TDCREATE
  40
-2461389.196701389
+2461389.532604167
   9
 $TDUCREATE
  40
@@ -501,7 +501,7 @@ $TDUCREATE
   9
 $TDUPDATE
  40
-2461389.196701389
+2461389.532604167
   9
 $TDUUPDATE
  40
@@ -905,7 +905,7 @@ $JOINSTYLE
   9
 $LWDISPLAY
 290
-0
+1
   9
 $INSUNITS
  70
@@ -937,7 +937,7 @@ $FINGERPRINTGUID
   9
 $VERSIONGUID
   2
-{D54DC4B6-B41D-4734-B267-D2C99CA92DE0}
+{059ECDAD-86FB-440C-A6E3-F4CD3C91D97C}
   9
 $EXTNAMES
 290
@@ -1573,7 +1573,7 @@ AcDbLayerTableRecord
   6
 Continuous
 370
--3
+25
 390
 13
 347
@@ -1599,7 +1599,7 @@ Continuous
 290
 0
 370
--3
+25
 390
 13
 347
@@ -1623,7 +1623,7 @@ AcDbLayerTableRecord
   6
 Continuous
 370
--3
+25
 390
 13
 347
@@ -1647,7 +1647,7 @@ AcDbLayerTableRecord
   6
 Continuous
 370
--3
+25
 390
 13
 347
@@ -1671,7 +1671,7 @@ AcDbLayerTableRecord
   6
 Continuous
 370
--3
+25
 390
 13
 347
@@ -1695,7 +1695,7 @@ AcDbLayerTableRecord
   6
 Continuous
 370
--3
+25
 390
 13
 347
@@ -1719,7 +1719,7 @@ AcDbLayerTableRecord
   6
 Continuous
 370
--3
+25
 390
 13
 347
@@ -1743,7 +1743,7 @@ AcDbLayerTableRecord
   6
 Continuous
 370
--3
+25
 390
 13
 347
@@ -1763,11 +1763,11 @@ AcDbLayerTableRecord
  70
 0
  62
-250
+6
   6
 Continuous
 370
--3
+25
 390
 13
 347
@@ -1791,7 +1791,7 @@ AcDbLayerTableRecord
   6
 Continuous
 370
--3
+25
 390
 13
 347
@@ -1815,7 +1815,7 @@ AcDbLayerTableRecord
   6
 Continuous
 370
--3
+25
 390
 13
 347
@@ -1839,7 +1839,7 @@ AcDbLayerTableRecord
   6
 Continuous
 370
--3
+25
 390
 13
 347
@@ -1863,7 +1863,7 @@ AcDbLayerTableRecord
   6
 Continuous
 370
--3
+25
 390
 13
 347
@@ -1883,11 +1883,11 @@ AcDbLayerTableRecord
  70
 0
  62
-170
+5
   6
 Continuous
 370
--3
+25
 390
 13
 347
@@ -1907,11 +1907,11 @@ AcDbLayerTableRecord
  70
 0
  62
-200
+6
   6
 Continuous
 370
--3
+25
 390
 13
 347
@@ -1935,7 +1935,7 @@ AcDbLayerTableRecord
   6
 Continuous
 370
--3
+25
 390
 13
 347
@@ -1959,7 +1959,7 @@ AcDbLayerTableRecord
   6
 Continuous
 370
--3
+25
 390
 13
 347
@@ -1979,11 +1979,11 @@ AcDbLayerTableRecord
  70
 0
  62
-210
+6
   6
 Continuous
 370
--3
+25
 390
 13
 347
@@ -2003,11 +2003,11 @@ AcDbLayerTableRecord
  70
 0
  62
-150
+4
   6
 Continuous
 370
--3
+25
 390
 13
 347
@@ -273449,7 +273449,7 @@ DictionaryVariables
 280
 0
   1
-1.4.5 @ 2026-12-14T03:43:15.769899+00:00
+1.4.5 @ 2026-12-14T11:46:57.135066+00:00
   0
 ENDSEC
   0

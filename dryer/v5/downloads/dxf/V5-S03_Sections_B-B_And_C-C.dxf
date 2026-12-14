@@ -5,11 +5,11 @@ HEADER
   9
 $ACADVER
   1
-AC1032
+AC1027
   9
 $ACADMAINTVER
- 90
-4
+ 70
+105
   9
 $DWGCODEPAGE
   3
@@ -33,19 +33,19 @@ $INSBASE
   9
 $EXTMIN
  10
-1e+20
+0.0
  20
-1e+20
+0.0
  30
-1e+20
+0.0
   9
 $EXTMAX
  10
--1e+20
+2100.0
  20
--1e+20
+1485.0
  30
--1e+20
+0.0
   9
 $LIMMIN
  10
@@ -493,7 +493,7 @@ $SKPOLY
   9
 $TDCREATE
  40
-2461389.196689815
+2461389.532604167
   9
 $TDUCREATE
  40
@@ -501,7 +501,7 @@ $TDUCREATE
   9
 $TDUPDATE
  40
-2461389.196689815
+2461389.532604167
   9
 $TDUUPDATE
  40
@@ -553,7 +553,7 @@ $SPLINESEGS
   9
 $HANDSEED
   5
-3FB
+40F
   9
 $SURFTAB1
  70
@@ -905,7 +905,7 @@ $JOINSTYLE
   9
 $LWDISPLAY
 290
-0
+1
   9
 $INSUNITS
  70
@@ -937,7 +937,7 @@ $FINGERPRINTGUID
   9
 $VERSIONGUID
   2
-{D758568F-A83D-4498-A0CE-BD7239819B99}
+{A7CB4768-D1AC-4CDC-A212-33726E58F254}
   9
 $EXTNAMES
 290
@@ -2289,7 +2289,7 @@ AcDbLayerTableRecord
   6
 Continuous
 370
--3
+25
 390
 13
 347
@@ -2315,7 +2315,7 @@ Continuous
 290
 0
 370
--3
+25
 390
 13
 347
@@ -2455,7 +2455,7 @@ G-vision
  70
 0
  62
-140
+4
   6
 Continuous
 370
@@ -2479,7 +2479,7 @@ G-ai
  70
 0
  62
-200
+6
   6
 Continuous
 370
@@ -2527,7 +2527,7 @@ G-chamber
  70
 0
  62
-90
+3
   6
 Continuous
 370
@@ -2551,7 +2551,7 @@ G-air
  70
 0
  62
-160
+5
   6
 Continuous
 370
@@ -2575,7 +2575,7 @@ G-belts
  70
 0
  62
-210
+6
   6
 Continuous
 370
@@ -2599,7 +2599,7 @@ G-control
  70
 0
  62
-120
+3
   6
 Continuous
 370
@@ -2623,7 +2623,7 @@ G-pcm
  70
 0
  62
-60
+2
   6
 Continuous
 370
@@ -2651,7 +2651,7 @@ HATCH
   6
 Continuous
 370
-13
+25
 390
 13
 347
@@ -2671,7 +2671,7 @@ G-gel
  70
 0
  62
-180
+5
   6
 Continuous
 370
@@ -2695,7 +2695,7 @@ G-comb
  70
 0
  62
-20
+1
   6
 Continuous
 370
@@ -2723,7 +2723,7 @@ DIM
   6
 Continuous
 370
-18
+25
 390
 13
 347
@@ -2747,7 +2747,7 @@ THIN
   6
 Continuous
 370
-18
+25
 390
 13
 347
@@ -2819,7 +2819,7 @@ CEN
   6
 Continuous
 370
-18
+25
 390
 13
 347
@@ -56525,7 +56525,7 @@ DictionaryVariables
 280
 0
   1
-1.4.5 @ 2026-12-14T03:43:14.679631+00:00
+1.4.5 @ 2026-12-14T11:46:57.728028+00:00
   0
 ENDSEC
   0
