@@ -1,5 +1,8 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Barlow+Condensed:wght@600&display=swap" rel="stylesheet"><link rel="stylesheet" href="/assets/site.css"><title>Version 5, hybrid solar dryer</title>
+<script type="module" src="https://unpkg.com/@google/model-viewer@3.5.0/dist/model-viewer.min.js"></script>
 <style>
+model-viewer{width:100%;height:clamp(300px,55vw,520px);background:var(--card);border:1px solid var(--line);border-radius:14px;margin:8px 0 18px;display:block}
+.model-cap{font-size:13px;color:var(--muted);margin-top:-10px;margin-bottom:22px}
 .big2{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:12px 0 4px}
 @media (max-width:640px){.big2{grid-template-columns:1fr}}
 .big2 a.card{margin:0}
@@ -45,6 +48,9 @@ details.dxf a span{color:var(--muted);font-size:13px}
 <h1>Version 5: desk MVP</h1>
 <p class="lede">Version 3’s layout shrunk to a desk prototype: 800 × 420 × 960 mm, three food-grade PTFE mesh belts in three temperature zones (64, 56 and 42 °C), three sealed bins, a flat pre-heat wing plus six evacuated tubes, wax and silica gel for night drying, two ESP32 boards, solar powered. BOM estimate about ₦1.11M.</p>
 
+<model-viewer src="/dryer/v5/downloads/V5-3D_model.glb" alt="V5 desk dryer, interactive 3D model" camera-controls touch-action="pan-y" auto-rotate rotation-per-second="20deg" shadow-intensity="1.0" exposure="1.1" environment-image="neutral" camera-orbit="35deg 72deg 2.2m" field-of-view="30deg" min-camera-orbit="auto auto 1.0m" max-camera-orbit="auto auto 4.5m" loading="eager"></model-viewer>
+<p class="model-cap">Drag to orbit, pinch or scroll to zoom. All 257 parts, colour-coded by sub-assembly. Download below to open in Autodesk Viewer or Windows 3D Viewer.</p>
+
 <h2>Explore it</h2>
 <div class="big2">
  <a class="card" href="/dryer/v5/prototype">
@@ -62,7 +68,8 @@ details.dxf a span{color:var(--muted);font-size:13px}
 <h2>Downloads</h2>
 <div class="dls">
  <a class="dl primary" href="/dryer/v5/downloads/V5-build-drawings.pdf" download><b>PDF drawing set</b><span>14 sheets, A3 · 151 KB</span></a>
- <a class="dl" href="/dryer/v5/downloads/V5-DXF-drawings.zip" download><b>AutoCAD DXF files</b><span>All sheets + 3D model, .zip · 300 KB</span></a>
+ <a class="dl" href="/dryer/v5/downloads/V5-3D_model.glb" download><b>Shaded 3D model</b><span>.glb · 240 KB · opens in Autodesk Viewer, Windows 3D Viewer, browsers</span></a>
+ <a class="dl" href="/dryer/v5/downloads/V5-DXF-drawings.zip" download><b>AutoCAD DXF files</b><span>All sheets + wireframe 3D, .zip · 300 KB</span></a>
  <a class="dl" href="/dryer/v5/downloads/V5-BOM.csv" download><b>Bill of materials</b><span>.csv · 7 KB</span></a>
  <a class="dl" href="/dryer/v5/downloads/V5-parts-list.csv" download><b>Parts list with sizes</b><span>.csv · 22 KB</span></a>
 </div>
