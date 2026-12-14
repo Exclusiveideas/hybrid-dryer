@@ -28,6 +28,17 @@ details.dxf a span{color:var(--muted);font-size:13px}
 .sheet .cap{padding:8px 12px;display:flex;gap:8px;align-items:baseline;border-top:1px solid var(--line)}
 .sheet .cap b{font-family:"Barlow Condensed",sans-serif;font-size:19px;color:var(--muted);min-width:34px}
 .sheet .cap span{font-size:14px;line-height:1.25}
+.tiers{display:flex;flex-wrap:wrap;gap:14px;align-items:baseline;margin:14px 0 6px;font-size:15px;color:var(--muted)}
+.tiers b{color:var(--ink);font-family:"Barlow Condensed",sans-serif;font-size:22px;font-weight:600}
+.tier{margin:18px 0 4px;border:1px solid var(--line);border-radius:14px;background:var(--card);padding:14px 16px}
+.tier h3{font-family:"Barlow Condensed",sans-serif;font-size:21px;margin:0 0 4px;display:flex;flex-wrap:wrap;gap:8px;align-items:baseline}
+.tier h3 .tag{border-color:var(--accent);color:var(--ink);font-family:"Barlow",sans-serif;font-size:12px;font-weight:600;letter-spacing:.02em;padding:1px 10px}
+.tier h3 small{font-family:"Barlow",sans-serif;font-weight:500;font-size:14px;color:var(--muted);margin-left:auto}
+.tier .scroll{overflow-x:auto;margin-top:8px}
+.tier table{font-size:14px}
+.tier td.n,.tier th.n{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+.tier tfoot td{font-weight:600;border-top:1px solid var(--ink);border-bottom:0}
+.tier .who{white-space:nowrap;color:var(--muted);font-size:13px}
 </style>
 </head><body><main>
 <div class="crumb"><a href="/">Projects</a> / <a href="/dryer">Hybrid solar dryer</a> / Version 5</div>
@@ -108,6 +119,34 @@ details.dxf a span{color:var(--muted);font-size:13px}
  <tr><td>MEE6</td><td>Babatunde Muhibudeen Raji</td><td>IoT-enabled monitoring and predictive storage management for dried products</td><td>Unload chutes, drawers and sealed storage bins</td></tr>
 </table></div>
 <p class="note">Shared: the frame and base. Every subsystem owner prepares and revises their own fabrication drawings; the build guide pulls them all from the same master spec.</p>
+
+<h2>Cost reduction tiers</h2>
+<p>The current BOM comes in at <b>₦1,107,000</b>. We want to bring it down. Each tier is a set of swaps the team can approve one by one — nothing is applied to the live BOM yet. The CSV and drawings stay unchanged until each owner says yes to the change on their line.</p>
+<div class="tiers"><span>Current BOM</span><b>₦1,107,000</b><span>· Tier A target</span><b>≈ ₦718,000</b><span>· Saves</span><b>₦389,000</b></div>
+
+<div class="tier">
+ <h3><span class="tag live">Tier A</span>Safe swaps, no scope change<small>Every student’s thesis topic intact</small></h3>
+ <div class="scroll"><table>
+  <tr><th>Line</th><th>Change</th><th>Who approves</th><th class="n">Save, ₦</th></tr>
+  <tr><td>Raspberry Pi 5 + Pi Camera Module 3</td><td>ESP32-S3-CAM with OV5640, run a MobileNet classifier on-device (edge ML, no server, no network). Stronger thesis story for MEE4 than piping to a Pi.</td><td class="who">MEE4</td><td class="n">185,000</td></tr>
+  <tr><td>Aluminium sheet 1.0 mm</td><td>Galvanised 1.0 mm for base panels and plates; keep aluminium only on the three tray surfaces that touch food.</td><td class="who">Shared, ME3</td><td class="n">25,000</td></tr>
+  <tr><td>Aluminium angle 20 × 20 × 2</td><td>Mild steel angle 25 × 25 × 3 for internal panel edges (painted, not food-contact).</td><td class="who">ME2</td><td class="n">20,000</td></tr>
+  <tr><td>Evacuated tubes, 6 → 4</td><td>Four tubes give enough heat for a desk-size batch; the collector wing picks up the rest.</td><td class="who">ME1</td><td class="n">16,000</td></tr>
+  <tr><td>SHT31 × 8 → AHT20 × 5</td><td>One sensor per zone plus ambient and exhaust; share one sensor for the three bins. AHT20 is 1/4 the price on the same I²C bus.</td><td class="who">MEE1, MEE6</td><td class="n">25,000</td></tr>
+  <tr><td>Stainless steel 304 sheet</td><td>Trim to about 0.2 m² for the food-contact chute and bucket only; rest in galvanised.</td><td class="who">MEE5</td><td class="n">12,000</td></tr>
+  <tr><td>30 W solar panel + 9 Ah battery</td><td>10 W panel + 4.5 Ah battery. The desk MVP draws much less than full V3, so the small pair is enough to keep the fuel-free story.</td><td class="who">MEE2</td><td class="n">30,000</td></tr>
+  <tr><td>PETG filament, 1 kg → 500 g</td><td>Printed parts fit comfortably in about 400 g.</td><td class="who">Shared</td><td class="n">12,000</td></tr>
+  <tr><td>MG90S metal-gear servos × 5</td><td>Metal gear on the main damper only; SG90 plastic on the other four (low-cycle duties).</td><td class="who">ME2</td><td class="n">10,000</td></tr>
+  <tr><td>Lift: stepper + lead screw + 2 guide rods</td><td>NEMA 17 with a GT2 timing belt and one rail: lighter, cheaper, faster, same precision for this travel.</td><td class="who">MEE5</td><td class="n">25,000</td></tr>
+  <tr><td>SIM800L GSM module</td><td>Drop. ESP32 has WiFi; send alerts to a Telegram bot or a phone hotspot.</td><td class="who">MEE2, MEE6</td><td class="n">7,000</td></tr>
+  <tr><td>Slicer gear motor JGB37 300 rpm</td><td>N20 300 rpm is enough torque for soft produce and costs a third.</td><td class="who">MEE5</td><td class="n">6,000</td></tr>
+  <tr><td>Marine plywood 12 mm</td><td>Standard 12 mm ply. Indoor use, not splashed.</td><td class="who">Shared</td><td class="n">8,000</td></tr>
+  <tr><td>Cables, glands, enclosures lot</td><td>Trim the lot: keep safety-critical items, source the rest from the group’s offcuts.</td><td class="who">MEE2</td><td class="n">8,000</td></tr>
+  <tfoot><tr><td colspan="3">Tier A total savings</td><td class="n">389,000</td></tr></tfoot>
+ </table></div>
+ <p class="note">None of these changes alter anyone’s project topic or scope. Once owners sign off on their lines, the BOM, drawings and 3D model get updated together.</p>
+</div>
+<p class="note">More tiers (B and C) go deeper and need scope discussions; they will be added here when the team is ready to look at them.</p>
 
 <h2>How to read the drawings</h2>
 <ul class="plan">
