@@ -1,0 +1,65 @@
+Group,Item,Specification,Qty,Unit,Unit price NGN,Total NGN,Owner,Where to buy
+A,Mild steel square tube,"SHS 20 x 20 x 1.5 mm, 6 m length",3,length,11000,33000,Shared,Steel market (Ogunpa / Bodija)
+A,Marine plywood,"12 mm, cut 620 x 380 deck",1,half sheet,16000,16000,Shared,Timber market
+A,Aluminium sheet 1.0 mm,"1220 x 2440 (base panels, trays, plates)",1,sheet,55000,55000,Shared,Aluminium dealer
+A,Rubber feet,"30 mm, M6 stud",4,pc,500,2000,Shared,Hardware
+A,Paint,"Red-oxide primer + enamel, 1 L each",1,set,12000,12000,Shared,Hardware
+B,Aluminium sheet 0.5 mm,1220 x 2440 (chamber inner skin),1,sheet,38000,38000,ME2,Aluminium dealer
+B,Galvanised sheet 0.5 mm,"1220 x 2440 (chamber outer skin, plenum, ducts)",1,sheet,30000,30000,ME2,Roofing dealer
+B,Rockwool board,"25 mm, 100 kg/m3, ~1.5 m2",1,pack,25000,25000,ME2,Insulation dealer
+B,Aluminium angle,"20 x 20 x 2 mm, 6 m (panel edges, runners, rails)",2,length,15000,30000,ME2,Aluminium dealer
+B,Polycarbonate twin-wall,"6 mm, offcuts (3 door windows + wing)",1,lot,12000,12000,ME2/ME1,Roofing dealer
+B,Hinges + magnetic catches,"50 mm butt hinges x6, catches x3",1,set,6000,6000,ME2,Hardware
+B,Silicone gasket + high-temp RTV,"D-profile gasket 5 m, RTV 280 C",1,set,9000,9000,ME2,Auto parts
+C,Evacuated tubes,"All-glass, 58 mm OD x 500 mm (do NOT cut long tubes)",6,pc,8000,48000,ME1,Solar water-heater importer / online
+C,Aluminium tube 20 x 0.8,"Inner air pipes, 6 x 520 mm",1,length 3 m,9000,9000,ME1,Aluminium dealer
+C,Mirror aluminium sheet,"0.5 mm, 510 x 420 reflector",1,pc,12000,12000,ME1,Signage / sheet dealer
+C,Silicone grommets 58 mm,Tube seals,6,pc,1500,9000,ME1,Solar heater spares
+C,Black heat-resistant paint,"Matt, 600 C spray",2,can,4500,9000,ME1,Auto parts
+C,Flexible aluminium duct 50 mm,1 m,1,pc,4000,4000,ME1,AC/refrigeration shop
+D,Aluminium tube 28 x 1,"Wax tubes, 5 x 520 mm + end caps",2,length 3 m,9000,18000,ME1,Aluminium dealer
+D,Paraffin wax,"Fully refined, melting point 52-54 C",1.2,kg,4000,4800.0,ME1,Chemical / candle supplier
+D,"Silica gel, orange indicating","Cobalt-free, 2-5 mm beads",0.5,kg,9000,4500.0,ME2,Lab supplier
+D,Main fan,"80 x 80 x 25 mm 12 V ball bearing, PWM",1,pc,5000,5000,ME2,Computer village
+D,Gel loop fan,40 x 40 x 10 mm 12 V,1,pc,2000,2000,ME2,Computer village
+D,"Micro servos (dampers, bleed, diverter)",MG90S metal gear,5,pc,4000,20000,ME2,Electronics store
+E,PTFE-coated fibreglass open-mesh belt,"4 x 4 mm mesh, 260 wide, endless 586 mm, food grade",3,pc,15000,45000,ME3,Dryer-belt supplier / online
+E,Aluminium tube 40 x 2,"Rollers, 6 x 270 mm",1,length 2 m,12000,12000,ME3,Aluminium dealer
+E,Steel shaft 8 mm,"Silver steel, 6 x 330 mm",1,length 2 m,6000,6000,ME3,Engineering supplies
+E,Bearings 608ZZ,8 x 22 x 7,12,pc,600,7200,ME3,Bearing shop
+E,Gear motor (belts),"JGB37-520 12 V 10 rpm, 6 mm D-shaft",3,pc,9000,27000,ME3,Electronics store
+E,Shaft couplers 6-8 mm,Flexible jaw,3,pc,2000,6000,ME3,Electronics store
+E,Stainless rod 10 x 10 + 2 mm wire,Combs,1,lot,8000,8000,ME3,Steel market
+F,Load cells,"TAL220B 5 kg bar, with HX711 board",3,set,7000,21000,MEE1,Electronics store
+F,Humidity/temperature sensors,"SHT31 breakout (3 zones, exhaust, ambient, 3 bins)",8,pc,4500,36000,MEE1/MEE6,Electronics store / online
+F,Temperature probes,DS18B20 waterproof,4,pc,1500,6000,MEE1,Electronics store
+F,I2C multiplexer,TCA9548A (SHT31 share one address),2,pc,3000,6000,MEE1,Electronics store
+G,Stainless sheet 0.6 mm 304,"~0.4 m2: hopper, chutes, bucket, throat, trapdoor",1,lot,30000,30000,MEE5,Steel market
+G,Gear motor (wheel),JGB37-520 12 V 10 rpm,1,pc,9000,9000,MEE5,Electronics store
+G,Gear motor (slicer),JGB37-520 12 V 300 rpm,1,pc,9000,9000,MEE5,Electronics store
+G,Slicer blade,"Stainless mandoline blade, 5 mm gap",1,pc,8000,8000,MEE5,Kitchen market
+G,"Servos (gate, trapdoor)",SG90,2,pc,2500,5000,MEE5,Electronics store
+G,Stainless rod 12 mm,"Channel rollers, 7 x 100",1,length 1 m,6000,6000,MEE5,Steel market
+G,Raspberry Pi 5,"4 GB, with case + 27 W USB-C not needed (fed by buck)",1,pc,150000,150000,MEE4,Online
+G,Camera Module 3,"Raspberry Pi, standard lens",1,pc,45000,45000,MEE4,Online
+G,LED ring,"12 V white, 60 mm",1,pc,3000,3000,MEE4,Electronics store
+H,Stepper motor + driver,NEMA17 42x42x40 + TMC2209,1,set,20000,20000,MEE5,Electronics store / 3D-print shop
+H,Lead screw kit,"T8 x 8 lead x 530, brass nut, KFL08",1,set,12000,12000,MEE5,3D-print shop
+H,Guide rods + bearings,"8 mm x 580 x2, LM8UU x2, SK8 clamps x4",1,set,10000,10000,MEE5,3D-print shop
+H,Servo (bucket tip),MG90S,1,pc,4000,4000,MEE5,Electronics store
+H,Limit switch,Micro switch with lever,1,pc,500,500,MEE5,Electronics store
+J,Food containers,"Airtight PP, ~110 x 300 x 110 mm (2.5-3 L) with gasket lid",3,pc,4000,12000,MEE6,Supermarket / plastics market
+K,Microcontroller A,ESP32-S3-DevKitC-1 N16R8,1,pc,15000,15000,MEE3/MEE2,Electronics store
+K,Microcontroller B,ESP32-DevKitC (WROOM-32),1,pc,8000,8000,MEE2,Electronics store
+K,Motor drivers,"TB6612FNG x2, MOSFET modules IRLZ44N x4",1,set,9000,9000,MEE2,Electronics store
+K,IO expander + RS-485,"MCP23017 x1, MAX485 modules x2",1,set,5000,5000,MEE2,Electronics store
+K,GSM module,SIM800L + antenna (SMS alerts),1,pc,7000,7000,MEE6/MEE2,Electronics store
+K,Buck converters,"12 V -> 5 V 5 A (Pi), 12 V -> 5 V 3 A (servos/logic)",2,pc,5000,10000,MEE2,Electronics store
+K,Battery,12 V 9 Ah sealed lead-acid,1,pc,25000,25000,MEE2,Battery shop
+K,Charge controller,PWM 10 A 12 V with load output,1,pc,8000,8000,MEE2,Solar shop
+K,Solar panel,30 W 12 V mono + simple stand,1,pc,28000,28000,MEE2,Solar shop
+K,"Fuse block + fuses, e-stop, socket","6-way blade, 22 mm e-stop, Anderson SB50",1,set,14000,14000,MEE2,Auto parts / electronics
+K,Thermal cut-out,KSD301 80 C normally-open,1,pc,1000,1000,MEE2,Electronics store
+K,"Cable, glands, enclosures","1.5 / 0.5 mm2 cable, glands, 2 ABS boxes 150x100x45",1,lot,20000,20000,MEE2,Electronics store
+Z,Fasteners,"Pop rivets 4 mm, M3-M6 screws, nuts, washers",1,lot,15000,15000,Shared,Hardware
+Z,PETG filament,"1 kg (printed parts, all in hot zone must be PETG or ASA, not PLA)",1,kg,25000,25000,Shared,3D-print shop

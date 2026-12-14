@@ -1,0 +1,346 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420.0 297.0" font-family="Helvetica, Arial, sans-serif" xmlns:c2pa="http://c2pa.org/manifest">
+<defs><pattern id="h" width="1.6" height="1.6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="1.6" stroke="#59636a" stroke-width="0.12"/></pattern></defs>
+<rect width="420.0" height="297.0" fill="#fff"/>
+<polygon points="15.0,15.0 353.0,15.0 353.0,232.8 15.0,232.8" fill="none" stroke="#1b2328" stroke-width="0.18" stroke-linejoin="round"/>
+<polyline points="15.0,21.6 353.0,21.6" fill="none" stroke="#1b2328" stroke-width="0.25" stroke-linejoin="round"/>
+<polyline points="15.0,28.2 353.0,28.2" fill="none" stroke="#1b2328" stroke-width="0.13" stroke-linejoin="round"/>
+<polyline points="15.0,34.8 353.0,34.8" fill="none" stroke="#1b2328" stroke-width="0.13" stroke-linejoin="round"/>
+<polyline points="15.0,41.4 353.0,41.4" fill="none" stroke="#1b2328" stroke-width="0.13" stroke-linejoin="round"/>
+<polyline points="15.0,48.0 353.0,48.0" fill="none" stroke="#1b2328" stroke-width="0.13" stroke-linejoin="round"/>
+<polyline points="15.0,54.6 353.0,54.6" fill="none" stroke="#1b2328" stroke-width="0.13" stroke-linejoin="round"/>
+<polyline points="15.0,61.2 353.0,61.2" fill="none" stroke="#1b2328" stroke-width="0.13" stroke-linejoin="round"/>
+<polyline points="15.0,67.8 353.0,67.8" fill="none" stroke="#1b2328" stroke-width="0.13" stroke-linejoin="round"/>
+<polyline points="15.0,74.4 353.0,74.4" fill="none" stroke="#1b2328" stroke-width="0.13" stroke-linejoin="round"/>
+<polyline points="15.0,81.0 353.0,81.0" fill="none" stroke="#1b2328" stroke-width="0.13" stroke-linejoin="round"/>
+<polyline points="15.0,87.6 353.0,87.6" fill="none" stroke="#1b2328" stroke-width="0.13" stroke-linejoin="round"/>
+<polyline points="15.0,94.2 353.0,94.2" fill="none" stroke="#1b2328" stroke-width="0.13" stroke-linejoin="round"/>
+<polyline points="15.0,100.8 353.0,100.8" fill="none" stroke="#1b2328" stroke-width="0.13" stroke-linejoin="round"/>
+<polyline points="15.0,107.4 353.0,107.4" fill="none" stroke="#1b2328" stroke-width="0.13" stroke-linejoin="round"/>
+<polyline points="15.0,114.0 353.0,114.0" fill="none" stroke="#1b2328" stroke-width="0.13" stroke-linejoin="round"/>
+<polyline points="15.0,120.6 353.0,120.6" fill="none" stroke="#1b2328" stroke-width="0.13" stroke-linejoin="round"/>
+<polyline points="15.0,127.2 353.0,127.2" fill="none" stroke="#1b2328" stroke-width="0.13" stroke-linejoin="round"/>
+<polyline points="15.0,133.8 353.0,133.8" fill="none" stroke="#1b2328" stroke-width="0.13" stroke-linejoin="round"/>
+<polyline points="15.0,140.4 353.0,140.4" fill="none" stroke="#1b2328" stroke-width="0.13" stroke-linejoin="round"/>
+<polyline points="15.0,147.0 353.0,147.0" fill="none" stroke="#1b2328" stroke-width="0.13" stroke-linejoin="round"/>
+<polyline points="15.0,153.6 353.0,153.6" fill="none" stroke="#1b2328" stroke-width="0.13" stroke-linejoin="round"/>
+<polyline points="15.0,160.2 353.0,160.2" fill="none" stroke="#1b2328" stroke-width="0.13" stroke-linejoin="round"/>
+<polyline points="15.0,166.8 353.0,166.8" fill="none" stroke="#1b2328" stroke-width="0.13" stroke-linejoin="round"/>
+<polyline points="15.0,173.4 353.0,173.4" fill="none" stroke="#1b2328" stroke-width="0.13" stroke-linejoin="round"/>
+<polyline points="15.0,180.0 353.0,180.0" fill="none" stroke="#1b2328" stroke-width="0.13" stroke-linejoin="round"/>
+<polyline points="15.0,186.6 353.0,186.6" fill="none" stroke="#1b2328" stroke-width="0.13" stroke-linejoin="round"/>
+<polyline points="15.0,193.2 353.0,193.2" fill="none" stroke="#1b2328" stroke-width="0.13" stroke-linejoin="round"/>
+<polyline points="15.0,199.8 353.0,199.8" fill="none" stroke="#1b2328" stroke-width="0.13" stroke-linejoin="round"/>
+<polyline points="15.0,206.4 353.0,206.4" fill="none" stroke="#1b2328" stroke-width="0.13" stroke-linejoin="round"/>
+<polyline points="15.0,213.0 353.0,213.0" fill="none" stroke="#1b2328" stroke-width="0.13" stroke-linejoin="round"/>
+<polyline points="15.0,219.6 353.0,219.6" fill="none" stroke="#1b2328" stroke-width="0.13" stroke-linejoin="round"/>
+<polyline points="15.0,226.2 353.0,226.2" fill="none" stroke="#1b2328" stroke-width="0.13" stroke-linejoin="round"/>
+<polyline points="23.0,15.0 23.0,232.8" fill="none" stroke="#1b2328" stroke-width="0.13" stroke-linejoin="round"/>
+<polyline points="83.0,15.0 83.0,232.8" fill="none" stroke="#1b2328" stroke-width="0.13" stroke-linejoin="round"/>
+<polyline points="243.0,15.0 243.0,232.8" fill="none" stroke="#1b2328" stroke-width="0.13" stroke-linejoin="round"/>
+<polyline points="255.0,15.0 255.0,232.8" fill="none" stroke="#1b2328" stroke-width="0.13" stroke-linejoin="round"/>
+<polyline points="277.0,15.0 277.0,232.8" fill="none" stroke="#1b2328" stroke-width="0.13" stroke-linejoin="round"/>
+<polyline points="299.0,15.0 299.0,232.8" fill="none" stroke="#1b2328" stroke-width="0.13" stroke-linejoin="round"/>
+<polyline points="323.0,15.0 323.0,232.8" fill="none" stroke="#1b2328" stroke-width="0.13" stroke-linejoin="round"/>
+<text x="16.2" y="20.1" font-size="1.85" text-anchor="start" font-weight="700" fill="#11181d">#</text>
+<text x="24.2" y="20.1" font-size="1.85" text-anchor="start" font-weight="700" fill="#11181d">Item</text>
+<text x="84.2" y="20.1" font-size="1.85" text-anchor="start" font-weight="700" fill="#11181d">Specification</text>
+<text x="244.2" y="20.1" font-size="1.85" text-anchor="start" font-weight="700" fill="#11181d">Qty</text>
+<text x="256.2" y="20.1" font-size="1.85" text-anchor="start" font-weight="700" fill="#11181d">Unit</text>
+<text x="278.2" y="20.1" font-size="1.85" text-anchor="start" font-weight="700" fill="#11181d">Unit N</text>
+<text x="300.2" y="20.1" font-size="1.85" text-anchor="start" font-weight="700" fill="#11181d">Total N</text>
+<text x="324.2" y="20.1" font-size="1.85" text-anchor="start" font-weight="700" fill="#11181d">Owner</text>
+<text x="16.2" y="26.7" font-size="1.85" text-anchor="start" fill="#11181d">1</text>
+<text x="24.2" y="26.7" font-size="1.85" text-anchor="start" fill="#11181d">Mild steel square tube</text>
+<text x="84.2" y="26.7" font-size="1.85" text-anchor="start" fill="#11181d">SHS 20 x 20 x 1.5 mm, 6 m length</text>
+<text x="244.2" y="26.7" font-size="1.85" text-anchor="start" fill="#11181d">3</text>
+<text x="256.2" y="26.7" font-size="1.85" text-anchor="start" fill="#11181d">length</text>
+<text x="278.2" y="26.7" font-size="1.85" text-anchor="start" fill="#11181d">11,000</text>
+<text x="300.2" y="26.7" font-size="1.85" text-anchor="start" fill="#11181d">33,000</text>
+<text x="324.2" y="26.7" font-size="1.85" text-anchor="start" fill="#11181d">Shared</text>
+<text x="16.2" y="33.3" font-size="1.85" text-anchor="start" fill="#11181d">2</text>
+<text x="24.2" y="33.3" font-size="1.85" text-anchor="start" fill="#11181d">Marine plywood</text>
+<text x="84.2" y="33.3" font-size="1.85" text-anchor="start" fill="#11181d">12 mm, cut 620 x 380 deck</text>
+<text x="244.2" y="33.3" font-size="1.85" text-anchor="start" fill="#11181d">1</text>
+<text x="256.2" y="33.3" font-size="1.85" text-anchor="start" fill="#11181d">half sheet</text>
+<text x="278.2" y="33.3" font-size="1.85" text-anchor="start" fill="#11181d">16,000</text>
+<text x="300.2" y="33.3" font-size="1.85" text-anchor="start" fill="#11181d">16,000</text>
+<text x="324.2" y="33.3" font-size="1.85" text-anchor="start" fill="#11181d">Shared</text>
+<text x="16.2" y="39.9" font-size="1.85" text-anchor="start" fill="#11181d">3</text>
+<text x="24.2" y="39.9" font-size="1.85" text-anchor="start" fill="#11181d">Aluminium sheet 1.0 mm</text>
+<text x="84.2" y="39.9" font-size="1.85" text-anchor="start" fill="#11181d">1220 x 2440 (base panels, trays, plates)</text>
+<text x="244.2" y="39.9" font-size="1.85" text-anchor="start" fill="#11181d">1</text>
+<text x="256.2" y="39.9" font-size="1.85" text-anchor="start" fill="#11181d">sheet</text>
+<text x="278.2" y="39.9" font-size="1.85" text-anchor="start" fill="#11181d">55,000</text>
+<text x="300.2" y="39.9" font-size="1.85" text-anchor="start" fill="#11181d">55,000</text>
+<text x="324.2" y="39.9" font-size="1.85" text-anchor="start" fill="#11181d">Shared</text>
+<text x="16.2" y="46.5" font-size="1.85" text-anchor="start" fill="#11181d">4</text>
+<text x="24.2" y="46.5" font-size="1.85" text-anchor="start" fill="#11181d">Rubber feet</text>
+<text x="84.2" y="46.5" font-size="1.85" text-anchor="start" fill="#11181d">30 mm, M6 stud</text>
+<text x="244.2" y="46.5" font-size="1.85" text-anchor="start" fill="#11181d">4</text>
+<text x="256.2" y="46.5" font-size="1.85" text-anchor="start" fill="#11181d">pc</text>
+<text x="278.2" y="46.5" font-size="1.85" text-anchor="start" fill="#11181d">500</text>
+<text x="300.2" y="46.5" font-size="1.85" text-anchor="start" fill="#11181d">2,000</text>
+<text x="324.2" y="46.5" font-size="1.85" text-anchor="start" fill="#11181d">Shared</text>
+<text x="16.2" y="53.1" font-size="1.85" text-anchor="start" fill="#11181d">5</text>
+<text x="24.2" y="53.1" font-size="1.85" text-anchor="start" fill="#11181d">Paint</text>
+<text x="84.2" y="53.1" font-size="1.85" text-anchor="start" fill="#11181d">Red-oxide primer + enamel, 1 L each</text>
+<text x="244.2" y="53.1" font-size="1.85" text-anchor="start" fill="#11181d">1</text>
+<text x="256.2" y="53.1" font-size="1.85" text-anchor="start" fill="#11181d">set</text>
+<text x="278.2" y="53.1" font-size="1.85" text-anchor="start" fill="#11181d">12,000</text>
+<text x="300.2" y="53.1" font-size="1.85" text-anchor="start" fill="#11181d">12,000</text>
+<text x="324.2" y="53.1" font-size="1.85" text-anchor="start" fill="#11181d">Shared</text>
+<text x="16.2" y="59.7" font-size="1.85" text-anchor="start" fill="#11181d">6</text>
+<text x="24.2" y="59.7" font-size="1.85" text-anchor="start" fill="#11181d">Aluminium sheet 0.5 mm</text>
+<text x="84.2" y="59.7" font-size="1.85" text-anchor="start" fill="#11181d">1220 x 2440 (chamber inner skin)</text>
+<text x="244.2" y="59.7" font-size="1.85" text-anchor="start" fill="#11181d">1</text>
+<text x="256.2" y="59.7" font-size="1.85" text-anchor="start" fill="#11181d">sheet</text>
+<text x="278.2" y="59.7" font-size="1.85" text-anchor="start" fill="#11181d">38,000</text>
+<text x="300.2" y="59.7" font-size="1.85" text-anchor="start" fill="#11181d">38,000</text>
+<text x="324.2" y="59.7" font-size="1.85" text-anchor="start" fill="#11181d">ME2</text>
+<text x="16.2" y="66.3" font-size="1.85" text-anchor="start" fill="#11181d">7</text>
+<text x="24.2" y="66.3" font-size="1.85" text-anchor="start" fill="#11181d">Galvanised sheet 0.5 mm</text>
+<text x="84.2" y="66.3" font-size="1.85" text-anchor="start" fill="#11181d">1220 x 2440 (chamber outer skin, plenum, ducts)</text>
+<text x="244.2" y="66.3" font-size="1.85" text-anchor="start" fill="#11181d">1</text>
+<text x="256.2" y="66.3" font-size="1.85" text-anchor="start" fill="#11181d">sheet</text>
+<text x="278.2" y="66.3" font-size="1.85" text-anchor="start" fill="#11181d">30,000</text>
+<text x="300.2" y="66.3" font-size="1.85" text-anchor="start" fill="#11181d">30,000</text>
+<text x="324.2" y="66.3" font-size="1.85" text-anchor="start" fill="#11181d">ME2</text>
+<text x="16.2" y="72.9" font-size="1.85" text-anchor="start" fill="#11181d">8</text>
+<text x="24.2" y="72.9" font-size="1.85" text-anchor="start" fill="#11181d">Rockwool board</text>
+<text x="84.2" y="72.9" font-size="1.85" text-anchor="start" fill="#11181d">25 mm, 100 kg/m3, ~1.5 m2</text>
+<text x="244.2" y="72.9" font-size="1.85" text-anchor="start" fill="#11181d">1</text>
+<text x="256.2" y="72.9" font-size="1.85" text-anchor="start" fill="#11181d">pack</text>
+<text x="278.2" y="72.9" font-size="1.85" text-anchor="start" fill="#11181d">25,000</text>
+<text x="300.2" y="72.9" font-size="1.85" text-anchor="start" fill="#11181d">25,000</text>
+<text x="324.2" y="72.9" font-size="1.85" text-anchor="start" fill="#11181d">ME2</text>
+<text x="16.2" y="79.5" font-size="1.85" text-anchor="start" fill="#11181d">9</text>
+<text x="24.2" y="79.5" font-size="1.85" text-anchor="start" fill="#11181d">Aluminium angle</text>
+<text x="84.2" y="79.5" font-size="1.85" text-anchor="start" fill="#11181d">20 x 20 x 2 mm, 6 m (panel edges, runners, rails)</text>
+<text x="244.2" y="79.5" font-size="1.85" text-anchor="start" fill="#11181d">2</text>
+<text x="256.2" y="79.5" font-size="1.85" text-anchor="start" fill="#11181d">length</text>
+<text x="278.2" y="79.5" font-size="1.85" text-anchor="start" fill="#11181d">15,000</text>
+<text x="300.2" y="79.5" font-size="1.85" text-anchor="start" fill="#11181d">30,000</text>
+<text x="324.2" y="79.5" font-size="1.85" text-anchor="start" fill="#11181d">ME2</text>
+<text x="16.2" y="86.1" font-size="1.85" text-anchor="start" fill="#11181d">10</text>
+<text x="24.2" y="86.1" font-size="1.85" text-anchor="start" fill="#11181d">Polycarbonate twin-wall</text>
+<text x="84.2" y="86.1" font-size="1.85" text-anchor="start" fill="#11181d">6 mm, offcuts (3 door windows + wing)</text>
+<text x="244.2" y="86.1" font-size="1.85" text-anchor="start" fill="#11181d">1</text>
+<text x="256.2" y="86.1" font-size="1.85" text-anchor="start" fill="#11181d">lot</text>
+<text x="278.2" y="86.1" font-size="1.85" text-anchor="start" fill="#11181d">12,000</text>
+<text x="300.2" y="86.1" font-size="1.85" text-anchor="start" fill="#11181d">12,000</text>
+<text x="324.2" y="86.1" font-size="1.85" text-anchor="start" fill="#11181d">ME2/ME1</text>
+<text x="16.2" y="92.7" font-size="1.85" text-anchor="start" fill="#11181d">11</text>
+<text x="24.2" y="92.7" font-size="1.85" text-anchor="start" fill="#11181d">Hinges + magnetic catches</text>
+<text x="84.2" y="92.7" font-size="1.85" text-anchor="start" fill="#11181d">50 mm butt hinges x6, catches x3</text>
+<text x="244.2" y="92.7" font-size="1.85" text-anchor="start" fill="#11181d">1</text>
+<text x="256.2" y="92.7" font-size="1.85" text-anchor="start" fill="#11181d">set</text>
+<text x="278.2" y="92.7" font-size="1.85" text-anchor="start" fill="#11181d">6,000</text>
+<text x="300.2" y="92.7" font-size="1.85" text-anchor="start" fill="#11181d">6,000</text>
+<text x="324.2" y="92.7" font-size="1.85" text-anchor="start" fill="#11181d">ME2</text>
+<text x="16.2" y="99.3" font-size="1.85" text-anchor="start" fill="#11181d">12</text>
+<text x="24.2" y="99.3" font-size="1.85" text-anchor="start" fill="#11181d">Silicone gasket + high-temp RTV</text>
+<text x="84.2" y="99.3" font-size="1.85" text-anchor="start" fill="#11181d">D-profile gasket 5 m, RTV 280 C</text>
+<text x="244.2" y="99.3" font-size="1.85" text-anchor="start" fill="#11181d">1</text>
+<text x="256.2" y="99.3" font-size="1.85" text-anchor="start" fill="#11181d">set</text>
+<text x="278.2" y="99.3" font-size="1.85" text-anchor="start" fill="#11181d">9,000</text>
+<text x="300.2" y="99.3" font-size="1.85" text-anchor="start" fill="#11181d">9,000</text>
+<text x="324.2" y="99.3" font-size="1.85" text-anchor="start" fill="#11181d">ME2</text>
+<text x="16.2" y="105.9" font-size="1.85" text-anchor="start" fill="#11181d">13</text>
+<text x="24.2" y="105.9" font-size="1.85" text-anchor="start" fill="#11181d">Evacuated tubes</text>
+<text x="84.2" y="105.9" font-size="1.85" text-anchor="start" fill="#11181d">All-glass, 58 mm OD x 500 mm (do NOT cut long tubes)</text>
+<text x="244.2" y="105.9" font-size="1.85" text-anchor="start" fill="#11181d">6</text>
+<text x="256.2" y="105.9" font-size="1.85" text-anchor="start" fill="#11181d">pc</text>
+<text x="278.2" y="105.9" font-size="1.85" text-anchor="start" fill="#11181d">8,000</text>
+<text x="300.2" y="105.9" font-size="1.85" text-anchor="start" fill="#11181d">48,000</text>
+<text x="324.2" y="105.9" font-size="1.85" text-anchor="start" fill="#11181d">ME1</text>
+<text x="16.2" y="112.5" font-size="1.85" text-anchor="start" fill="#11181d">14</text>
+<text x="24.2" y="112.5" font-size="1.85" text-anchor="start" fill="#11181d">Aluminium tube 20 x 0.8</text>
+<text x="84.2" y="112.5" font-size="1.85" text-anchor="start" fill="#11181d">Inner air pipes, 6 x 520 mm</text>
+<text x="244.2" y="112.5" font-size="1.85" text-anchor="start" fill="#11181d">1</text>
+<text x="256.2" y="112.5" font-size="1.85" text-anchor="start" fill="#11181d">length 3 m</text>
+<text x="278.2" y="112.5" font-size="1.85" text-anchor="start" fill="#11181d">9,000</text>
+<text x="300.2" y="112.5" font-size="1.85" text-anchor="start" fill="#11181d">9,000</text>
+<text x="324.2" y="112.5" font-size="1.85" text-anchor="start" fill="#11181d">ME1</text>
+<text x="16.2" y="119.1" font-size="1.85" text-anchor="start" fill="#11181d">15</text>
+<text x="24.2" y="119.1" font-size="1.85" text-anchor="start" fill="#11181d">Mirror aluminium sheet</text>
+<text x="84.2" y="119.1" font-size="1.85" text-anchor="start" fill="#11181d">0.5 mm, 510 x 420 reflector</text>
+<text x="244.2" y="119.1" font-size="1.85" text-anchor="start" fill="#11181d">1</text>
+<text x="256.2" y="119.1" font-size="1.85" text-anchor="start" fill="#11181d">pc</text>
+<text x="278.2" y="119.1" font-size="1.85" text-anchor="start" fill="#11181d">12,000</text>
+<text x="300.2" y="119.1" font-size="1.85" text-anchor="start" fill="#11181d">12,000</text>
+<text x="324.2" y="119.1" font-size="1.85" text-anchor="start" fill="#11181d">ME1</text>
+<text x="16.2" y="125.7" font-size="1.85" text-anchor="start" fill="#11181d">16</text>
+<text x="24.2" y="125.7" font-size="1.85" text-anchor="start" fill="#11181d">Silicone grommets 58 mm</text>
+<text x="84.2" y="125.7" font-size="1.85" text-anchor="start" fill="#11181d">Tube seals</text>
+<text x="244.2" y="125.7" font-size="1.85" text-anchor="start" fill="#11181d">6</text>
+<text x="256.2" y="125.7" font-size="1.85" text-anchor="start" fill="#11181d">pc</text>
+<text x="278.2" y="125.7" font-size="1.85" text-anchor="start" fill="#11181d">1,500</text>
+<text x="300.2" y="125.7" font-size="1.85" text-anchor="start" fill="#11181d">9,000</text>
+<text x="324.2" y="125.7" font-size="1.85" text-anchor="start" fill="#11181d">ME1</text>
+<text x="16.2" y="132.3" font-size="1.85" text-anchor="start" fill="#11181d">17</text>
+<text x="24.2" y="132.3" font-size="1.85" text-anchor="start" fill="#11181d">Black heat-resistant paint</text>
+<text x="84.2" y="132.3" font-size="1.85" text-anchor="start" fill="#11181d">Matt, 600 C spray</text>
+<text x="244.2" y="132.3" font-size="1.85" text-anchor="start" fill="#11181d">2</text>
+<text x="256.2" y="132.3" font-size="1.85" text-anchor="start" fill="#11181d">can</text>
+<text x="278.2" y="132.3" font-size="1.85" text-anchor="start" fill="#11181d">4,500</text>
+<text x="300.2" y="132.3" font-size="1.85" text-anchor="start" fill="#11181d">9,000</text>
+<text x="324.2" y="132.3" font-size="1.85" text-anchor="start" fill="#11181d">ME1</text>
+<text x="16.2" y="138.9" font-size="1.85" text-anchor="start" fill="#11181d">18</text>
+<text x="24.2" y="138.9" font-size="1.85" text-anchor="start" fill="#11181d">Flexible aluminium duct 50 mm</text>
+<text x="84.2" y="138.9" font-size="1.85" text-anchor="start" fill="#11181d">1 m</text>
+<text x="244.2" y="138.9" font-size="1.85" text-anchor="start" fill="#11181d">1</text>
+<text x="256.2" y="138.9" font-size="1.85" text-anchor="start" fill="#11181d">pc</text>
+<text x="278.2" y="138.9" font-size="1.85" text-anchor="start" fill="#11181d">4,000</text>
+<text x="300.2" y="138.9" font-size="1.85" text-anchor="start" fill="#11181d">4,000</text>
+<text x="324.2" y="138.9" font-size="1.85" text-anchor="start" fill="#11181d">ME1</text>
+<text x="16.2" y="145.5" font-size="1.85" text-anchor="start" fill="#11181d">19</text>
+<text x="24.2" y="145.5" font-size="1.85" text-anchor="start" fill="#11181d">Aluminium tube 28 x 1</text>
+<text x="84.2" y="145.5" font-size="1.85" text-anchor="start" fill="#11181d">Wax tubes, 5 x 520 mm + end caps</text>
+<text x="244.2" y="145.5" font-size="1.85" text-anchor="start" fill="#11181d">2</text>
+<text x="256.2" y="145.5" font-size="1.85" text-anchor="start" fill="#11181d">length 3 m</text>
+<text x="278.2" y="145.5" font-size="1.85" text-anchor="start" fill="#11181d">9,000</text>
+<text x="300.2" y="145.5" font-size="1.85" text-anchor="start" fill="#11181d">18,000</text>
+<text x="324.2" y="145.5" font-size="1.85" text-anchor="start" fill="#11181d">ME1</text>
+<text x="16.2" y="152.1" font-size="1.85" text-anchor="start" fill="#11181d">20</text>
+<text x="24.2" y="152.1" font-size="1.85" text-anchor="start" fill="#11181d">Paraffin wax</text>
+<text x="84.2" y="152.1" font-size="1.85" text-anchor="start" fill="#11181d">Fully refined, melting point 52-54 C</text>
+<text x="244.2" y="152.1" font-size="1.85" text-anchor="start" fill="#11181d">1.2</text>
+<text x="256.2" y="152.1" font-size="1.85" text-anchor="start" fill="#11181d">kg</text>
+<text x="278.2" y="152.1" font-size="1.85" text-anchor="start" fill="#11181d">4,000</text>
+<text x="300.2" y="152.1" font-size="1.85" text-anchor="start" fill="#11181d">4,800</text>
+<text x="324.2" y="152.1" font-size="1.85" text-anchor="start" fill="#11181d">ME1</text>
+<text x="16.2" y="158.7" font-size="1.85" text-anchor="start" fill="#11181d">21</text>
+<text x="24.2" y="158.7" font-size="1.85" text-anchor="start" fill="#11181d">Silica gel, orange indicating</text>
+<text x="84.2" y="158.7" font-size="1.85" text-anchor="start" fill="#11181d">Cobalt-free, 2-5 mm beads</text>
+<text x="244.2" y="158.7" font-size="1.85" text-anchor="start" fill="#11181d">0.5</text>
+<text x="256.2" y="158.7" font-size="1.85" text-anchor="start" fill="#11181d">kg</text>
+<text x="278.2" y="158.7" font-size="1.85" text-anchor="start" fill="#11181d">9,000</text>
+<text x="300.2" y="158.7" font-size="1.85" text-anchor="start" fill="#11181d">4,500</text>
+<text x="324.2" y="158.7" font-size="1.85" text-anchor="start" fill="#11181d">ME2</text>
+<text x="16.2" y="165.3" font-size="1.85" text-anchor="start" fill="#11181d">22</text>
+<text x="24.2" y="165.3" font-size="1.85" text-anchor="start" fill="#11181d">Main fan</text>
+<text x="84.2" y="165.3" font-size="1.85" text-anchor="start" fill="#11181d">80 x 80 x 25 mm 12 V ball bearing, PWM</text>
+<text x="244.2" y="165.3" font-size="1.85" text-anchor="start" fill="#11181d">1</text>
+<text x="256.2" y="165.3" font-size="1.85" text-anchor="start" fill="#11181d">pc</text>
+<text x="278.2" y="165.3" font-size="1.85" text-anchor="start" fill="#11181d">5,000</text>
+<text x="300.2" y="165.3" font-size="1.85" text-anchor="start" fill="#11181d">5,000</text>
+<text x="324.2" y="165.3" font-size="1.85" text-anchor="start" fill="#11181d">ME2</text>
+<text x="16.2" y="171.9" font-size="1.85" text-anchor="start" fill="#11181d">23</text>
+<text x="24.2" y="171.9" font-size="1.85" text-anchor="start" fill="#11181d">Gel loop fan</text>
+<text x="84.2" y="171.9" font-size="1.85" text-anchor="start" fill="#11181d">40 x 40 x 10 mm 12 V</text>
+<text x="244.2" y="171.9" font-size="1.85" text-anchor="start" fill="#11181d">1</text>
+<text x="256.2" y="171.9" font-size="1.85" text-anchor="start" fill="#11181d">pc</text>
+<text x="278.2" y="171.9" font-size="1.85" text-anchor="start" fill="#11181d">2,000</text>
+<text x="300.2" y="171.9" font-size="1.85" text-anchor="start" fill="#11181d">2,000</text>
+<text x="324.2" y="171.9" font-size="1.85" text-anchor="start" fill="#11181d">ME2</text>
+<text x="16.2" y="178.5" font-size="1.85" text-anchor="start" fill="#11181d">24</text>
+<text x="24.2" y="178.5" font-size="1.85" text-anchor="start" fill="#11181d">Micro servos (dampers, bleed, diverter)</text>
+<text x="84.2" y="178.5" font-size="1.85" text-anchor="start" fill="#11181d">MG90S metal gear</text>
+<text x="244.2" y="178.5" font-size="1.85" text-anchor="start" fill="#11181d">5</text>
+<text x="256.2" y="178.5" font-size="1.85" text-anchor="start" fill="#11181d">pc</text>
+<text x="278.2" y="178.5" font-size="1.85" text-anchor="start" fill="#11181d">4,000</text>
+<text x="300.2" y="178.5" font-size="1.85" text-anchor="start" fill="#11181d">20,000</text>
+<text x="324.2" y="178.5" font-size="1.85" text-anchor="start" fill="#11181d">ME2</text>
+<text x="16.2" y="185.1" font-size="1.85" text-anchor="start" fill="#11181d">25</text>
+<text x="24.2" y="185.1" font-size="1.85" text-anchor="start" fill="#11181d">PTFE-coated fibreglass open-mesh belt</text>
+<text x="84.2" y="185.1" font-size="1.85" text-anchor="start" fill="#11181d">4 x 4 mm mesh, 260 wide, endless 586 mm, food grade</text>
+<text x="244.2" y="185.1" font-size="1.85" text-anchor="start" fill="#11181d">3</text>
+<text x="256.2" y="185.1" font-size="1.85" text-anchor="start" fill="#11181d">pc</text>
+<text x="278.2" y="185.1" font-size="1.85" text-anchor="start" fill="#11181d">15,000</text>
+<text x="300.2" y="185.1" font-size="1.85" text-anchor="start" fill="#11181d">45,000</text>
+<text x="324.2" y="185.1" font-size="1.85" text-anchor="start" fill="#11181d">ME3</text>
+<text x="16.2" y="191.7" font-size="1.85" text-anchor="start" fill="#11181d">26</text>
+<text x="24.2" y="191.7" font-size="1.85" text-anchor="start" fill="#11181d">Aluminium tube 40 x 2</text>
+<text x="84.2" y="191.7" font-size="1.85" text-anchor="start" fill="#11181d">Rollers, 6 x 270 mm</text>
+<text x="244.2" y="191.7" font-size="1.85" text-anchor="start" fill="#11181d">1</text>
+<text x="256.2" y="191.7" font-size="1.85" text-anchor="start" fill="#11181d">length 2 m</text>
+<text x="278.2" y="191.7" font-size="1.85" text-anchor="start" fill="#11181d">12,000</text>
+<text x="300.2" y="191.7" font-size="1.85" text-anchor="start" fill="#11181d">12,000</text>
+<text x="324.2" y="191.7" font-size="1.85" text-anchor="start" fill="#11181d">ME3</text>
+<text x="16.2" y="198.3" font-size="1.85" text-anchor="start" fill="#11181d">27</text>
+<text x="24.2" y="198.3" font-size="1.85" text-anchor="start" fill="#11181d">Steel shaft 8 mm</text>
+<text x="84.2" y="198.3" font-size="1.85" text-anchor="start" fill="#11181d">Silver steel, 6 x 330 mm</text>
+<text x="244.2" y="198.3" font-size="1.85" text-anchor="start" fill="#11181d">1</text>
+<text x="256.2" y="198.3" font-size="1.85" text-anchor="start" fill="#11181d">length 2 m</text>
+<text x="278.2" y="198.3" font-size="1.85" text-anchor="start" fill="#11181d">6,000</text>
+<text x="300.2" y="198.3" font-size="1.85" text-anchor="start" fill="#11181d">6,000</text>
+<text x="324.2" y="198.3" font-size="1.85" text-anchor="start" fill="#11181d">ME3</text>
+<text x="16.2" y="204.9" font-size="1.85" text-anchor="start" fill="#11181d">28</text>
+<text x="24.2" y="204.9" font-size="1.85" text-anchor="start" fill="#11181d">Bearings 608ZZ</text>
+<text x="84.2" y="204.9" font-size="1.85" text-anchor="start" fill="#11181d">8 x 22 x 7</text>
+<text x="244.2" y="204.9" font-size="1.85" text-anchor="start" fill="#11181d">12</text>
+<text x="256.2" y="204.9" font-size="1.85" text-anchor="start" fill="#11181d">pc</text>
+<text x="278.2" y="204.9" font-size="1.85" text-anchor="start" fill="#11181d">600</text>
+<text x="300.2" y="204.9" font-size="1.85" text-anchor="start" fill="#11181d">7,200</text>
+<text x="324.2" y="204.9" font-size="1.85" text-anchor="start" fill="#11181d">ME3</text>
+<text x="16.2" y="211.5" font-size="1.85" text-anchor="start" fill="#11181d">29</text>
+<text x="24.2" y="211.5" font-size="1.85" text-anchor="start" fill="#11181d">Gear motor (belts)</text>
+<text x="84.2" y="211.5" font-size="1.85" text-anchor="start" fill="#11181d">JGB37-520 12 V 10 rpm, 6 mm D-shaft</text>
+<text x="244.2" y="211.5" font-size="1.85" text-anchor="start" fill="#11181d">3</text>
+<text x="256.2" y="211.5" font-size="1.85" text-anchor="start" fill="#11181d">pc</text>
+<text x="278.2" y="211.5" font-size="1.85" text-anchor="start" fill="#11181d">9,000</text>
+<text x="300.2" y="211.5" font-size="1.85" text-anchor="start" fill="#11181d">27,000</text>
+<text x="324.2" y="211.5" font-size="1.85" text-anchor="start" fill="#11181d">ME3</text>
+<text x="16.2" y="218.1" font-size="1.85" text-anchor="start" fill="#11181d">30</text>
+<text x="24.2" y="218.1" font-size="1.85" text-anchor="start" fill="#11181d">Shaft couplers 6-8 mm</text>
+<text x="84.2" y="218.1" font-size="1.85" text-anchor="start" fill="#11181d">Flexible jaw</text>
+<text x="244.2" y="218.1" font-size="1.85" text-anchor="start" fill="#11181d">3</text>
+<text x="256.2" y="218.1" font-size="1.85" text-anchor="start" fill="#11181d">pc</text>
+<text x="278.2" y="218.1" font-size="1.85" text-anchor="start" fill="#11181d">2,000</text>
+<text x="300.2" y="218.1" font-size="1.85" text-anchor="start" fill="#11181d">6,000</text>
+<text x="324.2" y="218.1" font-size="1.85" text-anchor="start" fill="#11181d">ME3</text>
+<text x="16.2" y="224.7" font-size="1.85" text-anchor="start" fill="#11181d">31</text>
+<text x="24.2" y="224.7" font-size="1.85" text-anchor="start" fill="#11181d">Stainless rod 10 x 10 + 2 mm wire</text>
+<text x="84.2" y="224.7" font-size="1.85" text-anchor="start" fill="#11181d">Combs</text>
+<text x="244.2" y="224.7" font-size="1.85" text-anchor="start" fill="#11181d">1</text>
+<text x="256.2" y="224.7" font-size="1.85" text-anchor="start" fill="#11181d">lot</text>
+<text x="278.2" y="224.7" font-size="1.85" text-anchor="start" fill="#11181d">8,000</text>
+<text x="300.2" y="224.7" font-size="1.85" text-anchor="start" fill="#11181d">8,000</text>
+<text x="324.2" y="224.7" font-size="1.85" text-anchor="start" fill="#11181d">ME3</text>
+<text x="16.2" y="231.3" font-size="1.85" text-anchor="start" fill="#11181d">32</text>
+<text x="24.2" y="231.3" font-size="1.85" text-anchor="start" fill="#11181d">Load cells</text>
+<text x="84.2" y="231.3" font-size="1.85" text-anchor="start" fill="#11181d">TAL220B 5 kg bar, with HX711 board</text>
+<text x="244.2" y="231.3" font-size="1.85" text-anchor="start" fill="#11181d">3</text>
+<text x="256.2" y="231.3" font-size="1.85" text-anchor="start" fill="#11181d">set</text>
+<text x="278.2" y="231.3" font-size="1.85" text-anchor="start" fill="#11181d">7,000</text>
+<text x="300.2" y="231.3" font-size="1.85" text-anchor="start" fill="#11181d">21,000</text>
+<text x="324.2" y="231.3" font-size="1.85" text-anchor="start" fill="#11181d">MEE1</text>
+<polygon points="10.0,287.0 410.0,287.0 410.0,10.0 10.0,10.0" fill="none" stroke="#1b2328" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="0.0,297.0 420.0,297.0 420.0,0.0 0.0,0.0" fill="none" stroke="#1b2328" stroke-width="0.05" stroke-linejoin="round"/>
+<polyline points="60.0,287.0 60.0,290.0" fill="none" stroke="#1b2328" stroke-width="0.18" stroke-linejoin="round"/>
+<polyline points="60.0,10.0 60.0,7.0" fill="none" stroke="#1b2328" stroke-width="0.18" stroke-linejoin="round"/>
+<polyline points="110.0,287.0 110.0,290.0" fill="none" stroke="#1b2328" stroke-width="0.18" stroke-linejoin="round"/>
+<polyline points="110.0,10.0 110.0,7.0" fill="none" stroke="#1b2328" stroke-width="0.18" stroke-linejoin="round"/>
+<polyline points="160.0,287.0 160.0,290.0" fill="none" stroke="#1b2328" stroke-width="0.18" stroke-linejoin="round"/>
+<polyline points="160.0,10.0 160.0,7.0" fill="none" stroke="#1b2328" stroke-width="0.18" stroke-linejoin="round"/>
+<polyline points="210.0,287.0 210.0,290.0" fill="none" stroke="#1b2328" stroke-width="0.18" stroke-linejoin="round"/>
+<polyline points="210.0,10.0 210.0,7.0" fill="none" stroke="#1b2328" stroke-width="0.18" stroke-linejoin="round"/>
+<polyline points="260.0,287.0 260.0,290.0" fill="none" stroke="#1b2328" stroke-width="0.18" stroke-linejoin="round"/>
+<polyline points="260.0,10.0 260.0,7.0" fill="none" stroke="#1b2328" stroke-width="0.18" stroke-linejoin="round"/>
+<polyline points="310.0,287.0 310.0,290.0" fill="none" stroke="#1b2328" stroke-width="0.18" stroke-linejoin="round"/>
+<polyline points="310.0,10.0 310.0,7.0" fill="none" stroke="#1b2328" stroke-width="0.18" stroke-linejoin="round"/>
+<polyline points="360.0,287.0 360.0,290.0" fill="none" stroke="#1b2328" stroke-width="0.18" stroke-linejoin="round"/>
+<polyline points="360.0,10.0 360.0,7.0" fill="none" stroke="#1b2328" stroke-width="0.18" stroke-linejoin="round"/>
+<polygon points="220.0,287.0 410.0,287.0 410.0,253.0 220.0,253.0" fill="#ffffff" stroke="#1b2328" stroke-width="0.6" stroke-linejoin="round"/>
+<polyline points="220.0,277.0 410.0,277.0" fill="none" stroke="#1b2328" stroke-width="0.18" stroke-linejoin="round"/>
+<polyline points="220.0,265.0 410.0,265.0" fill="none" stroke="#1b2328" stroke-width="0.18" stroke-linejoin="round"/>
+<polyline points="320.0,287.0 320.0,265.0" fill="none" stroke="#1b2328" stroke-width="0.18" stroke-linejoin="round"/>
+<polyline points="350.0,287.0 350.0,265.0" fill="none" stroke="#1b2328" stroke-width="0.18" stroke-linejoin="round"/>
+<polyline points="380.0,287.0 380.0,265.0" fill="none" stroke="#1b2328" stroke-width="0.18" stroke-linejoin="round"/>
+<text x="222.0" y="257.5" font-size="2.6" text-anchor="start" font-weight="700" fill="#11181d">AUTONOMOUS HYBRID SOLAR DRYER - V5 DESK MVP</text>
+<text x="222.0" y="262.5" font-size="2.0" text-anchor="start" fill="#11181d">Build drawings · team project (ME1-3, MEE1-6) · units: mm</text>
+<text x="222.0" y="271.0" font-size="3.4" text-anchor="start" font-weight="700" fill="#11181d">BILL OF MATERIALS (1/2)</text>
+<text x="222.0" y="275.0" font-size="1.9" text-anchor="start" fill="#11181d">Purchased parts and stock. Prices: rough Ibadan estimates, Dec 2026 - get 3 quotes</text>
+<text x="322.0" y="268.5" font-size="1.7" text-anchor="start" fill="#11181d">SCALE</text>
+<text x="322.0" y="274.5" font-size="3.2" text-anchor="start" font-weight="700" fill="#11181d">NTS</text>
+<text x="352.0" y="268.5" font-size="1.7" text-anchor="start" fill="#11181d">SHEET</text>
+<text x="352.0" y="274.5" font-size="3.2" text-anchor="start" font-weight="700" fill="#11181d">12 of 14</text>
+<text x="382.0" y="268.5" font-size="1.7" text-anchor="start" fill="#11181d">REV</text>
+<text x="382.0" y="274.5" font-size="3.2" text-anchor="start" font-weight="700" fill="#11181d">A</text>
+<text x="222.0" y="281.5" font-size="1.9" text-anchor="start" fill="#11181d">Drawn: Claude for project team   Date: 14 Dec 2026   Checked: ________   Approved: ________</text>
+<text x="222.0" y="285.2" font-size="1.7" text-anchor="start" fill="#11181d">First-angle projection · Do not scale · General tol. ±1 mm (sheet), ±0.5 mm (shafts, bearings)</text>
+<polygon points="388.0,282.5 397.0,281.0 397.0,278.0 388.0,276.5" fill="none" stroke="#1b2328" stroke-width="0.18" stroke-linejoin="round"/>
+<circle cx="403.0" cy="279.5" r="3.0" fill="none" stroke="#1b2328" stroke-width="0.18"/>
+<circle cx="403.0" cy="279.5" r="1.5" fill="none" stroke="#1b2328" stroke-width="0.18"/>
+<polyline points="387.0,279.5 407.5,279.5" fill="none" stroke="#1b2328" stroke-width="0.18" stroke-linejoin="round" stroke-dasharray="6 1.5 1 1.5"/>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTpmZGU5NTkxZi04NWFlLTQzZTUtOWYyOC1hOGMxMTBmZDMxYjkAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaCwhMzFPzDRPueJlRsXrewwAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDoyZWE2NzE3ZC0xNjhhLTQwYTUtYjhjZi0wY2Q1MWJiYjcxZDhscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNo20bJIYvKX7Hx9VdzQieKmwAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggCmDdFQZL+bvlg92fBl7CLbTkVqk83u8+rGXORnHR0gmkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaGe8K16TQgYbWCobGOC570sAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIMb2lM/cYHa/rRi8ygvdr0AI3OgIPmPOb6SUfkfuxU+DZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GYdQZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOmZkZTk1OTFmLTg1YWUtNDNlNS05ZjI4LWE4YzExMGZkMzFiOS9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjUwNWFlYjE5LTFhZDUtNDFmYS04YjZkLTQyYTc3YjBjM2ZiYnJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCAKYN0VBkv5u+WD3Z8GXsIttORWqTze7z6sZc5GcdHSCaJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFgg0DhGt+YzZqLw+5FnCnXWJ2wmQcCu/KK9MRRP9pYVA7eiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFgg2DGmt9+TMmJoK5Yv8zKfXwf5su3+2HennTdyNnX9BsN0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQAJiNQXoDy9T+CV/wLemR/A+PaNN33oJSoSWj5mhyRrgmeM8RLqRmCdfpRm7m7QKxPaBgjdO6xb/NYOLwtJX/u4=</c2pa:manifest></metadata></svg>

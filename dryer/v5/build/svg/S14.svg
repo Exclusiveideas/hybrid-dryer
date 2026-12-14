@@ -1,0 +1,165 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420.0 297.0" font-family="Helvetica, Arial, sans-serif" xmlns:c2pa="http://c2pa.org/manifest">
+<defs><pattern id="h" width="1.6" height="1.6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="1.6" stroke="#59636a" stroke-width="0.12"/></pattern></defs>
+<rect width="420.0" height="297.0" fill="#fff"/>
+<polygon points="15.0,15.0 225.0,15.0 225.0,101.4 15.0,101.4" fill="none" stroke="#1b2328" stroke-width="0.18" stroke-linejoin="round"/>
+<polyline points="15.0,20.4 225.0,20.4" fill="none" stroke="#1b2328" stroke-width="0.25" stroke-linejoin="round"/>
+<polyline points="15.0,25.8 225.0,25.8" fill="none" stroke="#1b2328" stroke-width="0.13" stroke-linejoin="round"/>
+<polyline points="15.0,31.2 225.0,31.2" fill="none" stroke="#1b2328" stroke-width="0.13" stroke-linejoin="round"/>
+<polyline points="15.0,36.6 225.0,36.6" fill="none" stroke="#1b2328" stroke-width="0.13" stroke-linejoin="round"/>
+<polyline points="15.0,42.0 225.0,42.0" fill="none" stroke="#1b2328" stroke-width="0.13" stroke-linejoin="round"/>
+<polyline points="15.0,47.4 225.0,47.4" fill="none" stroke="#1b2328" stroke-width="0.13" stroke-linejoin="round"/>
+<polyline points="15.0,52.8 225.0,52.8" fill="none" stroke="#1b2328" stroke-width="0.13" stroke-linejoin="round"/>
+<polyline points="15.0,58.2 225.0,58.2" fill="none" stroke="#1b2328" stroke-width="0.13" stroke-linejoin="round"/>
+<polyline points="15.0,63.6 225.0,63.6" fill="none" stroke="#1b2328" stroke-width="0.13" stroke-linejoin="round"/>
+<polyline points="15.0,69.0 225.0,69.0" fill="none" stroke="#1b2328" stroke-width="0.13" stroke-linejoin="round"/>
+<polyline points="15.0,74.4 225.0,74.4" fill="none" stroke="#1b2328" stroke-width="0.13" stroke-linejoin="round"/>
+<polyline points="15.0,79.8 225.0,79.8" fill="none" stroke="#1b2328" stroke-width="0.13" stroke-linejoin="round"/>
+<polyline points="15.0,85.2 225.0,85.2" fill="none" stroke="#1b2328" stroke-width="0.13" stroke-linejoin="round"/>
+<polyline points="15.0,90.6 225.0,90.6" fill="none" stroke="#1b2328" stroke-width="0.13" stroke-linejoin="round"/>
+<polyline points="15.0,96.0 225.0,96.0" fill="none" stroke="#1b2328" stroke-width="0.13" stroke-linejoin="round"/>
+<polyline points="55.0,15.0 55.0,101.4" fill="none" stroke="#1b2328" stroke-width="0.13" stroke-linejoin="round"/>
+<polyline points="205.0,15.0 205.0,101.4" fill="none" stroke="#1b2328" stroke-width="0.13" stroke-linejoin="round"/>
+<text x="16.2" y="18.9" font-size="1.9" text-anchor="start" font-weight="700" fill="#11181d">Material</text>
+<text x="56.2" y="18.9" font-size="1.9" text-anchor="start" font-weight="700" fill="#11181d">Pieces (mm)</text>
+<text x="206.2" y="18.9" font-size="1.9" text-anchor="start" font-weight="700" fill="#11181d">For</text>
+<text x="16.2" y="24.3" font-size="1.9" text-anchor="start" fill="#11181d">MS SHS 20x20x1.5</text>
+<text x="56.2" y="24.3" font-size="1.9" text-anchor="start" fill="#11181d">see sheet 4 (frame cut list)</text>
+<text x="206.2" y="24.3" font-size="1.9" text-anchor="start" fill="#11181d">A frame</text>
+<text x="16.2" y="29.7" font-size="1.9" text-anchor="start" fill="#11181d">Al angle 20x20x2</text>
+<text x="56.2" y="29.7" font-size="1.9" text-anchor="start" fill="#11181d">12 x 340 (panel edges), 4 x 550 (chamber corners), 4 x 380 (drawer runners), 2 x 550 (bay posts)</text>
+<text x="206.2" y="29.7" font-size="1.9" text-anchor="start" fill="#11181d">B, J, D</text>
+<text x="16.2" y="35.1" font-size="1.9" text-anchor="start" fill="#11181d">Al flat 40x3</text>
+<text x="56.2" y="35.1" font-size="1.9" text-anchor="start" fill="#11181d">6 x 266 side plates</text>
+<text x="206.2" y="35.1" font-size="1.9" text-anchor="start" fill="#11181d">E</text>
+<text x="16.2" y="40.5" font-size="1.9" text-anchor="start" fill="#11181d">Al SHS 20x20x1.5</text>
+<text x="56.2" y="40.5" font-size="1.9" text-anchor="start" fill="#11181d">3 x 48 arms</text>
+<text x="206.2" y="40.5" font-size="1.9" text-anchor="start" fill="#11181d">E</text>
+<text x="16.2" y="45.9" font-size="1.9" text-anchor="start" fill="#11181d">Al tube 40x2</text>
+<text x="56.2" y="45.9" font-size="1.9" text-anchor="start" fill="#11181d">6 x 270 rollers</text>
+<text x="206.2" y="45.9" font-size="1.9" text-anchor="start" fill="#11181d">E</text>
+<text x="16.2" y="51.3" font-size="1.9" text-anchor="start" fill="#11181d">Al tube 28x1</text>
+<text x="56.2" y="51.3" font-size="1.9" text-anchor="start" fill="#11181d">5 x 520 wax tubes + 10 caps</text>
+<text x="206.2" y="51.3" font-size="1.9" text-anchor="start" fill="#11181d">D</text>
+<text x="16.2" y="56.7" font-size="1.9" text-anchor="start" fill="#11181d">Al tube 20x0.8</text>
+<text x="56.2" y="56.7" font-size="1.9" text-anchor="start" fill="#11181d">6 x 520 inner pipes</text>
+<text x="206.2" y="56.7" font-size="1.9" text-anchor="start" fill="#11181d">C</text>
+<text x="16.2" y="62.1" font-size="1.9" text-anchor="start" fill="#11181d">Silver steel 8 mm</text>
+<text x="56.2" y="62.1" font-size="1.9" text-anchor="start" fill="#11181d">3 x 336 drive shafts, 3 x 290 idler shafts</text>
+<text x="206.2" y="62.1" font-size="1.9" text-anchor="start" fill="#11181d">E</text>
+<text x="16.2" y="67.5" font-size="1.9" text-anchor="start" fill="#11181d">SS rod 12 mm</text>
+<text x="56.2" y="67.5" font-size="1.9" text-anchor="start" fill="#11181d">7 x 100 channel rollers</text>
+<text x="206.2" y="67.5" font-size="1.9" text-anchor="start" fill="#11181d">G</text>
+<text x="16.2" y="72.9" font-size="1.9" text-anchor="start" fill="#11181d">SS 304 0.6 sheet</text>
+<text x="56.2" y="72.9" font-size="1.9" text-anchor="start" fill="#11181d">hopper 4 panels, 3 unload chutes 240 x 130, 3 lips 210 x 65, bucket, throat, trapdoor</text>
+<text x="206.2" y="72.9" font-size="1.9" text-anchor="start" fill="#11181d">G, H, J</text>
+<text x="16.2" y="78.3" font-size="1.9" text-anchor="start" fill="#11181d">Al 0.5 sheet</text>
+<text x="56.2" y="78.3" font-size="1.9" text-anchor="start" fill="#11181d">chamber inner skins (sheet 5 sizes + 25 mm returns)</text>
+<text x="206.2" y="78.3" font-size="1.9" text-anchor="start" fill="#11181d">B</text>
+<text x="16.2" y="83.7" font-size="1.9" text-anchor="start" fill="#11181d">Galv 0.5 sheet</text>
+<text x="56.2" y="83.7" font-size="1.9" text-anchor="start" fill="#11181d">chamber outer skins, plenum, riser, junction, ducts</text>
+<text x="206.2" y="83.7" font-size="1.9" text-anchor="start" fill="#11181d">B, D</text>
+<text x="16.2" y="89.1" font-size="1.9" text-anchor="start" fill="#11181d">Rockwool 25</text>
+<text x="56.2" y="89.1" font-size="1.9" text-anchor="start" fill="#11181d">chamber panels, plenum, riser, junction, doors</text>
+<text x="206.2" y="89.1" font-size="1.9" text-anchor="start" fill="#11181d">B, D</text>
+<text x="16.2" y="94.5" font-size="1.9" text-anchor="start" fill="#11181d">Ply 12</text>
+<text x="56.2" y="94.5" font-size="1.9" text-anchor="start" fill="#11181d">deck 620 x 380</text>
+<text x="206.2" y="94.5" font-size="1.9" text-anchor="start" fill="#11181d">A</text>
+<text x="16.2" y="99.9" font-size="1.9" text-anchor="start" fill="#11181d">Ply 6 + mirror Al</text>
+<text x="56.2" y="99.9" font-size="1.9" text-anchor="start" fill="#11181d">reflector deck 510 x 420</text>
+<text x="206.2" y="99.9" font-size="1.9" text-anchor="start" fill="#11181d">C</text>
+<polygon points="230.0,15.0 386.0,15.0 386.0,63.6 230.0,63.6" fill="none" stroke="#1b2328" stroke-width="0.18" stroke-linejoin="round"/>
+<polyline points="230.0,20.4 386.0,20.4" fill="none" stroke="#1b2328" stroke-width="0.25" stroke-linejoin="round"/>
+<polyline points="230.0,25.8 386.0,25.8" fill="none" stroke="#1b2328" stroke-width="0.13" stroke-linejoin="round"/>
+<polyline points="230.0,31.2 386.0,31.2" fill="none" stroke="#1b2328" stroke-width="0.13" stroke-linejoin="round"/>
+<polyline points="230.0,36.6 386.0,36.6" fill="none" stroke="#1b2328" stroke-width="0.13" stroke-linejoin="round"/>
+<polyline points="230.0,42.0 386.0,42.0" fill="none" stroke="#1b2328" stroke-width="0.13" stroke-linejoin="round"/>
+<polyline points="230.0,47.4 386.0,47.4" fill="none" stroke="#1b2328" stroke-width="0.13" stroke-linejoin="round"/>
+<polyline points="230.0,52.8 386.0,52.8" fill="none" stroke="#1b2328" stroke-width="0.13" stroke-linejoin="round"/>
+<polyline points="230.0,58.2 386.0,58.2" fill="none" stroke="#1b2328" stroke-width="0.13" stroke-linejoin="round"/>
+<polyline points="246.0,15.0 246.0,63.6" fill="none" stroke="#1b2328" stroke-width="0.13" stroke-linejoin="round"/>
+<polyline points="326.0,15.0 326.0,63.6" fill="none" stroke="#1b2328" stroke-width="0.13" stroke-linejoin="round"/>
+<text x="231.2" y="18.9" font-size="1.9" text-anchor="start" font-weight="700" fill="#11181d">Mark</text>
+<text x="247.2" y="18.9" font-size="1.9" text-anchor="start" font-weight="700" fill="#11181d">Printed part (PETG/ASA - never PLA)</text>
+<text x="327.2" y="18.9" font-size="1.9" text-anchor="start" font-weight="700" fill="#11181d">Notes</text>
+<text x="231.2" y="24.3" font-size="1.9" text-anchor="start" fill="#11181d">G-03</text>
+<text x="247.2" y="24.3" font-size="1.9" text-anchor="start" fill="#11181d">Pocket wheel housing</text>
+<text x="327.2" y="24.3" font-size="1.9" text-anchor="start" fill="#11181d">PETG, 40% infill</text>
+<text x="231.2" y="29.7" font-size="1.9" text-anchor="start" fill="#11181d">G-04</text>
+<text x="247.2" y="29.7" font-size="1.9" text-anchor="start" fill="#11181d">Pocket wheel 70 dia, 6 pockets</text>
+<text x="327.2" y="29.7" font-size="1.9" text-anchor="start" fill="#11181d">PETG, food-safe filament</text>
+<text x="231.2" y="35.1" font-size="1.9" text-anchor="start" fill="#11181d">G-06</text>
+<text x="247.2" y="35.1" font-size="1.9" text-anchor="start" fill="#11181d">Roller channel side plates (x2)</text>
+<text x="327.2" y="35.1" font-size="1.9" text-anchor="start" fill="#11181d">PETG</text>
+<text x="231.2" y="40.5" font-size="1.9" text-anchor="start" fill="#11181d">G-20</text>
+<text x="247.2" y="40.5" font-size="1.9" text-anchor="start" fill="#11181d">Camera hood</text>
+<text x="327.2" y="40.5" font-size="1.9" text-anchor="start" fill="#11181d">PETG, black</text>
+<text x="231.2" y="45.9" font-size="1.9" text-anchor="start" fill="#11181d">H-05</text>
+<text x="247.2" y="45.9" font-size="1.9" text-anchor="start" fill="#11181d">Lift carriage</text>
+<text x="327.2" y="45.9" font-size="1.9" text-anchor="start" fill="#11181d">PETG, 60% infill</text>
+<text x="231.2" y="51.3" font-size="1.9" text-anchor="start" fill="#11181d">C-04</text>
+<text x="247.2" y="51.3" font-size="1.9" text-anchor="start" fill="#11181d">Tube end clips (x6)</text>
+<text x="327.2" y="51.3" font-size="1.9" text-anchor="start" fill="#11181d">PETG</text>
+<text x="231.2" y="56.7" font-size="1.9" text-anchor="start" fill="#11181d">J-04</text>
+<text x="247.2" y="56.7" font-size="1.9" text-anchor="start" fill="#11181d">Run lids with chute port (x3)</text>
+<text x="327.2" y="56.7" font-size="1.9" text-anchor="start" fill="#11181d">PETG, food-safe</text>
+<text x="231.2" y="62.1" font-size="1.9" text-anchor="start" fill="#11181d">-</text>
+<text x="247.2" y="62.1" font-size="1.9" text-anchor="start" fill="#11181d">Cable clips, sensor mounts</text>
+<text x="327.2" y="62.1" font-size="1.9" text-anchor="start" fill="#11181d">PETG</text>
+<text x="230.0" y="72.0" font-size="2.6" text-anchor="start" font-weight="700" fill="#11181d">BUILD ORDER</text>
+<text x="230.0" y="76.5" font-size="2.1" text-anchor="start" fill="#11181d">1. Weld and paint the frame (S04). Fit deck, base floor and panels.</text>
+<text x="230.0" y="80.18" font-size="2.1" text-anchor="start" fill="#11181d">2. Build the chamber panels and shelves (S05); seal with RTV; hang the doors.</text>
+<text x="230.0" y="83.85" font-size="2.1" text-anchor="start" fill="#11181d">3. Build plenum, riser, bay and junction box (S07); fill and cap wax tubes; fit dampers.</text>
+<text x="230.0" y="87.53" font-size="2.1" text-anchor="start" fill="#11181d">4. Build the three belt modules (S08) on the bench; hang each from its load cell; check free swing.</text>
+<text x="230.0" y="91.2" font-size="2.1" text-anchor="start" fill="#11181d">5. Fit chutes and drawer runners (S10).</text>
+<text x="230.0" y="94.88" font-size="2.1" text-anchor="start" fill="#11181d">6. Build the collector deck, manifold and wing (S06); pressure-test with the fan for leaks (smoke test).</text>
+<text x="230.0" y="98.55" font-size="2.1" text-anchor="start" fill="#11181d">7. Build the sort tower and lift (S09); home and calibrate the lift.</text>
+<text x="230.0" y="102.23" font-size="2.1" text-anchor="start" fill="#11181d">8. Wire the base (S11); test each motor, servo and sensor alone; then the safety cut-outs.</text>
+<text x="230.0" y="105.9" font-size="2.1" text-anchor="start" fill="#11181d">9. First hot run empty: log every temperature for one sunny day before loading food.</text>
+<text x="15.0" y="107.0" font-size="2.6" text-anchor="start" font-weight="700" fill="#11181d">GENERAL NOTES</text>
+<text x="15.0" y="111.5" font-size="2.1" text-anchor="start" fill="#11181d">1. All dimensions in millimetres. Do not scale from the drawing.</text>
+<text x="15.0" y="115.18" font-size="2.1" text-anchor="start" fill="#11181d">2. Frame: MS SHS 20 x 20 x 1.5, MIG or stick welded, ground flush, red-oxide primer + enamel.</text>
+<text x="15.0" y="118.85" font-size="2.1" text-anchor="start" fill="#11181d">3. Chamber panels: 0.5 Al inner skin (food side) / 25 rockwool / 0.5 galvanised outer, pop-riveted to 20 x 20 Al angle edges.</text>
+<text x="15.0" y="122.53" font-size="2.1" text-anchor="start" fill="#11181d">4. Seal every panel joint and duct with high-temp RTV silicone (280 C). Air leaks are the biggest heat loss.</text>
+<text x="15.0" y="126.2" font-size="2.1" text-anchor="start" fill="#11181d">5. Nothing made of PLA inside or near the hot air. Printed parts: PETG or ASA only.</text>
+<text x="15.0" y="129.88" font-size="2.1" text-anchor="start" fill="#11181d">6. Motors, servos and load cells sit outside the hot air (rated to 50-60 C).</text>
+<text x="15.0" y="133.55" font-size="2.1" text-anchor="start" fill="#11181d">7. Never let the main fan stop in sunshine: empty evacuated tubes pass 150 C. KSD301 at 80 C forces the fan on.</text>
+<text x="15.0" y="137.23" font-size="2.1" text-anchor="start" fill="#11181d">8. General tolerance +/- 1 mm on sheet work, +/- 0.5 mm on shafts, bearings and lift.</text>
+<polygon points="10.0,287.0 410.0,287.0 410.0,10.0 10.0,10.0" fill="none" stroke="#1b2328" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="0.0,297.0 420.0,297.0 420.0,0.0 0.0,0.0" fill="none" stroke="#1b2328" stroke-width="0.05" stroke-linejoin="round"/>
+<polyline points="60.0,287.0 60.0,290.0" fill="none" stroke="#1b2328" stroke-width="0.18" stroke-linejoin="round"/>
+<polyline points="60.0,10.0 60.0,7.0" fill="none" stroke="#1b2328" stroke-width="0.18" stroke-linejoin="round"/>
+<polyline points="110.0,287.0 110.0,290.0" fill="none" stroke="#1b2328" stroke-width="0.18" stroke-linejoin="round"/>
+<polyline points="110.0,10.0 110.0,7.0" fill="none" stroke="#1b2328" stroke-width="0.18" stroke-linejoin="round"/>
+<polyline points="160.0,287.0 160.0,290.0" fill="none" stroke="#1b2328" stroke-width="0.18" stroke-linejoin="round"/>
+<polyline points="160.0,10.0 160.0,7.0" fill="none" stroke="#1b2328" stroke-width="0.18" stroke-linejoin="round"/>
+<polyline points="210.0,287.0 210.0,290.0" fill="none" stroke="#1b2328" stroke-width="0.18" stroke-linejoin="round"/>
+<polyline points="210.0,10.0 210.0,7.0" fill="none" stroke="#1b2328" stroke-width="0.18" stroke-linejoin="round"/>
+<polyline points="260.0,287.0 260.0,290.0" fill="none" stroke="#1b2328" stroke-width="0.18" stroke-linejoin="round"/>
+<polyline points="260.0,10.0 260.0,7.0" fill="none" stroke="#1b2328" stroke-width="0.18" stroke-linejoin="round"/>
+<polyline points="310.0,287.0 310.0,290.0" fill="none" stroke="#1b2328" stroke-width="0.18" stroke-linejoin="round"/>
+<polyline points="310.0,10.0 310.0,7.0" fill="none" stroke="#1b2328" stroke-width="0.18" stroke-linejoin="round"/>
+<polyline points="360.0,287.0 360.0,290.0" fill="none" stroke="#1b2328" stroke-width="0.18" stroke-linejoin="round"/>
+<polyline points="360.0,10.0 360.0,7.0" fill="none" stroke="#1b2328" stroke-width="0.18" stroke-linejoin="round"/>
+<polygon points="220.0,287.0 410.0,287.0 410.0,253.0 220.0,253.0" fill="#ffffff" stroke="#1b2328" stroke-width="0.6" stroke-linejoin="round"/>
+<polyline points="220.0,277.0 410.0,277.0" fill="none" stroke="#1b2328" stroke-width="0.18" stroke-linejoin="round"/>
+<polyline points="220.0,265.0 410.0,265.0" fill="none" stroke="#1b2328" stroke-width="0.18" stroke-linejoin="round"/>
+<polyline points="320.0,287.0 320.0,265.0" fill="none" stroke="#1b2328" stroke-width="0.18" stroke-linejoin="round"/>
+<polyline points="350.0,287.0 350.0,265.0" fill="none" stroke="#1b2328" stroke-width="0.18" stroke-linejoin="round"/>
+<polyline points="380.0,287.0 380.0,265.0" fill="none" stroke="#1b2328" stroke-width="0.18" stroke-linejoin="round"/>
+<text x="222.0" y="257.5" font-size="2.6" text-anchor="start" font-weight="700" fill="#11181d">AUTONOMOUS HYBRID SOLAR DRYER - V5 DESK MVP</text>
+<text x="222.0" y="262.5" font-size="2.0" text-anchor="start" fill="#11181d">Build drawings · team project (ME1-3, MEE1-6) · units: mm</text>
+<text x="222.0" y="271.0" font-size="3.4" text-anchor="start" font-weight="700" fill="#11181d">CUT LIST, PRINTED PARTS AND BUILD ORDER</text>
+<text x="222.0" y="275.0" font-size="1.9" text-anchor="start" fill="#11181d">Read with the BOM</text>
+<text x="322.0" y="268.5" font-size="1.7" text-anchor="start" fill="#11181d">SCALE</text>
+<text x="322.0" y="274.5" font-size="3.2" text-anchor="start" font-weight="700" fill="#11181d">NTS</text>
+<text x="352.0" y="268.5" font-size="1.7" text-anchor="start" fill="#11181d">SHEET</text>
+<text x="352.0" y="274.5" font-size="3.2" text-anchor="start" font-weight="700" fill="#11181d">14 of 14</text>
+<text x="382.0" y="268.5" font-size="1.7" text-anchor="start" fill="#11181d">REV</text>
+<text x="382.0" y="274.5" font-size="3.2" text-anchor="start" font-weight="700" fill="#11181d">A</text>
+<text x="222.0" y="281.5" font-size="1.9" text-anchor="start" fill="#11181d">Drawn: Claude for project team   Date: 14 Dec 2026   Checked: ________   Approved: ________</text>
+<text x="222.0" y="285.2" font-size="1.7" text-anchor="start" fill="#11181d">First-angle projection · Do not scale · General tol. ±1 mm (sheet), ±0.5 mm (shafts, bearings)</text>
+<polygon points="388.0,282.5 397.0,281.0 397.0,278.0 388.0,276.5" fill="none" stroke="#1b2328" stroke-width="0.18" stroke-linejoin="round"/>
+<circle cx="403.0" cy="279.5" r="3.0" fill="none" stroke="#1b2328" stroke-width="0.18"/>
+<circle cx="403.0" cy="279.5" r="1.5" fill="none" stroke="#1b2328" stroke-width="0.18"/>
+<polyline points="387.0,279.5 407.5,279.5" fill="none" stroke="#1b2328" stroke-width="0.18" stroke-linejoin="round" stroke-dasharray="6 1.5 1 1.5"/>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTowNmZkMmVhOC0yZDI0LTRiZGQtYjU1ZS00MTI1NDRkMGJjNTkAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaLJEjT/P/rDrJXwnmxyVXmcAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDowYWU5ZDhiOC1iMmEyLTQwYWMtYjc1Zi02Njg0M2MxNjZhZjlscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNomt1q5lJzfgMtIBpWpQSoCgAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggWmr9XjUtfyha4c6lMmyhhH+Yk4wpAhkZSQI2ZfjO71ekZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaGMOxFsVnTkcPZp61JJ6vZAAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIFg9UXKIjT1IaIFjeilBSdQwAS/Q1Nfwhf2UOqaTBrfNZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GUpzZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjA2ZmQyZWE4LTJkMjQtNGJkZC1iNTVlLTQxMjU0NGQwYmM1OS9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjdkNmNjZDc5LWQ5Y2MtNDI0Mi1hODMxLTc2OWQ1YTY2Y2ZhMHJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCBaav1eNS1/KFrhzqUybKGEf5iTjCkCGRlJAjZl+M7vV6JjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggUcI0+RSlB9p1OCnryL8rCyYNlaDrtC6D0mmhiv9aFvmiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggDXyoZgYi6SEVRtBOMVZfcRTwk/zBzvOzH/xar0WpyS50Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQCBMDCaUFum56xC2DdNBgnljPZf4zOWDOMjRiaO3MfOiMRR/gjhYRLyuD6JESNYaE+yHVcZ0iJTeN3J8P2YpDUY=</c2pa:manifest></metadata></svg>

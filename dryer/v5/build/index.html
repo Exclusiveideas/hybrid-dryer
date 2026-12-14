@@ -1,0 +1,259 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta charset="utf-8">
+<title>V5 build guide</title>
+<meta name="claude:search" content="Build guide for a desk-size hybrid solar dryer: a measured 3D model where every part shows its size and position in millimetres, fourteen engineering drawing sheets, a bill of materials and a build order. Looks like an engineering drawing set with a title block, red dimension lines and a part-by-part parts list. Also called a CAD drawing pack, fabrication drawings or assembly manual.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Barlow+Condensed:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: a fabrication drawing pack handed to a workshop
+   IDEA an engineering drawing set: white sheet, ink line work, red dimension lines, a title block
+   PICTURE the measured 3D model; tap any part and its X/Y/Z sizes are drawn on it in red
+   COLOUR paper white, ink #15191c, dimension red #a3271b, chamber green #2f5e58
+   TYPE Barlow Condensed (drawing lettering) + Barlow
+   LAYOUT laptop: title block row, model 2/3 + part card 1/3; phone: title, model, card, then sheets, BOM */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#101315);--ink:light-dark(#15191c,#e6eaec);--mute:light-dark(#5a646b,#9aa6ad);--line:light-dark(#cfd5d9,#2c3438);--red:light-dark(#a3271b,#ff7a66);--green:light-dark(#2f5e58,#7cc3b8);--panel:light-dark(#f5f7f8,#171c1f);--stage:light-dark(#eef1ef,#1a2023)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.5 "Barlow",system-ui,sans-serif;overflow-x:clip;margin:0}
+h1,h2,h3{font-family:"Barlow Condensed","Arial Narrow",sans-serif;font-weight:600;line-height:1.05;letter-spacing:-.01em;margin:0}
+.band{padding-block:clamp(20px,3vw,40px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+.tb{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:18px;align-items:end;border:2px solid var(--ink);padding:14px 18px}
+.tb h1{font-size:clamp(32px,4.4vw,48px)}
+.tb p{margin:6px 0 0;color:var(--mute);max-width:70ch}
+.facts{display:grid;grid-template-columns:repeat(4,max-content);gap:8px 0;border-left:1px solid var(--line)}
+.facts div{padding:2px 14px;border-right:1px solid var(--line)}
+.facts b{display:block;font:600 24px "Barlow Condensed",sans-serif;white-space:nowrap}
+.facts span{font-size:13px;color:var(--mute);white-space:nowrap}
+.dl{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.dl a{font-weight:600;color:var(--ink);text-decoration:none;border:1px solid var(--ink);padding:7px 12px;font-size:14px}
+.dl a.main{background:var(--ink);color:var(--bg)}
+.dl a:hover{border-color:var(--red);color:var(--red)}.dl a.main:hover{background:var(--red);color:#fff}
+.main3d{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:16px;margin-top:16px}
+.fig{position:relative;min-height:560px;background:var(--stage);border:1px solid var(--line)}
+.fig canvas{position:absolute;inset:0;width:100%;height:100%;display:block;touch-action:none}
+#labels{position:absolute;inset:0;pointer-events:none;overflow:hidden}
+.dim{position:absolute;transform:translate(-50%,-50%);background:var(--bg);color:var(--red);font:600 13px "Barlow",sans-serif;padding:1px 5px;border:1px solid var(--red);white-space:nowrap}
+.tools{position:absolute;left:10px;top:10px;display:flex;flex-wrap:wrap;gap:6px;max-width:calc(100% - 20px)}
+.tools button,.seg button{font:500 13px "Barlow",sans-serif;background:var(--bg);color:var(--ink);border:1px solid var(--line);padding:6px 10px;cursor:pointer;min-height:34px}
+.tools button[aria-pressed=true],.seg button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.hint{position:absolute;right:10px;bottom:10px;font-size:13px;color:var(--mute);background:var(--bg);padding:3px 8px;border:1px solid var(--line)}
+.card{border:1px solid var(--line);background:var(--panel);padding:16px;display:flex;flex-direction:column;gap:12px}
+.card label{font-size:13px;color:var(--mute);display:block;margin-bottom:4px}
+select{width:100%;font:16px "Barlow",sans-serif;padding:8px;border:1px solid var(--line);background:var(--bg);color:var(--ink)}
+.part h3{font-size:26px}
+.own{display:inline-block;background:var(--ink);color:var(--bg);font-weight:600;font-size:13px;padding:1px 8px;margin-bottom:6px}
+.kv{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 12px;font-size:15px;margin:10px 0 0}
+.kv dt{color:var(--mute)}.kv dd{margin:0;font-variant-numeric:tabular-nums}
+.big{display:grid;grid-template-columns:repeat(3,1fr);border:1px solid var(--red);margin-top:10px}
+.big div{padding:6px 8px;border-right:1px solid var(--red)}.big div:last-child{border:0}
+.big b{display:block;font:600 26px "Barlow Condensed",sans-serif;color:var(--red);white-space:nowrap}
+.big span{font-size:13px;color:var(--mute)}
+.list{font-size:14px;max-height:220px;overflow:auto;border-top:1px solid var(--line);padding-top:6px}
+.list button{display:grid;grid-template-columns:52px minmax(0,1fr) auto;gap:8px;width:100%;text-align:left;background:none;border:0;color:var(--ink);font:14px "Barlow",sans-serif;padding:5px 2px;border-bottom:1px solid var(--line);cursor:pointer}
+.list button:hover,.list button[aria-current=true]{color:var(--red)}
+.list i{font-style:normal;color:var(--mute);white-space:nowrap}
+h2{font-size:clamp(26px,3vw,34px);margin-bottom:12px}
+.sec-head{display:flex;justify-content:space-between;align-items:end;gap:12px;flex-wrap:wrap;margin-bottom:12px}
+.sec-head h2{margin:0}
+.sheets{display:grid;grid-template-columns:minmax(0,1fr) 260px;gap:16px}
+.viewer{border:1px solid var(--line);background:#fff;position:relative}
+.viewer img{display:block;width:100%;height:auto}
+.thumbs{display:flex;flex-direction:column;gap:6px;max-height:640px;overflow:auto}
+.thumbs button{display:grid;grid-template-columns:44px minmax(0,1fr);gap:8px;align-items:center;text-align:left;background:var(--bg);color:var(--ink);border:1px solid var(--line);padding:8px;cursor:pointer;font:15px "Barlow",sans-serif}
+.thumbs button b{font:600 20px "Barlow Condensed",sans-serif;color:var(--mute)}
+.thumbs button[aria-current=true]{border-color:var(--red)}.thumbs button[aria-current=true] b{color:var(--red)}
+.thumbs small{display:block;color:var(--mute);font-size:13px}
+.scroll{overflow-x:auto;border:1px solid var(--line)}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{padding:7px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{font-weight:600;background:var(--panel)}
+td.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+tfoot td{font-weight:600;border-top:2px solid var(--ink)}
+.seg{display:flex;flex-wrap:wrap;gap:4px}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px}
+ol.steps{margin:0;padding-left:22px}ol.steps li{margin:0 0 8px}
+.note{font-size:13px;color:var(--mute);margin-top:8px}
+@media(max-width:900px){.main3d,.sheets,.two{grid-template-columns:minmax(0,1fr)}.fig{min-height:420px}.thumbs{flex-direction:row;overflow-x:auto;max-height:none;scroll-snap-type:x mandatory}.thumbs button{min-width:220px;scroll-snap-align:start}.tb{grid-template-columns:minmax(0,1fr)}.facts{grid-template-columns:repeat(2,minmax(0,1fr))}.facts b,.facts span{white-space:normal}}
+@media(max-width:600px){table{font-size:13px}th,td{padding:6px 4px}.stack thead{display:none}.stack tr{display:grid;padding-block:8px;border-bottom:1px solid var(--line)}.stack td{display:flex;justify-content:space-between;gap:12px;border:0;padding:2px 4px}.stack td::before{content:attr(data-l);color:var(--mute)}.fig{min-height:360px}}
+.v5crumb{font:14px "Barlow",sans-serif;color:var(--mute);margin-bottom:12px}
+.v5crumb a{color:var(--mute);text-decoration:none;border-bottom:1px solid var(--line);padding-bottom:1px}
+.v5crumb a:hover{color:var(--red);border-color:var(--red)}
+</style>
+</head>
+<body>
+
+<section class="band"><div class="wrap">
+ <div class="v5crumb"><a href="/dryer/v5">← Back to V5 overview</a></div>
+ <header class="tb">
+  <div>
+   <h1>V5 desk dryer: build guide</h1>
+   <p>Every part in millimetres, from one master specification. Tap a part in the model to see its size and position; the drawing sheets, AutoCAD files and parts list below all use the same numbers.</p>
+   <nav class="dl" aria-label="Downloads">
+    <a class="main" href="/dryer/v5/downloads/V5-build-drawings.pdf" download>PDF drawing set (14 sheets)</a>
+    <a href="/dryer/v5/downloads/V5-DXF-drawings.zip" download>AutoCAD DXF files (.zip)</a>
+    <a href="/dryer/v5/downloads/V5-BOM.csv" download>BOM (.csv)</a>
+    <a href="/dryer/v5/downloads/V5-parts-list.csv" download>Parts list with sizes (.csv)</a>
+   </nav>
+  </div>
+  <div class="facts">
+   <div><b>800 × 420 × 960</b><span>W × D × H, mm</span></div>
+   <div><b id="fParts">257</b><span>modelled parts</span></div>
+   <div><b>14</b><span>drawing sheets</span></div>
+   <div><b id="fCost">₦1.11M</b><span>BOM estimate</span></div>
+  </div>
+ </header>
+
+ <div class="main3d">
+  <div class="fig" id="fig">
+   <div class="tools" role="toolbar" aria-label="Model view">
+    <button id="tDims" aria-pressed="true">Overall dimensions</button>
+    <button id="tCut" aria-pressed="false">Cutaway</button>
+    <button id="tIso" aria-pressed="true">Isolate selection</button>
+    <button id="tReset">Reset view</button>
+   </div>
+   <div id="labels"></div>
+   <div class="hint" id="hint">Loading model…</div>
+  </div>
+  <aside class="card" aria-live="polite">
+   <div><label for="selGroup">Sub-assembly</label><select id="selGroup"><option value="">Whole machine</option></select></div>
+   <div><label for="selPerson">Team member</label><select id="selPerson"><option value="">Everyone</option></select></div>
+   <div class="part" id="part"></div>
+   <div class="list" id="list" aria-label="Parts in view"></div>
+  </aside>
+ </div>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="wrap">
+ <div class="sec-head"><h2 id="sheets">Drawing sheets</h2><span class="note" style="margin:0">A3, first-angle projection, millimetres. The AutoCAD DXF files open at 1:1, one layer per sub-assembly.</span></div>
+ <div class="sheets">
+  <div class="viewer"><img id="sheetImg" alt="Drawing sheet" src="/dryer/v5/build/svg/S01.svg"></div>
+  <div class="thumbs" id="thumbs"></div>
+ </div>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="wrap">
+ <div class="sec-head"><h2 id="bom">Bill of materials</h2><div class="seg" id="ownSeg" role="group" aria-label="Filter by owner"></div></div>
+ <div class="scroll"><table class="stack"><thead><tr><th>Item</th><th>Specification</th><th>Qty</th><th>Owner</th><th class="n">Total ₦</th></tr></thead><tbody id="bomBody"></tbody><tfoot><tr><td colspan="4">Total shown</td><td class="n" id="bomTot"></td></tr></tfoot></table></div>
+ <p class="note">Prices are rough Ibadan estimates for December 2026, for planning only. Get three quotes per line and add 10% contingency.</p>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="wrap two">
+ <div><h2>Build order</h2><ol class="steps" id="order"></ol></div>
+ <div><h2>Shop rules</h2><ol class="steps" id="notes"></ol></div>
+</div></section>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/math/ConvexHull.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/geometries/ConvexGeometry.js"></script>
+<script>
+{
+const $=s=>document.querySelector(s);
+const esc=v=>String(v).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const ORDER=["Weld and paint the frame (sheet 4). Fit the deck, base floor and panels.","Build the chamber panels and shelves (sheet 5); seal with RTV; hang the doors.","Build the plenum, riser, motor bay and junction box (sheet 7); fill and cap the wax tubes; fit the dampers.","Build the three belt modules on the bench (sheet 8); hang each from its load cell and check it swings free.","Fit the unload chutes and drawer runners (sheet 10).","Build the reflector deck, manifold and wing (sheet 6); smoke-test with the fan for leaks.","Build the sort tower and lift (sheet 9); home and calibrate the lift.","Wire the base (sheet 11); test each motor, servo and sensor alone, then the safety cut-outs.","First hot run empty: log every temperature for one sunny day before loading food."];
+const COL={steel:0x7d878e,alu:0xc4cbd0,panel:0x2f5e58,galv:0x9aa5a5,sheet:0xb5bcbc,glass:0x9fc3dc,glaze:0xcfe6f2,mirror:0xe8ecef,ptfe:0xc9a86a,ss:0xd3d8db,petg:0xe39a4a,pp:0xf4f4f0,wax:0xf2e4bc,gel:0xe0821e,dark:0x2a2f33,rubber:0x1c1e21,ply:0xc8a77a,perf:0xb8c0c0,sensor:0xffffff,loadcell:0x8aa6c8,cam:0x23314f,battery:0x3a3f46,elec:0x5c6f78,fuse:0xe3c24a,estop:0xd4231c,ai:0x5b4a9a,pv:0x1a2b4d};
+const OP={glass:.35,glaze:.2};
+const fig=$("#fig"),lab=$("#labels");
+const ren=new THREE.WebGLRenderer({antialias:true});ren.setPixelRatio(Math.min(devicePixelRatio||1,2));ren.outputEncoding=THREE.sRGBEncoding;fig.prepend(ren.domElement);
+const scene=new THREE.Scene();const cam=new THREE.PerspectiveCamera(35,1,.01,50);
+const ctl=new THREE.OrbitControls(cam,ren.domElement);ctl.enableDamping=true;
+const HOME=[new THREE.Vector3(1.65,1.35,1.75),new THREE.Vector3(.42,.46,-.2)];
+cam.position.copy(HOME[0]);ctl.target.copy(HOME[1]);
+scene.add(new THREE.HemisphereLight(0xffffff,0x8a8a80,.85));const sun=new THREE.DirectionalLight(0xffffff,.75);sun.position.set(2,4,3);scene.add(sun);
+const W3=(x,y,z)=>new THREE.Vector3(x/1000,z/1000,-y/1000);   // spec mm (X right, Y back, Z up) -> scene
+let D=null,meshes=[],sel=null,mode={dims:true,cut:false,iso:true},filt=null;
+function mat(m){const o=OP[m];return new THREE.MeshStandardMaterial({color:COL[m]??0xbbbbbb,roughness:.6,metalness:["steel","alu","ss","mirror","galv"].includes(m)?.4:.05,transparent:!!o,opacity:o??1})}
+function build(p){let g;
+ if(p.kind==="box"){const[b0,b1,c0,c1,d0,d1]=p.b;g=new THREE.BoxGeometry((b1-b0)/1000,(d1-d0)/1000,(c1-c0)/1000);g.translate(...W3((b0+b1)/2,(c0+c1)/2,(d0+d1)/2).toArray())}
+ else if(p.kind==="cyl"){const L=(p.a[1]-p.a[0])/1000,m=(p.a[0]+p.a[1])/2;g=new THREE.CylinderGeometry(p.r/1000,p.r/1000,L,24);let c;
+  if(p.axis==="z"){c=W3(p.c[0],p.c[1],m)}else if(p.axis==="x"){g.rotateZ(Math.PI/2);c=W3(m,p.c[0],p.c[1])}else{g.rotateX(Math.PI/2);c=W3(p.c[0],m,p.c[1])}
+  g.translate(c.x,c.y,c.z)}
+ else{g=new THREE.ConvexGeometry(p.pts.map(q=>W3(...q)))}
+ const me=new THREE.Mesh(g,mat(p.mat));me.userData.p=p;me.add(new THREE.LineSegments(new THREE.EdgesGeometry(g,30),new THREE.LineBasicMaterial({color:0x15191c,transparent:true,opacity:.35})));
+ me.geometry.computeBoundingBox();return me}
+function bb(p){const P=[];if(p.kind==="box"){const[a,b,c,d,e,f]=p.b;return[[a,c,e],[b,d,f]]}
+ if(p.kind==="hull")p.pts.forEach(q=>P.push(q));else{const i="xyz".indexOf(p.axis),o=[0,1,2].filter(k=>k!==i);for(const a of p.a){const q=[0,0,0];q[i]=a;q[o[0]]=p.c[0]-p.r;q[o[1]]=p.c[1]-p.r;P.push(q.slice());q[o[0]]=p.c[0]+p.r;q[o[1]]=p.c[1]+p.r;P.push(q)}}
+ return[[0,1,2].map(k=>Math.min(...P.map(q=>q[k]))),[0,1,2].map(k=>Math.max(...P.map(q=>q[k])))]}
+const r=n=>Math.round(n);
+function boxOf(list){const lo=[1e9,1e9,1e9],hi=[-1e9,-1e9,-1e9];list.forEach(p=>{const[a,b]=bb(p);for(let k=0;k<3;k++){lo[k]=Math.min(lo[k],a[k]);hi[k]=Math.max(hi[k],b[k])}});return[lo,hi]}
+// dimension lines in 3D
+const dimG=new THREE.Group();scene.add(dimG);let dimTags=[];
+function dimLine(a,b,txt){const g=new THREE.BufferGeometry().setFromPoints([a,b]);dimG.add(new THREE.Line(g,new THREE.LineBasicMaterial({color:0xa3271b})));
+ [a,b].forEach(p=>{const t=new THREE.Mesh(new THREE.SphereGeometry(.004,8,6),new THREE.MeshBasicMaterial({color:0xa3271b}));t.position.copy(p);dimG.add(t)});
+ const el=document.createElement("div");el.className="dim";el.textContent=txt;lab.appendChild(el);dimTags.push({el,p:a.clone().lerp(b,.5)})}
+function drawDims(lo,hi,off){dimG.clear();dimTags.forEach(t=>t.el.remove());dimTags=[];const o=off;
+ dimLine(W3(lo[0],lo[1]-o,lo[2]),W3(hi[0],lo[1]-o,lo[2]),`${r(hi[0]-lo[0])} mm`);
+ dimLine(W3(hi[0]+o,lo[1],lo[2]),W3(hi[0]+o,hi[1],lo[2]),`${r(hi[1]-lo[1])} mm`);
+ dimLine(W3(hi[0]+o,lo[1]-o,lo[2]),W3(hi[0]+o,lo[1]-o,hi[2]),`${r(hi[2]-lo[2])} mm`)}
+function refreshDims(){if(sel){const[lo,hi]=boxOf(sel.list);drawDims(lo,hi,Math.max(12,(hi[0]-lo[0])*.06))}
+ else if(mode.dims){drawDims([0,0,0],[800,420,960],40)}else{dimG.clear();dimTags.forEach(t=>t.el.remove());dimTags=[]}}
+function visible(p){if(mode.cut&&(p.cutaway||p.door))return false;if(p.grp==="pv")return false;return true}
+function applyLook(){meshes.forEach(m=>{const p=m.userData.p;m.visible=visible(p);let a=OP[p.mat]??1;
+ const inF=!filt||filt.includes(p.grp);const inS=!sel||sel.list.includes(p);
+ if(!inF)a=Math.min(a,.08);else if(sel&&mode.iso&&!inS)a=Math.min(a,.12);
+ m.material.transparent=a<1;m.material.opacity=a;m.material.depthWrite=a>=.5;m.material.emissive=new THREE.Color(sel&&inS?0x3a0c06:0);m.children[0].visible=a>.3})}
+function grpName(g){const v=D.groups[g];return v?v[1]:g}
+function showPart(title,owner,list,extra){const[lo,hi]=boxOf(list);const who=D.people.find(q=>q[0]===owner);
+ $("#part").innerHTML=`<span class="own">${esc(owner)}${who?" · "+esc(who[1]):""}</span><h3>${esc(title)}</h3>
+ <div class="big"><div><b>${r(hi[0]-lo[0])}</b><span>width X</span></div><div><b>${r(hi[1]-lo[1])}</b><span>depth Y</span></div><div><b>${r(hi[2]-lo[2])}</b><span>height Z</span></div></div>
+ <dl class="kv"><dt>From</dt><dd>X ${r(lo[0])} · Y ${r(lo[1])} · Z ${r(lo[2])}</dd><dt>To</dt><dd>X ${r(hi[0])} · Y ${r(hi[1])} · Z ${r(hi[2])}</dd>${extra||""}</dl>`}
+function pick(p){sel={list:[p],code:p.code};const g=D.groups[p.grp];
+ showPart(p.name,g?g[0]:"",[p],`<dt>Mark</dt><dd>${esc(p.code)}</dd><dt>Material</dt><dd>${esc(p.mat)}${p.stock?" · "+esc(p.stock):""}${p.cut?" · cut "+p.cut:""}</dd>${p.note?`<dt>Note</dt><dd>${esc(p.note)}</dd>`:""}`);
+ fly([p]);applyLook();refreshDims();renderList()}
+function pickGroup(g){const list=D.parts.filter(p=>p.grp===g);sel={list,grp:g};const v=D.groups[g];showPart(v[1],v[0],list,`<dt>Parts</dt><dd>${list.length}</dd>`);fly(list);applyLook();refreshDims();renderList()}
+function clear(){sel=null;$("#part").innerHTML=`<h3>Whole machine</h3><p class="note" style="margin:6px 0 0">Origin is the front-left corner of the base on the desk. X runs right, Y runs back, Z runs up. Tap any part.</p>`;applyLook();refreshDims();renderList()}
+let flyTo=null;
+function fly(list){const[lo,hi]=boxOf(list);const c=W3((lo[0]+hi[0])/2,(lo[1]+hi[1])/2,(lo[2]+hi[2])/2);const s=Math.max(.15,Math.hypot(hi[0]-lo[0],hi[1]-lo[1],hi[2]-lo[2])/1000);
+ const dir=cam.position.clone().sub(ctl.target).normalize();flyTo={t:c,p:c.clone().addScaledVector(dir,s*2.2+.2)}}
+function renderList(){const src=(sel&&sel.grp)?sel.list:(filt?D.parts.filter(p=>filt.includes(p.grp)):D.parts.filter(p=>p.grp!=="pv"));
+ const seen=new Map();src.forEach(p=>{const k=p.code+"|"+p.name.replace(/zone \d|belt \d|\d$/g,"");if(!seen.has(k))seen.set(k,{p,n:0});seen.get(k).n++});
+ $("#list").innerHTML=[...seen.values()].sort((a,b)=>a.p.code.localeCompare(b.p.code)).map((o,i)=>{const[lo,hi]=bb(o.p);return`<button data-i="${D.parts.indexOf(o.p)}" aria-current="${sel&&sel.code===o.p.code&&sel.list[0]===o.p}"><span>${esc(o.p.code)}</span><span>${esc(o.p.name)}${o.n>1?" ×"+o.n:""}</span><i>${r(hi[0]-lo[0])}×${r(hi[1]-lo[1])}×${r(hi[2]-lo[2])}</i></button>`}).join("")}
+$("#list").addEventListener("click",e=>{const b=e.target.closest("button");if(b)pick(D.parts[+b.dataset.i])});
+$("#selGroup").addEventListener("change",e=>{const g=e.target.value;$("#selPerson").value="";filt=null;g?pickGroup(g):clear()});
+$("#selPerson").addEventListener("change",e=>{const c=e.target.value;$("#selGroup").value="";sel=null;filt=c?Object.keys(D.groups).filter(g=>D.groups[g][0].split("/").includes(c)||D.groups[g][0]===c):null;
+ if(c){const q=D.people.find(x=>x[0]===c);const list=D.parts.filter(p=>filt.includes(p.grp));showPart(q[1],c,list,`<dt>Topic</dt><dd>${esc(q[2])}</dd><dt>Builds</dt><dd>${esc(filt.map(grpName).join(", "))}</dd>`);fly(list)}else clear();applyLook();refreshDims();renderList()});
+const tg=(id,k)=>$(id).addEventListener("click",e=>{mode[k]=!mode[k];e.currentTarget.setAttribute("aria-pressed",mode[k]);applyLook();refreshDims()});
+tg("#tDims","dims");tg("#tCut","cut");tg("#tIso","iso");
+$("#tReset").addEventListener("click",()=>{$("#selGroup").value="";$("#selPerson").value="";filt=null;clear();flyTo={t:HOME[1].clone(),p:HOME[0].clone()}});
+const ray=new THREE.Raycaster(),mv=new THREE.Vector2();let down=null;
+ren.domElement.addEventListener("pointerdown",e=>down=[e.clientX,e.clientY]);
+ren.domElement.addEventListener("pointerup",e=>{if(!down||Math.hypot(e.clientX-down[0],e.clientY-down[1])>5)return;const b=ren.domElement.getBoundingClientRect();
+ mv.set((e.clientX-b.left)/b.width*2-1,-(e.clientY-b.top)/b.height*2+1);ray.setFromCamera(mv,cam);
+ const h=ray.intersectObjects(meshes.filter(m=>m.visible&&m.material.opacity>.3),false)[0];h?pick(h.object.userData.p):clear()});
+ctl.addEventListener("start",()=>flyTo=null);
+function size(){const w=fig.clientWidth,h=fig.clientHeight;ren.setSize(w,h,false);cam.aspect=w/h;cam.updateProjectionMatrix()}
+const ro=new ResizeObserver(size);ro.observe(fig);
+const v=new THREE.Vector3();
+function loop(){if(flyTo){ctl.target.lerp(flyTo.t,.1);cam.position.lerp(flyTo.p,.1);if(cam.position.distanceTo(flyTo.p)<.002)flyTo=null}
+ ctl.update();scene.background=new THREE.Color(getComputedStyle(fig).backgroundColor);ren.render(scene,cam);
+ const W=fig.clientWidth,H=fig.clientHeight;dimTags.forEach(t=>{v.copy(t.p).project(cam);t.el.hidden=v.z>1;t.el.style.left=(v.x+1)/2*W+"px";t.el.style.top=(1-v.y)/2*H+"px"});requestAnimationFrame(loop)}
+// sheets, bom, notes
+const nice=t=>{let x=t.charAt(0)+t.slice(1).toLowerCase();return x.replace(/\b([a-z])-([a-z])\b/g,(m,a,b)=>a.toUpperCase()+"-"+b.toUpperCase()).replace(/\(([a-z])(, ([a-z]))?\)/g,m=>m.toUpperCase()).replace(/\(([a-z]\/[a-z])\)/,m=>m.toUpperCase())};
+function sheets(){$("#thumbs").innerHTML=D.sheets.map(s=>`<button data-n="${s[0]}" aria-current="${s[0]===1}"><b>${String(s[0]).padStart(2,"0")}</b><span>${esc(nice(s[1]))}<small>${s[3]>1&&s[0]<12?"Scale 1:"+s[3]:"Table"}</small></span></button>`).join("");
+ $("#thumbs").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;$("#sheetImg").src=`/dryer/v5/build/svg/S${String(b.dataset.n).padStart(2,"0")}.svg`;$("#sheetImg").alt="Drawing sheet "+b.dataset.n;[...$("#thumbs").children].forEach(x=>x.setAttribute("aria-current",x===b))})}
+let own="All";
+function bom(){const owners=["All",...new Set(D.bom.flatMap(b=>b[6].split("/")))];$("#ownSeg").innerHTML=owners.map(o=>`<button data-o="${esc(o)}" aria-pressed="${o===own}">${esc(o)}</button>`).join("");
+ const rows=D.bom.filter(b=>own==="All"||b[6].split("/").includes(own));let t=0;
+ $("#bomBody").innerHTML=rows.map(b=>{const tot=b[3]*b[5];t+=tot;return`<tr><td data-l="Item"><b>${esc(b[1])}</b></td><td data-l="Spec">${esc(b[2])}</td><td data-l="Qty">${esc(b[3])} ${esc(b[4])}</td><td data-l="Owner">${esc(b[6])}</td><td class="n" data-l="Total ₦">${tot.toLocaleString("en-NG")}</td></tr>`}).join("");
+ $("#bomTot").textContent="₦"+t.toLocaleString("en-NG")}
+$("#ownSeg").addEventListener("click",e=>{const b=e.target.closest("button");if(b){own=b.dataset.o;bom()}});
+$("#order").innerHTML=ORDER.map(s=>`<li>${esc(s)}</li>`).join("");
+fetch("/dryer/v5/build/v5_spec.json").then(x=>x.json()).then(d=>{D=d;
+ Object.keys(D.groups).filter(g=>g!=="pv").forEach(g=>$("#selGroup").insertAdjacentHTML("beforeend",`<option value="${esc(g)}">${esc(D.groups[g][0])} · ${esc(D.groups[g][1])}</option>`));
+ D.people.forEach(q=>$("#selPerson").insertAdjacentHTML("beforeend",`<option value="${esc(q[0])}">${esc(q[0])} · ${esc(q[1])}</option>`));
+ D.parts.forEach(p=>{try{const m=build(p);meshes.push(m);scene.add(m)}catch(e){}});
+ $("#fParts").textContent=D.parts.filter(p=>p.grp!=="pv").length;$("#fCost").textContent="₦"+(D.bom_total/1e6).toFixed(2)+"M";
+ $("#notes").innerHTML=D.notes.map(s=>`<li>${esc(s)}</li>`).join("");
+ $("#hint").textContent="Drag to turn · tap a part for its size";
+ size();clear();sheets();bom();loop()}).catch(()=>{$("#hint").textContent="Could not load the model data."});
+}
+</script>
+
+</body>
+</html>

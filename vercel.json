@@ -16,6 +16,16 @@
       "source": "/v3",
       "destination": "/dryer/v3/prototype",
       "permanent": false
+    },
+    {
+      "source": "/v5",
+      "destination": "/dryer/v5",
+      "permanent": false
+    },
+    {
+      "source": "/v5-build",
+      "destination": "/dryer/v5/build",
+      "permanent": false
     }
   ]
 }

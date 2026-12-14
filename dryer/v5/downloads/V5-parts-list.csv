@@ -1,0 +1,258 @@
+Mark,Name,Sub-assembly,Owner,Material,Size X,Size Y,Size Z,Min X,Min Y,Min Z
+A-01,Bottom ring front,Frame and base,Shared,steel,800,20,20,0,0,0
+A-01,Bottom ring back,Frame and base,Shared,steel,800,20,20,0,400,0
+A-02,Bottom ring left,Frame and base,Shared,steel,20,380,20,0,20,0
+A-02,Bottom ring right,Frame and base,Shared,steel,20,380,20,780,20,0
+A-02,Bottom ring middle (drawer side),Frame and base,Shared,steel,20,380,20,640,20,0
+A-03,Post,Frame and base,Shared,steel,20,20,760,0,0,20
+A-03,Post,Frame and base,Shared,steel,20,20,760,0,400,20
+A-03,Post,Frame and base,Shared,steel,20,20,760,640,0,20
+A-03,Post,Frame and base,Shared,steel,20,20,760,640,400,20
+A-03,Post,Frame and base,Shared,steel,20,20,760,780,0,20
+A-03,Post,Frame and base,Shared,steel,20,20,760,780,400,20
+A-04,Base ring front,Frame and base,Shared,steel,620,20,20,20,0,100
+A-04,Base ring back,Frame and base,Shared,steel,620,20,20,20,400,100
+A-05,"Base ring back, drawer bay",Frame and base,Shared,steel,120,20,20,660,400,100
+A-02,Base ring left,Frame and base,Shared,steel,20,380,20,0,20,100
+A-02,Base ring middle,Frame and base,Shared,steel,20,380,20,640,20,100
+A-02,Deck bearer under chamber left,Frame and base,Shared,steel,20,380,20,280,20,100
+A-02,Deck bearer under chamber centre,Frame and base,Shared,steel,20,380,20,460,20,100
+A-04,Top ring front,Frame and base,Shared,steel,620,20,20,20,0,780
+A-05,"Top ring front, drawer bay",Frame and base,Shared,steel,120,20,20,660,0,780
+A-04,Top ring back,Frame and base,Shared,steel,620,20,20,20,400,780
+A-05,"Top ring back, drawer bay",Frame and base,Shared,steel,120,20,20,660,400,780
+A-06,Top ring left,Frame and base,Shared,steel,20,420,20,0,0,780
+A-06,Top ring right,Frame and base,Shared,steel,20,420,20,780,0,780
+A-02,Top ring middle,Frame and base,Shared,steel,20,380,20,640,20,780
+A-02,Tube-end bearer,Frame and base,Shared,steel,20,380,20,220,20,780
+A-10,"Deck, 12 mm marine ply",Frame and base,Shared,ply,620,380,12,20,20,120
+A-11,"Base floor, 1 mm aluminium",Frame and base,Shared,alu,620,380,1,20,20,20
+A-12,"Base front panel, louvred",Frame and base,Shared,alu,620,1,100,20,-1,20
+A-13,Base back panel,Frame and base,Shared,alu,620,1,80,20,420,20
+A-12,Base left panel,Frame and base,Shared,alu,1,380,80,-1,20,20
+A-20,Rubber foot 30 dia,Frame and base,Shared,rubber,30,30,8,-5,-5,-8
+A-20,Rubber foot 30 dia,Frame and base,Shared,rubber,30,30,8,775,-5,-8
+A-20,Rubber foot 30 dia,Frame and base,Shared,rubber,30,30,8,-5,395,-8
+A-20,Rubber foot 30 dia,Frame and base,Shared,rubber,30,30,8,775,395,-8
+B-01,Chamber floor panel,Three-zone chamber,ME2,panel,350,340,25,290,0,132
+B-02,Chamber roof panel,Three-zone chamber,ME2,panel,350,340,25,290,0,707
+B-03,Left wall (3 loading slots),Three-zone chamber,ME2,panel,25,340,550,290,0,157
+B-04,Right wall (3 unload slots),Three-zone chamber,ME2,panel,25,340,550,615,0,157
+B-05,Back wall (3 supply + 3 return ports),Three-zone chamber,ME2,panel,300,25,550,315,315,157
+B-06,Zone shelf 1,Three-zone chamber,ME2,panel,300,315,25,315,0,323
+B-06,Zone shelf 2,Three-zone chamber,ME2,panel,300,315,25,315,0,515
+B-07,"Door stile L, zone 1",Three-zone chamber,ME2,panel,80,25,166,315,0,157
+B-07,"Door stile R, zone 1",Three-zone chamber,ME2,panel,80,25,166,535,0,157
+B-07,"Door rail bottom, zone 1",Three-zone chamber,ME2,panel,140,25,35,395,0,157
+B-07,"Door rail top, zone 1",Three-zone chamber,ME2,panel,140,25,35,395,0,288
+B-08,"Door window 2 x 3 mm PC, zone 1",Three-zone chamber,ME2,glaze,140,9,96,395,8,192
+B-09,Door knob,Three-zone chamber,ME2,dark,16,18,16,592,-18,232
+B-10,"Floor diffuser, zone 1",Three-zone chamber,ME2,perf,290,280,20,320,30,157
+B-11,"Loading slot + flap, zone 1",Three-zone chamber,ME2,dark,27,220,40,289,60,267
+B-12,"Unload slot, zone 1",Three-zone chamber,ME2,dark,27,240,31,614,50,166
+B-13,"Supply port, zone 1",Three-zone chamber,ME2,dark,150,27,20,380,314,157
+B-14,"Return port, zone 1",Three-zone chamber,ME2,dark,35,27,25,320,314,293
+B-07,"Door stile L, zone 2",Three-zone chamber,ME2,panel,80,25,167,315,0,348
+B-07,"Door stile R, zone 2",Three-zone chamber,ME2,panel,80,25,167,535,0,348
+B-07,"Door rail bottom, zone 2",Three-zone chamber,ME2,panel,140,25,35,395,0,348
+B-07,"Door rail top, zone 2",Three-zone chamber,ME2,panel,140,25,35,395,0,480
+B-08,"Door window 2 x 3 mm PC, zone 2",Three-zone chamber,ME2,glaze,140,9,97,395,8,383
+B-09,Door knob,Three-zone chamber,ME2,dark,16,18,16,592,-18,424
+B-10,"Floor diffuser, zone 2",Three-zone chamber,ME2,perf,290,280,20,320,30,348
+B-11,"Loading slot + flap, zone 2",Three-zone chamber,ME2,dark,27,220,40,289,60,458
+B-12,"Unload slot, zone 2",Three-zone chamber,ME2,dark,27,240,34,614,50,351
+B-13,"Supply port, zone 2",Three-zone chamber,ME2,dark,150,27,20,380,314,348
+B-14,"Return port, zone 2",Three-zone chamber,ME2,dark,35,27,25,320,314,485
+B-07,"Door stile L, zone 3",Three-zone chamber,ME2,panel,80,25,167,315,0,540
+B-07,"Door stile R, zone 3",Three-zone chamber,ME2,panel,80,25,167,535,0,540
+B-07,"Door rail bottom, zone 3",Three-zone chamber,ME2,panel,140,25,35,395,0,540
+B-07,"Door rail top, zone 3",Three-zone chamber,ME2,panel,140,25,35,395,0,672
+B-08,"Door window 2 x 3 mm PC, zone 3",Three-zone chamber,ME2,glaze,140,9,97,395,8,575
+B-09,Door knob,Three-zone chamber,ME2,dark,16,18,16,592,-18,616
+B-10,"Floor diffuser, zone 3",Three-zone chamber,ME2,perf,290,280,20,320,30,540
+B-11,"Loading slot + flap, zone 3",Three-zone chamber,ME2,dark,27,220,40,289,60,650
+B-12,"Unload slot, zone 3",Three-zone chamber,ME2,dark,27,240,34,614,50,544
+B-13,"Supply port, zone 3",Three-zone chamber,ME2,dark,150,27,20,380,314,540
+B-14,"Return port, zone 3",Three-zone chamber,ME2,dark,35,27,25,320,314,677
+C-01,"Reflector deck, mirror aluminium on 6 mm ply + Al angle stiffeners",Solar collector (tubes + flat wing),ME1,mirror,510,420,6,220,0,800
+C-02,"Evacuated tube 58 x 500 (all-glass, one end closed)",Solar collector (tubes + flat wing),ME1,glass,500,58,58,225,21,811
+C-03,Inner air pipe Al 20 x 0.8 x 520,Solar collector (tubes + flat wing),ME1,alu,520,20,20,245,40,830
+C-04,Tube end clip (PETG),Solar collector (tubes + flat wing),ME1,petg,16,36,36,222,32,810
+C-02,"Evacuated tube 58 x 500 (all-glass, one end closed)",Solar collector (tubes + flat wing),ME1,glass,500,58,58,225,85,811
+C-03,Inner air pipe Al 20 x 0.8 x 520,Solar collector (tubes + flat wing),ME1,alu,520,20,20,245,104,830
+C-04,Tube end clip (PETG),Solar collector (tubes + flat wing),ME1,petg,16,36,36,222,96,810
+C-02,"Evacuated tube 58 x 500 (all-glass, one end closed)",Solar collector (tubes + flat wing),ME1,glass,500,58,58,225,149,811
+C-03,Inner air pipe Al 20 x 0.8 x 520,Solar collector (tubes + flat wing),ME1,alu,520,20,20,245,168,830
+C-04,Tube end clip (PETG),Solar collector (tubes + flat wing),ME1,petg,16,36,36,222,160,810
+C-02,"Evacuated tube 58 x 500 (all-glass, one end closed)",Solar collector (tubes + flat wing),ME1,glass,500,58,58,225,213,811
+C-03,Inner air pipe Al 20 x 0.8 x 520,Solar collector (tubes + flat wing),ME1,alu,520,20,20,245,232,830
+C-04,Tube end clip (PETG),Solar collector (tubes + flat wing),ME1,petg,16,36,36,222,224,810
+C-02,"Evacuated tube 58 x 500 (all-glass, one end closed)",Solar collector (tubes + flat wing),ME1,glass,500,58,58,225,277,811
+C-03,Inner air pipe Al 20 x 0.8 x 520,Solar collector (tubes + flat wing),ME1,alu,520,20,20,245,296,830
+C-04,Tube end clip (PETG),Solar collector (tubes + flat wing),ME1,petg,16,36,36,222,288,810
+C-02,"Evacuated tube 58 x 500 (all-glass, one end closed)",Solar collector (tubes + flat wing),ME1,glass,500,58,58,225,341,811
+C-03,Inner air pipe Al 20 x 0.8 x 520,Solar collector (tubes + flat wing),ME1,alu,520,20,20,245,360,830
+C-04,Tube end clip (PETG),Solar collector (tubes + flat wing),ME1,petg,16,36,36,222,352,810
+C-05,"Air manifold, insulated (2 chambers)",Solar collector (tubes + flat wing),ME1,galv,70,400,70,725,10,806
+C-06,Flat pre-heat wing 760 x 200 (black Al sheet + twin-wall PC),Solar collector (tubes + flat wing),ME1,panel,760,197,85,20,-197,715
+C-07,"Wing glazing, 6 mm twin-wall polycarbonate",Solar collector (tubes + flat wing),ME1,glaze,750,187,39,25,-192,766
+C-08,"Hose 50 dia, wing to manifold",Solar collector (tubes + flat wing),ME1,dark,50,80,91,725,-70,775
+C-09,Wing stay,Solar collector (tubes + flat wing),ME1,steel,8,190,6,56,-190,760
+C-09,Wing stay,Solar collector (tubes + flat wing),ME1,steel,8,190,6,736,-190,760
+D-01,"Supply plenum (insulated, holds wax tubes)",Supply plenum + wax storage,ME1,galv,175,60,600,365,340,132
+D-02,"Wax tube Al 28 x 1 x 520, paraffin 52-54 C",Supply plenum + wax storage,ME1,wax,28,28,520,372,356,175
+D-02,"Wax tube Al 28 x 1 x 520, paraffin 52-54 C",Supply plenum + wax storage,ME1,wax,28,28,520,405,356,175
+D-02,"Wax tube Al 28 x 1 x 520, paraffin 52-54 C",Supply plenum + wax storage,ME1,wax,28,28,520,438,356,175
+D-02,"Wax tube Al 28 x 1 x 520, paraffin 52-54 C",Supply plenum + wax storage,ME1,wax,28,28,520,471,356,175
+D-02,"Wax tube Al 28 x 1 x 520, paraffin 52-54 C",Supply plenum + wax storage,ME1,wax,28,28,520,504,356,175
+D-03,Return riser (insulated),"Air system: riser, junction, ducts, dampers",ME2,galv,70,60,600,290,340,132
+D-04,Motor + load-cell bay (unheated),"Air system: riser, junction, ducts, dampers",ME2,sheet,95,80,600,545,340,132
+D-05,"Junction box (diverter, gel, collector inlet)","Air system: riser, junction, ducts, dampers",ME2,galv,350,60,63,290,340,732
+D-06,Collector duct 40 x 40 (insulated),"Air system: riser, junction, ducts, dampers",ME2,galv,135,40,40,640,360,740
+D-06,Collector duct riser,"Air system: riser, junction, ducts, dampers",ME2,galv,40,40,26,735,360,780
+D-07,Cool-air bleed flap + servo,"Air system: riser, junction, ducts, dampers",ME2,dark,40,44,8,690,358,732
+D-08,"Exhaust louvre (back face, through ring gap)","Air system: riser, junction, ducts, dampers",ME2,dark,60,4,36,295,400,742
+D-09,"Supply damper blade, zone 1","Air system: riser, junction, ducts, dampers",ME2,alu,150,4,24,380,342,157
+D-09,"Supply damper blade, zone 2","Air system: riser, junction, ducts, dampers",ME2,alu,150,4,24,380,342,348
+D-09,"Supply damper blade, zone 3","Air system: riser, junction, ducts, dampers",ME2,alu,150,4,24,380,342,540
+D-10,"Silica gel cassette 150 x 50 x 45, ~0.3 kg (orange, cobalt-free)",Silica gel night cassette,ME2,gel,150,50,45,380,345,740
+D-11,"Main fan 80 x 80 x 25, 12 V",Fans,ME2,dark,25,80,45,-5,-150,745
+D-12,"Gel loop fan 40 x 40 x 10, 12 V",Fans,ME2,dark,10,40,40,362,350,745
+E-01,Roller Al tube 40 x 2 x 270 on 8 mm shaft,Belt modules (x3),ME3,alu,40,270,40,315,35,212
+E-01,Roller Al tube 40 x 2 x 270 on 8 mm shaft,Belt modules (x3),ME3,alu,40,270,40,545,35,212
+E-02,"Drive shaft 8 mm, extends to bay",Belt modules (x3),ME3,steel,8,336,8,561,26,228
+E-03,"PTFE mesh belt 260 wide, top run",Belt modules (x3),ME3,ptfe,230,260,1,335,40,251
+E-03,"PTFE mesh belt, return run",Belt modules (x3),ME3,ptfe,230,260,1,335,40,212
+E-04,Side plate Al flat 40 x 3 x 266,Belt modules (x3),ME3,alu,266,3,40,317,28,212
+E-04,Side plate Al flat 40 x 3 x 266,Belt modules (x3),ME3,alu,266,3,40,317,309,212
+E-05,Cantilever arm Al SHS 20 x 20 to load cell,Belt modules (x3),ME3,alu,20,48,20,575,312,257
+E-06,Belt gear motor JGB37-520 12 V 10 rpm,Belt modules (x3),ME3,dark,37,56,37,546,362,214
+E-07,"Comb bar, stainless 10 x 10",Turning combs,ME3,ss,10,260,10,445,40,287
+E-08,Comb pin 2 mm stainless,Turning combs,ME3,ss,2,2,32,449,52,255
+E-08,Comb pin 2 mm stainless,Turning combs,ME3,ss,2,2,32,449,78,255
+E-08,Comb pin 2 mm stainless,Turning combs,ME3,ss,2,2,32,449,104,255
+E-08,Comb pin 2 mm stainless,Turning combs,ME3,ss,2,2,32,449,130,255
+E-08,Comb pin 2 mm stainless,Turning combs,ME3,ss,2,2,32,449,156,255
+E-08,Comb pin 2 mm stainless,Turning combs,ME3,ss,2,2,32,449,182,255
+E-08,Comb pin 2 mm stainless,Turning combs,ME3,ss,2,2,32,449,208,255
+E-08,Comb pin 2 mm stainless,Turning combs,ME3,ss,2,2,32,449,234,255
+E-08,Comb pin 2 mm stainless,Turning combs,ME3,ss,2,2,32,449,260,255
+E-08,Comb pin 2 mm stainless,Turning combs,ME3,ss,2,2,32,449,286,255
+E-01,Roller Al tube 40 x 2 x 270 on 8 mm shaft,Belt modules (x3),ME3,alu,40,270,40,315,35,403
+E-01,Roller Al tube 40 x 2 x 270 on 8 mm shaft,Belt modules (x3),ME3,alu,40,270,40,545,35,403
+E-02,"Drive shaft 8 mm, extends to bay",Belt modules (x3),ME3,steel,8,336,8,561,26,419
+E-03,"PTFE mesh belt 260 wide, top run",Belt modules (x3),ME3,ptfe,230,260,1,335,40,442
+E-03,"PTFE mesh belt, return run",Belt modules (x3),ME3,ptfe,230,260,1,335,40,403
+E-04,Side plate Al flat 40 x 3 x 266,Belt modules (x3),ME3,alu,266,3,40,317,28,403
+E-04,Side plate Al flat 40 x 3 x 266,Belt modules (x3),ME3,alu,266,3,40,317,309,403
+E-05,Cantilever arm Al SHS 20 x 20 to load cell,Belt modules (x3),ME3,alu,20,48,20,575,312,448
+E-06,Belt gear motor JGB37-520 12 V 10 rpm,Belt modules (x3),ME3,dark,37,56,37,546,362,404
+E-07,"Comb bar, stainless 10 x 10",Turning combs,ME3,ss,10,260,10,445,40,478
+E-08,Comb pin 2 mm stainless,Turning combs,ME3,ss,2,2,32,449,52,446
+E-08,Comb pin 2 mm stainless,Turning combs,ME3,ss,2,2,32,449,78,446
+E-08,Comb pin 2 mm stainless,Turning combs,ME3,ss,2,2,32,449,104,446
+E-08,Comb pin 2 mm stainless,Turning combs,ME3,ss,2,2,32,449,130,446
+E-08,Comb pin 2 mm stainless,Turning combs,ME3,ss,2,2,32,449,156,446
+E-08,Comb pin 2 mm stainless,Turning combs,ME3,ss,2,2,32,449,182,446
+E-08,Comb pin 2 mm stainless,Turning combs,ME3,ss,2,2,32,449,208,446
+E-08,Comb pin 2 mm stainless,Turning combs,ME3,ss,2,2,32,449,234,446
+E-08,Comb pin 2 mm stainless,Turning combs,ME3,ss,2,2,32,449,260,446
+E-08,Comb pin 2 mm stainless,Turning combs,ME3,ss,2,2,32,449,286,446
+E-01,Roller Al tube 40 x 2 x 270 on 8 mm shaft,Belt modules (x3),ME3,alu,40,270,40,315,35,595
+E-01,Roller Al tube 40 x 2 x 270 on 8 mm shaft,Belt modules (x3),ME3,alu,40,270,40,545,35,595
+E-02,"Drive shaft 8 mm, extends to bay",Belt modules (x3),ME3,steel,8,336,8,561,26,611
+E-03,"PTFE mesh belt 260 wide, top run",Belt modules (x3),ME3,ptfe,230,260,1,335,40,634
+E-03,"PTFE mesh belt, return run",Belt modules (x3),ME3,ptfe,230,260,1,335,40,595
+E-04,Side plate Al flat 40 x 3 x 266,Belt modules (x3),ME3,alu,266,3,40,317,28,595
+E-04,Side plate Al flat 40 x 3 x 266,Belt modules (x3),ME3,alu,266,3,40,317,309,595
+E-05,Cantilever arm Al SHS 20 x 20 to load cell,Belt modules (x3),ME3,alu,20,48,20,575,312,640
+E-06,Belt gear motor JGB37-520 12 V 10 rpm,Belt modules (x3),ME3,dark,37,56,37,546,362,596
+E-07,"Comb bar, stainless 10 x 10",Turning combs,ME3,ss,10,260,10,445,40,670
+E-08,Comb pin 2 mm stainless,Turning combs,ME3,ss,2,2,32,449,52,638
+E-08,Comb pin 2 mm stainless,Turning combs,ME3,ss,2,2,32,449,78,638
+E-08,Comb pin 2 mm stainless,Turning combs,ME3,ss,2,2,32,449,104,638
+E-08,Comb pin 2 mm stainless,Turning combs,ME3,ss,2,2,32,449,130,638
+E-08,Comb pin 2 mm stainless,Turning combs,ME3,ss,2,2,32,449,156,638
+E-08,Comb pin 2 mm stainless,Turning combs,ME3,ss,2,2,32,449,182,638
+E-08,Comb pin 2 mm stainless,Turning combs,ME3,ss,2,2,32,449,208,638
+E-08,Comb pin 2 mm stainless,Turning combs,ME3,ss,2,2,32,449,234,638
+E-08,Comb pin 2 mm stainless,Turning combs,ME3,ss,2,2,32,449,260,638
+E-08,Comb pin 2 mm stainless,Turning combs,ME3,ss,2,2,32,449,286,638
+F-01,"Load cell TAL220B 5 kg, belt 1",Moisture sensing,MEE1,loadcell,13,80,13,578,340,277
+F-02,"SHT31 humidity/temp, zone 1 return",Moisture sensing,MEE1,sensor,25,14,14,325,300,301
+F-01,"Load cell TAL220B 5 kg, belt 2",Moisture sensing,MEE1,loadcell,13,80,13,578,340,468
+F-02,"SHT31 humidity/temp, zone 2 return",Moisture sensing,MEE1,sensor,25,14,14,325,300,493
+F-01,"Load cell TAL220B 5 kg, belt 3",Moisture sensing,MEE1,loadcell,13,80,13,578,340,660
+F-02,"SHT31 humidity/temp, zone 3 return",Moisture sensing,MEE1,sensor,25,14,14,325,300,685
+F-03,SHT31 exhaust,Moisture sensing,MEE1,sensor,20,13,10,300,405,750
+F-03,"SHT31 ambient (shaded, under wing)",Moisture sensing,MEE1,sensor,18,15,12,30,-60,718
+F-04,DS18B20 collector outlet,Moisture sensing,MEE1,sensor,8,8,10,696,376,780
+F-04,DS18B20 wax tube,Moisture sensing,MEE1,sensor,8,6,8,412,352,596
+G-01,"Sort tower backplate, Al 3 mm","Intake, sorting, slicing",MEE5,alu,200,3,708,20,300,132
+G-02,"Hopper, SS 0.6 mm, 110 x 200 top, 60 x 60 throat","Intake, sorting, slicing",MEE5,ss,110,200,115,5,110,845
+G-03,Pocket wheel housing (PETG),"Intake, sorting, slicing",MEE5,petg,70,90,80,25,165,765
+G-04,"Pocket wheel 70 dia, 6 pockets (PETG)","Intake, sorting, slicing",MEE5,petg,70,70,70,25,175,770
+G-05,Wheel motor JGB37-520 10 rpm,"Intake, sorting, slicing",MEE5,dark,37,57,37,42,303,786
+G-06,Roller channel frame (PETG side plates),"Intake, sorting, slicing",MEE5,petg,110,100,26,95,160,736
+G-07,Channel roller 12 dia SS,"Intake, sorting, slicing",MEE5,ss,12,96,12,96,162,761
+G-07,Channel roller 12 dia SS,"Intake, sorting, slicing",MEE5,ss,12,96,12,112,162,758
+G-07,Channel roller 12 dia SS,"Intake, sorting, slicing",MEE5,ss,12,96,12,128,162,755
+G-07,Channel roller 12 dia SS,"Intake, sorting, slicing",MEE5,ss,12,96,12,144,162,752
+G-07,Channel roller 12 dia SS,"Intake, sorting, slicing",MEE5,ss,12,96,12,160,162,749
+G-07,Channel roller 12 dia SS,"Intake, sorting, slicing",MEE5,ss,12,96,12,176,162,746
+G-07,Channel roller 12 dia SS,"Intake, sorting, slicing",MEE5,ss,12,96,12,192,162,743
+G-08,Stop gate servo SG90,"Intake, sorting, slicing",MEE5,dark,23,13,30,160,262,760
+G-09,Reject trapdoor + servo SG90,"Intake, sorting, slicing",MEE5,ss,50,90,3,110,165,735
+G-10,Reject chute SS 0.6,"Intake, sorting, slicing",MEE5,ss,65,70,73,70,175,659
+G-11,Reject cup 80 dia (PP),"Intake, sorting, slicing",MEE5,pp,80,80,90,25,170,560
+G-11,Reject cup bracket,"Intake, sorting, slicing",MEE5,alu,80,100,3,25,200,557
+G-12,Slicer feed throat 70 dia SS,"Intake, sorting, slicing",MEE5,ss,70,70,75,165,175,660
+G-13,"Slicer housing 110 dia, disc + blade (5 mm)","Intake, sorting, slicing",MEE5,ss,110,110,60,120,155,600
+G-14,Slicer motor JGB37-520 300 rpm,"Intake, sorting, slicing",MEE5,dark,37,37,70,156,192,530
+G-15,Slicer outlet chute SS,"Intake, sorting, slicing",MEE5,ss,36,140,11,200,140,594
+G-20,"Camera hood, light-tight (PETG)",Vision,MEE4,petg,90,100,50,95,160,790
+G-21,Raspberry Pi Camera Module 3,Vision,MEE4,cam,24,24,8,128,198,832
+G-22,Raspberry Pi 5 in case,Vision,MEE4,cam,95,30,65,40,305,300
+H-01,Stepper NEMA17 42 x 42 x 40,Loading lift,MEE5,dark,42,42,40,239,279,132
+H-02,Lead screw T8 x 8 lead x 530,Loading lift,MEE5,ss,8,8,530,256,296,180
+H-03,Guide rod 8 mm x 580,Loading lift,MEE5,ss,8,8,580,236,296,140
+H-03,Guide rod 8 mm x 580,Loading lift,MEE5,ss,8,8,580,276,296,140
+H-04,Top bearing block KFL08 + rod clamps,Loading lift,MEE5,alu,56,20,15,232,290,720
+H-05,Carriage (PETG) with LM8UU x2 + T8 nut,Loading lift,MEE5,petg,52,33,40,234,285,540
+H-06,"Loading bucket SS 0.6, 46 x 220 x 40",Loading lift,MEE5,ss,46,220,40,238,60,555
+H-07,Bucket arm Al 3 mm,Loading lift,MEE5,alu,10,5,20,255,280,560
+H-08,Bucket tip servo MG90S,Loading lift,MEE5,dark,3,20,20,286,160,570
+H-09,"Loading lip chute, zone 1",Loading lift,MEE5,ss,59,210,18,286,65,259
+H-09,"Loading lip chute, zone 2",Loading lift,MEE5,ss,59,210,18,286,65,450
+H-09,"Loading lip chute, zone 3",Loading lift,MEE5,ss,59,210,18,286,65,642
+H-10,Lift limit switch,Loading lift,MEE5,dark,5,10,10,285,290,182
+J-01,Unload chute zone 1 (inner lip + outer chute) SS,"Chutes, drawers, sealed bins",MEE6,ss,100,230,62,590,55,140
+J-02,"Drawer tray 1, Al 1 mm","Chutes, drawers, sealed bins",MEE6,alu,116,340,3,662,40,20
+J-03,"Food container 1, airtight PP 110 x 300 x 110","Chutes, drawers, sealed bins",MEE6,pp,110,300,110,665,50,23
+J-04,Run lid with chute port + SHT31 (PETG),"Chutes, drawers, sealed bins",MEE6,petg,110,300,6,665,50,133
+J-06,Drawer pull,"Chutes, drawers, sealed bins",MEE6,dark,40,2,15,700,38,30
+J-01,Unload chute zone 2 (inner lip + outer chute) SS,"Chutes, drawers, sealed bins",MEE6,ss,100,230,73,590,55,320
+J-02,"Drawer tray 2, Al 1 mm","Chutes, drawers, sealed bins",MEE6,alu,116,340,3,662,40,200
+J-03,"Food container 2, airtight PP 110 x 300 x 110","Chutes, drawers, sealed bins",MEE6,pp,110,300,110,665,50,203
+J-04,Run lid with chute port + SHT31 (PETG),"Chutes, drawers, sealed bins",MEE6,petg,110,300,6,665,50,313
+J-05,Drawer runner Al angle 20 x 20 x 2,"Chutes, drawers, sealed bins",MEE6,alu,20,380,20,660,20,180
+J-05,Drawer runner Al angle 20 x 20 x 2,"Chutes, drawers, sealed bins",MEE6,alu,20,380,20,760,20,180
+J-06,Drawer pull,"Chutes, drawers, sealed bins",MEE6,dark,40,2,15,700,38,210
+J-01,Unload chute zone 3 (inner lip + outer chute) SS,"Chutes, drawers, sealed bins",MEE6,ss,100,230,70,590,55,515
+J-02,"Drawer tray 3, Al 1 mm","Chutes, drawers, sealed bins",MEE6,alu,116,340,3,662,40,395
+J-03,"Food container 3, airtight PP 110 x 300 x 110","Chutes, drawers, sealed bins",MEE6,pp,110,300,110,665,50,398
+J-04,Run lid with chute port + SHT31 (PETG),"Chutes, drawers, sealed bins",MEE6,petg,110,300,6,665,50,508
+J-05,Drawer runner Al angle 20 x 20 x 2,"Chutes, drawers, sealed bins",MEE6,alu,20,380,20,660,20,375
+J-05,Drawer runner Al angle 20 x 20 x 2,"Chutes, drawers, sealed bins",MEE6,alu,20,380,20,760,20,375
+J-06,Drawer pull,"Chutes, drawers, sealed bins",MEE6,dark,40,2,15,700,38,405
+K-01,Battery 12 V 9 Ah SLA (151 x 65 x 94),"Power, boards, safety",MEE2,battery,151,65,94,485,250,21
+K-02,PWM solar charge controller 10 A,"Power, boards, safety",MEE2,elec,133,70,35,400,40,21
+K-03,Fuse block 6-way blade,"Power, boards, safety",MEE2,fuse,60,50,29,560,40,21
+K-04,Emergency stop 22 mm,"Power, boards, safety",MEE2,estop,28,13,28,576,-14,56
+K-05,Box B: ESP32 + motor drivers + SIM800L + 5 V buck,"Power, boards, safety",MEE2,elec,150,100,45,210,260,21
+K-06,Solar input socket (Anderson SB50),"Power, boards, safety",MEE2,fuse,30,14,25,595,421,50
+K-07,Thermal cut-out KSD301 80 C (on collector duct),"Power, boards, safety",MEE2,dark,12,10,6,700,362,780
+K-10,Box A: ESP32-S3 (AI + climate + safety),AI controller,MEE3,ai,150,100,45,40,260,21
+K-20,Solar panel 30 W on own stand (plugs in),Solar power panel (separate),MEE2,pv,544,343,95,878,38,345
+K-21,Panel stand post,Solar power panel (separate),MEE2,steel,20,20,380,1140,200,0
+K-21,Panel stand foot,Solar power panel (separate),MEE2,steel,160,160,6,1070,130,0

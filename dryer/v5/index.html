@@ -1,0 +1,121 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Barlow+Condensed:wght@600&display=swap" rel="stylesheet"><link rel="stylesheet" href="/assets/site.css"><title>Version 5, hybrid solar dryer</title>
+<style>
+.big2{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:12px 0 4px}
+@media (max-width:640px){.big2{grid-template-columns:1fr}}
+.big2 a.card{margin:0}
+.dls{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px;margin:12px 0 6px}
+a.dl{display:flex;flex-direction:column;gap:2px;padding:14px 16px;border:1px solid var(--line);border-radius:12px;background:var(--card);color:var(--ink);text-decoration:none;min-height:60px;transition:border-color .15s}
+a.dl:hover,a.dl:focus-visible{border-color:var(--ink);outline:none}
+a.dl.primary{background:var(--btn);color:var(--btnInk);border-color:var(--btn)}
+a.dl b{font-weight:600;font-size:16px}
+a.dl span{font-size:13px;color:var(--muted)}
+a.dl.primary span{color:var(--btnInk);opacity:.75}
+details.dxf{margin:8px 0 0;border:1px solid var(--line);border-radius:12px;background:var(--card);padding:10px 14px}
+details.dxf summary{cursor:pointer;font-weight:600;list-style:none}
+details.dxf summary::-webkit-details-marker{display:none}
+details.dxf summary::before{content:"▸ ";color:var(--muted)}
+details.dxf[open] summary::before{content:"▾ "}
+details.dxf ul{list-style:none;padding:10px 0 0;margin:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:4px}
+details.dxf li{margin:0}
+details.dxf a{display:flex;justify-content:space-between;gap:10px;padding:8px 10px;border-radius:8px;color:var(--ink);text-decoration:none;font-size:14px}
+details.dxf a:hover{background:var(--bg)}
+details.dxf a span{color:var(--muted);font-size:13px}
+.sheets{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin:12px 0}
+.sheet{display:flex;flex-direction:column;border:1px solid var(--line);border-radius:12px;background:var(--card);text-decoration:none;color:var(--ink);overflow:hidden;transition:border-color .15s}
+.sheet:hover,.sheet:focus-visible{border-color:var(--ink);outline:none}
+.sheet .thumb{aspect-ratio:1.414/1;background:#fff;overflow:hidden;display:block}
+.sheet .thumb img{width:100%;height:100%;object-fit:contain;display:block}
+.sheet .cap{padding:8px 12px;display:flex;gap:8px;align-items:baseline;border-top:1px solid var(--line)}
+.sheet .cap b{font-family:"Barlow Condensed",sans-serif;font-size:19px;color:var(--muted);min-width:34px}
+.sheet .cap span{font-size:14px;line-height:1.25}
+</style>
+</head><body><main>
+<div class="crumb"><a href="/">Projects</a> / <a href="/dryer">Hybrid solar dryer</a> / Version 5</div>
+<h1>Version 5: desk MVP</h1>
+<p class="lede">Version 3’s layout shrunk to a desk prototype: 800 × 420 × 960 mm, three food-grade PTFE mesh belts in three temperature zones (64, 56 and 42 °C), three sealed bins, a flat pre-heat wing plus six evacuated tubes, wax and silica gel for night drying, two ESP32 boards, solar powered. BOM estimate about ₦1.11M.</p>
+
+<h2>Explore it</h2>
+<div class="big2">
+ <a class="card" href="/dryer/v5/prototype">
+  <h3>Open the 3D model</h3>
+  <p>Animated prototype. Run a batch, inspect each part, switch to the electrical view and jump to a team member’s scope.</p>
+  <div class="meta"><span class="tag live">Interactive</span><span class="tag">Phone friendly</span></div>
+ </a>
+ <a class="card" href="/dryer/v5/build">
+  <h3>Build guide</h3>
+  <p>Measured 3D model (tap a part for mm sizes), 14 drawing sheets, bill of materials with owner filter, and the build order.</p>
+  <div class="meta"><span class="tag">257 parts</span><span class="tag">14 sheets</span></div>
+ </a>
+</div>
+
+<h2>Downloads</h2>
+<div class="dls">
+ <a class="dl primary" href="/dryer/v5/downloads/V5-build-drawings.pdf" download><b>PDF drawing set</b><span>14 sheets, A3 · 185 KB</span></a>
+ <a class="dl" href="/dryer/v5/downloads/V5-DXF-drawings.zip" download><b>AutoCAD DXF files</b><span>All sheets + 3D model, .zip · 323 KB</span></a>
+ <a class="dl" href="/dryer/v5/downloads/V5-BOM.csv" download><b>Bill of materials</b><span>.csv · 6 KB</span></a>
+ <a class="dl" href="/dryer/v5/downloads/V5-parts-list.csv" download><b>Parts list with sizes</b><span>.csv · 22 KB</span></a>
+</div>
+<details class="dxf">
+ <summary>Individual DXF files (15)</summary>
+ <ul>
+  <li><a href="/dryer/v5/downloads/dxf/V5-3D_model_all_parts.dxf" download>Full 3D model, every part<span>1.7 MB</span></a></li>
+  <li><a href="/dryer/v5/downloads/dxf/V5-S01_General_Arrangement.dxf" download>Sheet 1 — General arrangement<span>317 KB</span></a></li>
+  <li><a href="/dryer/v5/downloads/dxf/V5-S02_Plan_And_Section_A-A.dxf" download>Sheet 2 — Plan and section A–A<span>319 KB</span></a></li>
+  <li><a href="/dryer/v5/downloads/dxf/V5-S03_Sections_B-B_And_C-C.dxf" download>Sheet 3 — Sections B–B and C–C<span>266 KB</span></a></li>
+  <li><a href="/dryer/v5/downloads/dxf/V5-S04_Frame_Weldment_A.dxf" download>Sheet 4 — Frame weldment<span>126 KB</span></a></li>
+  <li><a href="/dryer/v5/downloads/dxf/V5-S05_Three-Zone_Chamber_B.dxf" download>Sheet 5 — Three-zone chamber<span>169 KB</span></a></li>
+  <li><a href="/dryer/v5/downloads/dxf/V5-S06_Solar_Collector_C.dxf" download>Sheet 6 — Solar collector<span>129 KB</span></a></li>
+  <li><a href="/dryer/v5/downloads/dxf/V5-S07_Air_System_And_Heat_Storage_D.dxf" download>Sheet 7 — Air system and heat storage<span>101 KB</span></a></li>
+  <li><a href="/dryer/v5/downloads/dxf/V5-S08_Belt_Module_E_-_Make_3.dxf" download>Sheet 8 — Belt module (make 3)<span>108 KB</span></a></li>
+  <li><a href="/dryer/v5/downloads/dxf/V5-S09_Intake_Sorting_Slicing_And_Lift_G_H.dxf" download>Sheet 9 — Intake, sorting, slicing and lift<span>117 KB</span></a></li>
+  <li><a href="/dryer/v5/downloads/dxf/V5-S10_Unload_Chutes_Drawers_And_Bins_J.dxf" download>Sheet 10 — Unload chutes, drawers and bins<span>109 KB</span></a></li>
+  <li><a href="/dryer/v5/downloads/dxf/V5-S11_Electrical_Base_Layout_And_Wiring_K.dxf" download>Sheet 11 — Electrical base layout and wiring<span>88 KB</span></a></li>
+  <li><a href="/dryer/v5/downloads/dxf/V5-S12_Bill_Of_Materials_1-2.dxf" download>Sheet 12 — Bill of materials 1/2<span>107 KB</span></a></li>
+  <li><a href="/dryer/v5/downloads/dxf/V5-S13_Bill_Of_Materials_2-2.dxf" download>Sheet 13 — Bill of materials 2/2<span>108 KB</span></a></li>
+  <li><a href="/dryer/v5/downloads/dxf/V5-S14_Cut_List_Printed_Parts_And_Build_Order.dxf" download>Sheet 14 — Cut list, printed parts and build order<span>80 KB</span></a></li>
+ </ul>
+</details>
+
+<h2>Drawing sheets</h2>
+<div class="sheets">
+ <a class="sheet" href="/dryer/v5/build/svg/S01.svg" target="_blank" rel="noopener"><span class="thumb"><img src="/dryer/v5/build/svg/S01.svg" alt="Sheet 1, general arrangement" loading="lazy"></span><span class="cap"><b>S01</b><span>General arrangement</span></span></a>
+ <a class="sheet" href="/dryer/v5/build/svg/S02.svg" target="_blank" rel="noopener"><span class="thumb"><img src="/dryer/v5/build/svg/S02.svg" alt="Sheet 2, plan and section A–A" loading="lazy"></span><span class="cap"><b>S02</b><span>Plan and section A–A</span></span></a>
+ <a class="sheet" href="/dryer/v5/build/svg/S03.svg" target="_blank" rel="noopener"><span class="thumb"><img src="/dryer/v5/build/svg/S03.svg" alt="Sheet 3, sections B–B and C–C" loading="lazy"></span><span class="cap"><b>S03</b><span>Sections B–B and C–C</span></span></a>
+ <a class="sheet" href="/dryer/v5/build/svg/S04.svg" target="_blank" rel="noopener"><span class="thumb"><img src="/dryer/v5/build/svg/S04.svg" alt="Sheet 4, frame weldment" loading="lazy"></span><span class="cap"><b>S04</b><span>Frame weldment</span></span></a>
+ <a class="sheet" href="/dryer/v5/build/svg/S05.svg" target="_blank" rel="noopener"><span class="thumb"><img src="/dryer/v5/build/svg/S05.svg" alt="Sheet 5, three-zone chamber" loading="lazy"></span><span class="cap"><b>S05</b><span>Three-zone chamber</span></span></a>
+ <a class="sheet" href="/dryer/v5/build/svg/S06.svg" target="_blank" rel="noopener"><span class="thumb"><img src="/dryer/v5/build/svg/S06.svg" alt="Sheet 6, solar collector" loading="lazy"></span><span class="cap"><b>S06</b><span>Solar collector</span></span></a>
+ <a class="sheet" href="/dryer/v5/build/svg/S07.svg" target="_blank" rel="noopener"><span class="thumb"><img src="/dryer/v5/build/svg/S07.svg" alt="Sheet 7, air system and heat storage" loading="lazy"></span><span class="cap"><b>S07</b><span>Air system and heat storage</span></span></a>
+ <a class="sheet" href="/dryer/v5/build/svg/S08.svg" target="_blank" rel="noopener"><span class="thumb"><img src="/dryer/v5/build/svg/S08.svg" alt="Sheet 8, belt module, make 3" loading="lazy"></span><span class="cap"><b>S08</b><span>Belt module (make 3)</span></span></a>
+ <a class="sheet" href="/dryer/v5/build/svg/S09.svg" target="_blank" rel="noopener"><span class="thumb"><img src="/dryer/v5/build/svg/S09.svg" alt="Sheet 9, intake, sorting, slicing and lift" loading="lazy"></span><span class="cap"><b>S09</b><span>Intake, sorting, slicing and lift</span></span></a>
+ <a class="sheet" href="/dryer/v5/build/svg/S10.svg" target="_blank" rel="noopener"><span class="thumb"><img src="/dryer/v5/build/svg/S10.svg" alt="Sheet 10, unload chutes, drawers and bins" loading="lazy"></span><span class="cap"><b>S10</b><span>Unload chutes, drawers and bins</span></span></a>
+ <a class="sheet" href="/dryer/v5/build/svg/S11.svg" target="_blank" rel="noopener"><span class="thumb"><img src="/dryer/v5/build/svg/S11.svg" alt="Sheet 11, electrical base layout and wiring" loading="lazy"></span><span class="cap"><b>S11</b><span>Electrical base layout and wiring</span></span></a>
+ <a class="sheet" href="/dryer/v5/build/svg/S12.svg" target="_blank" rel="noopener"><span class="thumb"><img src="/dryer/v5/build/svg/S12.svg" alt="Sheet 12, bill of materials 1 of 2" loading="lazy"></span><span class="cap"><b>S12</b><span>Bill of materials 1/2</span></span></a>
+ <a class="sheet" href="/dryer/v5/build/svg/S13.svg" target="_blank" rel="noopener"><span class="thumb"><img src="/dryer/v5/build/svg/S13.svg" alt="Sheet 13, bill of materials 2 of 2" loading="lazy"></span><span class="cap"><b>S13</b><span>Bill of materials 2/2</span></span></a>
+ <a class="sheet" href="/dryer/v5/build/svg/S14.svg" target="_blank" rel="noopener"><span class="thumb"><img src="/dryer/v5/build/svg/S14.svg" alt="Sheet 14, cut list, printed parts and build order" loading="lazy"></span><span class="cap"><b>S14</b><span>Cut list, printed parts and build order</span></span></a>
+</div>
+
+<h2>Who builds what</h2>
+<div style="overflow-x:auto"><table>
+ <tr><th>Code</th><th>Name</th><th>Project topic</th><th>V5 scope</th></tr>
+ <tr><td>ME1</td><td>Jamiat Opeyemi Akande</td><td>Solar thermal collector integrated with phase-change material thermal storage for agricultural drying</td><td>Solar collector (flat wing + evacuated tubes) and supply plenum with wax heat storage</td></tr>
+ <tr><td>ME2</td><td>Obaloluwa Vincent Ayeni</td><td>Design, CFD simulation and experimental evaluation of an independently controlled multi-zone drying chamber</td><td>Three-zone chamber, fans, air system (riser, junction, ducts, dampers) and silica gel night cassette</td></tr>
+ <tr><td>ME3</td><td>Beloved Oyebode Adeoye</td><td>Autonomous mechanical product agitation and redistribution mechanism for agricultural drying</td><td>Three belt modules and the turning combs</td></tr>
+ <tr><td>MEE1</td><td>Emmanuel Adesope Arasanyin</td><td>Sensor-fusion-based moisture estimation for autonomous agricultural drying</td><td>Moisture sensing (load cells and air sensors)</td></tr>
+ <tr><td>MEE2</td><td>Mayowa Samuel Elegbede</td><td>Embedded control and safety architecture for an autonomous hybrid agricultural dryer</td><td>Power, controller boards, safety and the separate solar power panel</td></tr>
+ <tr><td>MEE3</td><td>Oluwatoyin Muftaudeen Jimoh</td><td>AI-based adaptive control system for energy-efficient agricultural drying</td><td>AI controller for zone temperatures, recirculation and routing</td></tr>
+ <tr><td>MEE4</td><td>Olatunde Akolade Salako</td><td>Computer vision-based agricultural product quality assessment and classification</td><td>Vision: produce type and quality grading</td></tr>
+ <tr><td>MEE5</td><td>Praise Timilehin Olumuyiwa</td><td>Automated mechatronic product handling and sorting system</td><td>Intake, sorting and slicing, plus the loading lift</td></tr>
+ <tr><td>MEE6</td><td>Babatunde Muhibudeen Raji</td><td>IoT-enabled monitoring and predictive storage management for dried products</td><td>Unload chutes, drawers and sealed storage bins</td></tr>
+</table></div>
+<p class="note">Shared: the frame and base. Every subsystem owner prepares and revises their own fabrication drawings; the build guide pulls them all from the same master spec.</p>
+
+<h2>How to read the drawings</h2>
+<ul class="plan">
+ <li>All dimensions are in millimetres. Do not scale from the drawing.</li>
+ <li>First-angle projection. The title block and sheet number sit at the bottom right.</li>
+ <li>Origin is the front-left base corner: X right, Y back, Z up.</li>
+ <li>DXF files open at 1:1 in AutoCAD with one layer per sub-assembly, so you can turn each team member’s parts on or off.</li>
+ <li>General tolerance ±1 mm on sheet work, ±0.5 mm on shafts, bearings and the lift.</li>
+</ul>
+<p class="note">For the full shop rules (materials, sealing, printed-part plastics, fan-on safety) see the build guide.</p>
+</main></body></html>

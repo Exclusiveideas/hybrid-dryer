@@ -1,0 +1,348 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420.0 297.0" font-family="Helvetica, Arial, sans-serif" xmlns:c2pa="http://c2pa.org/manifest">
+<defs><pattern id="h" width="1.6" height="1.6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="1.6" stroke="#59636a" stroke-width="0.12"/></pattern></defs>
+<rect width="420.0" height="297.0" fill="#fff"/>
+<polygon points="15.0,15.0 353.0,15.0 353.0,232.8 15.0,232.8" fill="none" stroke="#1b2328" stroke-width="0.18" stroke-linejoin="round"/>
+<polyline points="15.0,21.6 353.0,21.6" fill="none" stroke="#1b2328" stroke-width="0.25" stroke-linejoin="round"/>
+<polyline points="15.0,28.2 353.0,28.2" fill="none" stroke="#1b2328" stroke-width="0.13" stroke-linejoin="round"/>
+<polyline points="15.0,34.8 353.0,34.8" fill="none" stroke="#1b2328" stroke-width="0.13" stroke-linejoin="round"/>
+<polyline points="15.0,41.4 353.0,41.4" fill="none" stroke="#1b2328" stroke-width="0.13" stroke-linejoin="round"/>
+<polyline points="15.0,48.0 353.0,48.0" fill="none" stroke="#1b2328" stroke-width="0.13" stroke-linejoin="round"/>
+<polyline points="15.0,54.6 353.0,54.6" fill="none" stroke="#1b2328" stroke-width="0.13" stroke-linejoin="round"/>
+<polyline points="15.0,61.2 353.0,61.2" fill="none" stroke="#1b2328" stroke-width="0.13" stroke-linejoin="round"/>
+<polyline points="15.0,67.8 353.0,67.8" fill="none" stroke="#1b2328" stroke-width="0.13" stroke-linejoin="round"/>
+<polyline points="15.0,74.4 353.0,74.4" fill="none" stroke="#1b2328" stroke-width="0.13" stroke-linejoin="round"/>
+<polyline points="15.0,81.0 353.0,81.0" fill="none" stroke="#1b2328" stroke-width="0.13" stroke-linejoin="round"/>
+<polyline points="15.0,87.6 353.0,87.6" fill="none" stroke="#1b2328" stroke-width="0.13" stroke-linejoin="round"/>
+<polyline points="15.0,94.2 353.0,94.2" fill="none" stroke="#1b2328" stroke-width="0.13" stroke-linejoin="round"/>
+<polyline points="15.0,100.8 353.0,100.8" fill="none" stroke="#1b2328" stroke-width="0.13" stroke-linejoin="round"/>
+<polyline points="15.0,107.4 353.0,107.4" fill="none" stroke="#1b2328" stroke-width="0.13" stroke-linejoin="round"/>
+<polyline points="15.0,114.0 353.0,114.0" fill="none" stroke="#1b2328" stroke-width="0.13" stroke-linejoin="round"/>
+<polyline points="15.0,120.6 353.0,120.6" fill="none" stroke="#1b2328" stroke-width="0.13" stroke-linejoin="round"/>
+<polyline points="15.0,127.2 353.0,127.2" fill="none" stroke="#1b2328" stroke-width="0.13" stroke-linejoin="round"/>
+<polyline points="15.0,133.8 353.0,133.8" fill="none" stroke="#1b2328" stroke-width="0.13" stroke-linejoin="round"/>
+<polyline points="15.0,140.4 353.0,140.4" fill="none" stroke="#1b2328" stroke-width="0.13" stroke-linejoin="round"/>
+<polyline points="15.0,147.0 353.0,147.0" fill="none" stroke="#1b2328" stroke-width="0.13" stroke-linejoin="round"/>
+<polyline points="15.0,153.6 353.0,153.6" fill="none" stroke="#1b2328" stroke-width="0.13" stroke-linejoin="round"/>
+<polyline points="15.0,160.2 353.0,160.2" fill="none" stroke="#1b2328" stroke-width="0.13" stroke-linejoin="round"/>
+<polyline points="15.0,166.8 353.0,166.8" fill="none" stroke="#1b2328" stroke-width="0.13" stroke-linejoin="round"/>
+<polyline points="15.0,173.4 353.0,173.4" fill="none" stroke="#1b2328" stroke-width="0.13" stroke-linejoin="round"/>
+<polyline points="15.0,180.0 353.0,180.0" fill="none" stroke="#1b2328" stroke-width="0.13" stroke-linejoin="round"/>
+<polyline points="15.0,186.6 353.0,186.6" fill="none" stroke="#1b2328" stroke-width="0.13" stroke-linejoin="round"/>
+<polyline points="15.0,193.2 353.0,193.2" fill="none" stroke="#1b2328" stroke-width="0.13" stroke-linejoin="round"/>
+<polyline points="15.0,199.8 353.0,199.8" fill="none" stroke="#1b2328" stroke-width="0.13" stroke-linejoin="round"/>
+<polyline points="15.0,206.4 353.0,206.4" fill="none" stroke="#1b2328" stroke-width="0.13" stroke-linejoin="round"/>
+<polyline points="15.0,213.0 353.0,213.0" fill="none" stroke="#1b2328" stroke-width="0.13" stroke-linejoin="round"/>
+<polyline points="15.0,219.6 353.0,219.6" fill="none" stroke="#1b2328" stroke-width="0.13" stroke-linejoin="round"/>
+<polyline points="15.0,226.2 353.0,226.2" fill="none" stroke="#1b2328" stroke-width="0.13" stroke-linejoin="round"/>
+<polyline points="23.0,15.0 23.0,232.8" fill="none" stroke="#1b2328" stroke-width="0.13" stroke-linejoin="round"/>
+<polyline points="83.0,15.0 83.0,232.8" fill="none" stroke="#1b2328" stroke-width="0.13" stroke-linejoin="round"/>
+<polyline points="243.0,15.0 243.0,232.8" fill="none" stroke="#1b2328" stroke-width="0.13" stroke-linejoin="round"/>
+<polyline points="255.0,15.0 255.0,232.8" fill="none" stroke="#1b2328" stroke-width="0.13" stroke-linejoin="round"/>
+<polyline points="277.0,15.0 277.0,232.8" fill="none" stroke="#1b2328" stroke-width="0.13" stroke-linejoin="round"/>
+<polyline points="299.0,15.0 299.0,232.8" fill="none" stroke="#1b2328" stroke-width="0.13" stroke-linejoin="round"/>
+<polyline points="323.0,15.0 323.0,232.8" fill="none" stroke="#1b2328" stroke-width="0.13" stroke-linejoin="round"/>
+<text x="16.2" y="20.1" font-size="1.85" text-anchor="start" font-weight="700" fill="#11181d">#</text>
+<text x="24.2" y="20.1" font-size="1.85" text-anchor="start" font-weight="700" fill="#11181d">Item</text>
+<text x="84.2" y="20.1" font-size="1.85" text-anchor="start" font-weight="700" fill="#11181d">Specification</text>
+<text x="244.2" y="20.1" font-size="1.85" text-anchor="start" font-weight="700" fill="#11181d">Qty</text>
+<text x="256.2" y="20.1" font-size="1.85" text-anchor="start" font-weight="700" fill="#11181d">Unit</text>
+<text x="278.2" y="20.1" font-size="1.85" text-anchor="start" font-weight="700" fill="#11181d">Unit N</text>
+<text x="300.2" y="20.1" font-size="1.85" text-anchor="start" font-weight="700" fill="#11181d">Total N</text>
+<text x="324.2" y="20.1" font-size="1.85" text-anchor="start" font-weight="700" fill="#11181d">Owner</text>
+<text x="16.2" y="26.7" font-size="1.85" text-anchor="start" fill="#11181d">33</text>
+<text x="24.2" y="26.7" font-size="1.85" text-anchor="start" fill="#11181d">Humidity/temperature sensors</text>
+<text x="84.2" y="26.7" font-size="1.85" text-anchor="start" fill="#11181d">SHT31 breakout (3 zones, exhaust, ambient, 3 bins)</text>
+<text x="244.2" y="26.7" font-size="1.85" text-anchor="start" fill="#11181d">8</text>
+<text x="256.2" y="26.7" font-size="1.85" text-anchor="start" fill="#11181d">pc</text>
+<text x="278.2" y="26.7" font-size="1.85" text-anchor="start" fill="#11181d">4,500</text>
+<text x="300.2" y="26.7" font-size="1.85" text-anchor="start" fill="#11181d">36,000</text>
+<text x="324.2" y="26.7" font-size="1.85" text-anchor="start" fill="#11181d">MEE1/MEE6</text>
+<text x="16.2" y="33.3" font-size="1.85" text-anchor="start" fill="#11181d">34</text>
+<text x="24.2" y="33.3" font-size="1.85" text-anchor="start" fill="#11181d">Temperature probes</text>
+<text x="84.2" y="33.3" font-size="1.85" text-anchor="start" fill="#11181d">DS18B20 waterproof</text>
+<text x="244.2" y="33.3" font-size="1.85" text-anchor="start" fill="#11181d">4</text>
+<text x="256.2" y="33.3" font-size="1.85" text-anchor="start" fill="#11181d">pc</text>
+<text x="278.2" y="33.3" font-size="1.85" text-anchor="start" fill="#11181d">1,500</text>
+<text x="300.2" y="33.3" font-size="1.85" text-anchor="start" fill="#11181d">6,000</text>
+<text x="324.2" y="33.3" font-size="1.85" text-anchor="start" fill="#11181d">MEE1</text>
+<text x="16.2" y="39.9" font-size="1.85" text-anchor="start" fill="#11181d">35</text>
+<text x="24.2" y="39.9" font-size="1.85" text-anchor="start" fill="#11181d">I2C multiplexer</text>
+<text x="84.2" y="39.9" font-size="1.85" text-anchor="start" fill="#11181d">TCA9548A (SHT31 share one address)</text>
+<text x="244.2" y="39.9" font-size="1.85" text-anchor="start" fill="#11181d">2</text>
+<text x="256.2" y="39.9" font-size="1.85" text-anchor="start" fill="#11181d">pc</text>
+<text x="278.2" y="39.9" font-size="1.85" text-anchor="start" fill="#11181d">3,000</text>
+<text x="300.2" y="39.9" font-size="1.85" text-anchor="start" fill="#11181d">6,000</text>
+<text x="324.2" y="39.9" font-size="1.85" text-anchor="start" fill="#11181d">MEE1</text>
+<text x="16.2" y="46.5" font-size="1.85" text-anchor="start" fill="#11181d">36</text>
+<text x="24.2" y="46.5" font-size="1.85" text-anchor="start" fill="#11181d">Stainless sheet 0.6 mm 304</text>
+<text x="84.2" y="46.5" font-size="1.85" text-anchor="start" fill="#11181d">~0.4 m2: hopper, chutes, bucket, throat, trapdoor</text>
+<text x="244.2" y="46.5" font-size="1.85" text-anchor="start" fill="#11181d">1</text>
+<text x="256.2" y="46.5" font-size="1.85" text-anchor="start" fill="#11181d">lot</text>
+<text x="278.2" y="46.5" font-size="1.85" text-anchor="start" fill="#11181d">30,000</text>
+<text x="300.2" y="46.5" font-size="1.85" text-anchor="start" fill="#11181d">30,000</text>
+<text x="324.2" y="46.5" font-size="1.85" text-anchor="start" fill="#11181d">MEE5</text>
+<text x="16.2" y="53.1" font-size="1.85" text-anchor="start" fill="#11181d">37</text>
+<text x="24.2" y="53.1" font-size="1.85" text-anchor="start" fill="#11181d">Gear motor (wheel)</text>
+<text x="84.2" y="53.1" font-size="1.85" text-anchor="start" fill="#11181d">JGB37-520 12 V 10 rpm</text>
+<text x="244.2" y="53.1" font-size="1.85" text-anchor="start" fill="#11181d">1</text>
+<text x="256.2" y="53.1" font-size="1.85" text-anchor="start" fill="#11181d">pc</text>
+<text x="278.2" y="53.1" font-size="1.85" text-anchor="start" fill="#11181d">9,000</text>
+<text x="300.2" y="53.1" font-size="1.85" text-anchor="start" fill="#11181d">9,000</text>
+<text x="324.2" y="53.1" font-size="1.85" text-anchor="start" fill="#11181d">MEE5</text>
+<text x="16.2" y="59.7" font-size="1.85" text-anchor="start" fill="#11181d">38</text>
+<text x="24.2" y="59.7" font-size="1.85" text-anchor="start" fill="#11181d">Gear motor (slicer)</text>
+<text x="84.2" y="59.7" font-size="1.85" text-anchor="start" fill="#11181d">JGB37-520 12 V 300 rpm</text>
+<text x="244.2" y="59.7" font-size="1.85" text-anchor="start" fill="#11181d">1</text>
+<text x="256.2" y="59.7" font-size="1.85" text-anchor="start" fill="#11181d">pc</text>
+<text x="278.2" y="59.7" font-size="1.85" text-anchor="start" fill="#11181d">9,000</text>
+<text x="300.2" y="59.7" font-size="1.85" text-anchor="start" fill="#11181d">9,000</text>
+<text x="324.2" y="59.7" font-size="1.85" text-anchor="start" fill="#11181d">MEE5</text>
+<text x="16.2" y="66.3" font-size="1.85" text-anchor="start" fill="#11181d">39</text>
+<text x="24.2" y="66.3" font-size="1.85" text-anchor="start" fill="#11181d">Slicer blade</text>
+<text x="84.2" y="66.3" font-size="1.85" text-anchor="start" fill="#11181d">Stainless mandoline blade, 5 mm gap</text>
+<text x="244.2" y="66.3" font-size="1.85" text-anchor="start" fill="#11181d">1</text>
+<text x="256.2" y="66.3" font-size="1.85" text-anchor="start" fill="#11181d">pc</text>
+<text x="278.2" y="66.3" font-size="1.85" text-anchor="start" fill="#11181d">8,000</text>
+<text x="300.2" y="66.3" font-size="1.85" text-anchor="start" fill="#11181d">8,000</text>
+<text x="324.2" y="66.3" font-size="1.85" text-anchor="start" fill="#11181d">MEE5</text>
+<text x="16.2" y="72.9" font-size="1.85" text-anchor="start" fill="#11181d">40</text>
+<text x="24.2" y="72.9" font-size="1.85" text-anchor="start" fill="#11181d">Servos (gate, trapdoor)</text>
+<text x="84.2" y="72.9" font-size="1.85" text-anchor="start" fill="#11181d">SG90</text>
+<text x="244.2" y="72.9" font-size="1.85" text-anchor="start" fill="#11181d">2</text>
+<text x="256.2" y="72.9" font-size="1.85" text-anchor="start" fill="#11181d">pc</text>
+<text x="278.2" y="72.9" font-size="1.85" text-anchor="start" fill="#11181d">2,500</text>
+<text x="300.2" y="72.9" font-size="1.85" text-anchor="start" fill="#11181d">5,000</text>
+<text x="324.2" y="72.9" font-size="1.85" text-anchor="start" fill="#11181d">MEE5</text>
+<text x="16.2" y="79.5" font-size="1.85" text-anchor="start" fill="#11181d">41</text>
+<text x="24.2" y="79.5" font-size="1.85" text-anchor="start" fill="#11181d">Stainless rod 12 mm</text>
+<text x="84.2" y="79.5" font-size="1.85" text-anchor="start" fill="#11181d">Channel rollers, 7 x 100</text>
+<text x="244.2" y="79.5" font-size="1.85" text-anchor="start" fill="#11181d">1</text>
+<text x="256.2" y="79.5" font-size="1.85" text-anchor="start" fill="#11181d">length 1 m</text>
+<text x="278.2" y="79.5" font-size="1.85" text-anchor="start" fill="#11181d">6,000</text>
+<text x="300.2" y="79.5" font-size="1.85" text-anchor="start" fill="#11181d">6,000</text>
+<text x="324.2" y="79.5" font-size="1.85" text-anchor="start" fill="#11181d">MEE5</text>
+<text x="16.2" y="86.1" font-size="1.85" text-anchor="start" fill="#11181d">42</text>
+<text x="24.2" y="86.1" font-size="1.85" text-anchor="start" fill="#11181d">Raspberry Pi 5</text>
+<text x="84.2" y="86.1" font-size="1.85" text-anchor="start" fill="#11181d">4 GB, with case + 27 W USB-C not needed (fed by buck)</text>
+<text x="244.2" y="86.1" font-size="1.85" text-anchor="start" fill="#11181d">1</text>
+<text x="256.2" y="86.1" font-size="1.85" text-anchor="start" fill="#11181d">pc</text>
+<text x="278.2" y="86.1" font-size="1.85" text-anchor="start" fill="#11181d">150,000</text>
+<text x="300.2" y="86.1" font-size="1.85" text-anchor="start" fill="#11181d">150,000</text>
+<text x="324.2" y="86.1" font-size="1.85" text-anchor="start" fill="#11181d">MEE4</text>
+<text x="16.2" y="92.7" font-size="1.85" text-anchor="start" fill="#11181d">43</text>
+<text x="24.2" y="92.7" font-size="1.85" text-anchor="start" fill="#11181d">Camera Module 3</text>
+<text x="84.2" y="92.7" font-size="1.85" text-anchor="start" fill="#11181d">Raspberry Pi, standard lens</text>
+<text x="244.2" y="92.7" font-size="1.85" text-anchor="start" fill="#11181d">1</text>
+<text x="256.2" y="92.7" font-size="1.85" text-anchor="start" fill="#11181d">pc</text>
+<text x="278.2" y="92.7" font-size="1.85" text-anchor="start" fill="#11181d">45,000</text>
+<text x="300.2" y="92.7" font-size="1.85" text-anchor="start" fill="#11181d">45,000</text>
+<text x="324.2" y="92.7" font-size="1.85" text-anchor="start" fill="#11181d">MEE4</text>
+<text x="16.2" y="99.3" font-size="1.85" text-anchor="start" fill="#11181d">44</text>
+<text x="24.2" y="99.3" font-size="1.85" text-anchor="start" fill="#11181d">LED ring</text>
+<text x="84.2" y="99.3" font-size="1.85" text-anchor="start" fill="#11181d">12 V white, 60 mm</text>
+<text x="244.2" y="99.3" font-size="1.85" text-anchor="start" fill="#11181d">1</text>
+<text x="256.2" y="99.3" font-size="1.85" text-anchor="start" fill="#11181d">pc</text>
+<text x="278.2" y="99.3" font-size="1.85" text-anchor="start" fill="#11181d">3,000</text>
+<text x="300.2" y="99.3" font-size="1.85" text-anchor="start" fill="#11181d">3,000</text>
+<text x="324.2" y="99.3" font-size="1.85" text-anchor="start" fill="#11181d">MEE4</text>
+<text x="16.2" y="105.9" font-size="1.85" text-anchor="start" fill="#11181d">45</text>
+<text x="24.2" y="105.9" font-size="1.85" text-anchor="start" fill="#11181d">Stepper motor + driver</text>
+<text x="84.2" y="105.9" font-size="1.85" text-anchor="start" fill="#11181d">NEMA17 42x42x40 + TMC2209</text>
+<text x="244.2" y="105.9" font-size="1.85" text-anchor="start" fill="#11181d">1</text>
+<text x="256.2" y="105.9" font-size="1.85" text-anchor="start" fill="#11181d">set</text>
+<text x="278.2" y="105.9" font-size="1.85" text-anchor="start" fill="#11181d">20,000</text>
+<text x="300.2" y="105.9" font-size="1.85" text-anchor="start" fill="#11181d">20,000</text>
+<text x="324.2" y="105.9" font-size="1.85" text-anchor="start" fill="#11181d">MEE5</text>
+<text x="16.2" y="112.5" font-size="1.85" text-anchor="start" fill="#11181d">46</text>
+<text x="24.2" y="112.5" font-size="1.85" text-anchor="start" fill="#11181d">Lead screw kit</text>
+<text x="84.2" y="112.5" font-size="1.85" text-anchor="start" fill="#11181d">T8 x 8 lead x 530, brass nut, KFL08</text>
+<text x="244.2" y="112.5" font-size="1.85" text-anchor="start" fill="#11181d">1</text>
+<text x="256.2" y="112.5" font-size="1.85" text-anchor="start" fill="#11181d">set</text>
+<text x="278.2" y="112.5" font-size="1.85" text-anchor="start" fill="#11181d">12,000</text>
+<text x="300.2" y="112.5" font-size="1.85" text-anchor="start" fill="#11181d">12,000</text>
+<text x="324.2" y="112.5" font-size="1.85" text-anchor="start" fill="#11181d">MEE5</text>
+<text x="16.2" y="119.1" font-size="1.85" text-anchor="start" fill="#11181d">47</text>
+<text x="24.2" y="119.1" font-size="1.85" text-anchor="start" fill="#11181d">Guide rods + bearings</text>
+<text x="84.2" y="119.1" font-size="1.85" text-anchor="start" fill="#11181d">8 mm x 580 x2, LM8UU x2, SK8 clamps x4</text>
+<text x="244.2" y="119.1" font-size="1.85" text-anchor="start" fill="#11181d">1</text>
+<text x="256.2" y="119.1" font-size="1.85" text-anchor="start" fill="#11181d">set</text>
+<text x="278.2" y="119.1" font-size="1.85" text-anchor="start" fill="#11181d">10,000</text>
+<text x="300.2" y="119.1" font-size="1.85" text-anchor="start" fill="#11181d">10,000</text>
+<text x="324.2" y="119.1" font-size="1.85" text-anchor="start" fill="#11181d">MEE5</text>
+<text x="16.2" y="125.7" font-size="1.85" text-anchor="start" fill="#11181d">48</text>
+<text x="24.2" y="125.7" font-size="1.85" text-anchor="start" fill="#11181d">Servo (bucket tip)</text>
+<text x="84.2" y="125.7" font-size="1.85" text-anchor="start" fill="#11181d">MG90S</text>
+<text x="244.2" y="125.7" font-size="1.85" text-anchor="start" fill="#11181d">1</text>
+<text x="256.2" y="125.7" font-size="1.85" text-anchor="start" fill="#11181d">pc</text>
+<text x="278.2" y="125.7" font-size="1.85" text-anchor="start" fill="#11181d">4,000</text>
+<text x="300.2" y="125.7" font-size="1.85" text-anchor="start" fill="#11181d">4,000</text>
+<text x="324.2" y="125.7" font-size="1.85" text-anchor="start" fill="#11181d">MEE5</text>
+<text x="16.2" y="132.3" font-size="1.85" text-anchor="start" fill="#11181d">49</text>
+<text x="24.2" y="132.3" font-size="1.85" text-anchor="start" fill="#11181d">Limit switch</text>
+<text x="84.2" y="132.3" font-size="1.85" text-anchor="start" fill="#11181d">Micro switch with lever</text>
+<text x="244.2" y="132.3" font-size="1.85" text-anchor="start" fill="#11181d">1</text>
+<text x="256.2" y="132.3" font-size="1.85" text-anchor="start" fill="#11181d">pc</text>
+<text x="278.2" y="132.3" font-size="1.85" text-anchor="start" fill="#11181d">500</text>
+<text x="300.2" y="132.3" font-size="1.85" text-anchor="start" fill="#11181d">500</text>
+<text x="324.2" y="132.3" font-size="1.85" text-anchor="start" fill="#11181d">MEE5</text>
+<text x="16.2" y="138.9" font-size="1.85" text-anchor="start" fill="#11181d">50</text>
+<text x="24.2" y="138.9" font-size="1.85" text-anchor="start" fill="#11181d">Food containers</text>
+<text x="84.2" y="138.9" font-size="1.85" text-anchor="start" fill="#11181d">Airtight PP, ~110 x 300 x 110 mm (2.5-3 L) with gasket lid</text>
+<text x="244.2" y="138.9" font-size="1.85" text-anchor="start" fill="#11181d">3</text>
+<text x="256.2" y="138.9" font-size="1.85" text-anchor="start" fill="#11181d">pc</text>
+<text x="278.2" y="138.9" font-size="1.85" text-anchor="start" fill="#11181d">4,000</text>
+<text x="300.2" y="138.9" font-size="1.85" text-anchor="start" fill="#11181d">12,000</text>
+<text x="324.2" y="138.9" font-size="1.85" text-anchor="start" fill="#11181d">MEE6</text>
+<text x="16.2" y="145.5" font-size="1.85" text-anchor="start" fill="#11181d">51</text>
+<text x="24.2" y="145.5" font-size="1.85" text-anchor="start" fill="#11181d">Microcontroller A</text>
+<text x="84.2" y="145.5" font-size="1.85" text-anchor="start" fill="#11181d">ESP32-S3-DevKitC-1 N16R8</text>
+<text x="244.2" y="145.5" font-size="1.85" text-anchor="start" fill="#11181d">1</text>
+<text x="256.2" y="145.5" font-size="1.85" text-anchor="start" fill="#11181d">pc</text>
+<text x="278.2" y="145.5" font-size="1.85" text-anchor="start" fill="#11181d">15,000</text>
+<text x="300.2" y="145.5" font-size="1.85" text-anchor="start" fill="#11181d">15,000</text>
+<text x="324.2" y="145.5" font-size="1.85" text-anchor="start" fill="#11181d">MEE3/MEE2</text>
+<text x="16.2" y="152.1" font-size="1.85" text-anchor="start" fill="#11181d">52</text>
+<text x="24.2" y="152.1" font-size="1.85" text-anchor="start" fill="#11181d">Microcontroller B</text>
+<text x="84.2" y="152.1" font-size="1.85" text-anchor="start" fill="#11181d">ESP32-DevKitC (WROOM-32)</text>
+<text x="244.2" y="152.1" font-size="1.85" text-anchor="start" fill="#11181d">1</text>
+<text x="256.2" y="152.1" font-size="1.85" text-anchor="start" fill="#11181d">pc</text>
+<text x="278.2" y="152.1" font-size="1.85" text-anchor="start" fill="#11181d">8,000</text>
+<text x="300.2" y="152.1" font-size="1.85" text-anchor="start" fill="#11181d">8,000</text>
+<text x="324.2" y="152.1" font-size="1.85" text-anchor="start" fill="#11181d">MEE2</text>
+<text x="16.2" y="158.7" font-size="1.85" text-anchor="start" fill="#11181d">53</text>
+<text x="24.2" y="158.7" font-size="1.85" text-anchor="start" fill="#11181d">Motor drivers</text>
+<text x="84.2" y="158.7" font-size="1.85" text-anchor="start" fill="#11181d">TB6612FNG x2, MOSFET modules IRLZ44N x4</text>
+<text x="244.2" y="158.7" font-size="1.85" text-anchor="start" fill="#11181d">1</text>
+<text x="256.2" y="158.7" font-size="1.85" text-anchor="start" fill="#11181d">set</text>
+<text x="278.2" y="158.7" font-size="1.85" text-anchor="start" fill="#11181d">9,000</text>
+<text x="300.2" y="158.7" font-size="1.85" text-anchor="start" fill="#11181d">9,000</text>
+<text x="324.2" y="158.7" font-size="1.85" text-anchor="start" fill="#11181d">MEE2</text>
+<text x="16.2" y="165.3" font-size="1.85" text-anchor="start" fill="#11181d">54</text>
+<text x="24.2" y="165.3" font-size="1.85" text-anchor="start" fill="#11181d">IO expander + RS-485</text>
+<text x="84.2" y="165.3" font-size="1.85" text-anchor="start" fill="#11181d">MCP23017 x1, MAX485 modules x2</text>
+<text x="244.2" y="165.3" font-size="1.85" text-anchor="start" fill="#11181d">1</text>
+<text x="256.2" y="165.3" font-size="1.85" text-anchor="start" fill="#11181d">set</text>
+<text x="278.2" y="165.3" font-size="1.85" text-anchor="start" fill="#11181d">5,000</text>
+<text x="300.2" y="165.3" font-size="1.85" text-anchor="start" fill="#11181d">5,000</text>
+<text x="324.2" y="165.3" font-size="1.85" text-anchor="start" fill="#11181d">MEE2</text>
+<text x="16.2" y="171.9" font-size="1.85" text-anchor="start" fill="#11181d">55</text>
+<text x="24.2" y="171.9" font-size="1.85" text-anchor="start" fill="#11181d">GSM module</text>
+<text x="84.2" y="171.9" font-size="1.85" text-anchor="start" fill="#11181d">SIM800L + antenna (SMS alerts)</text>
+<text x="244.2" y="171.9" font-size="1.85" text-anchor="start" fill="#11181d">1</text>
+<text x="256.2" y="171.9" font-size="1.85" text-anchor="start" fill="#11181d">pc</text>
+<text x="278.2" y="171.9" font-size="1.85" text-anchor="start" fill="#11181d">7,000</text>
+<text x="300.2" y="171.9" font-size="1.85" text-anchor="start" fill="#11181d">7,000</text>
+<text x="324.2" y="171.9" font-size="1.85" text-anchor="start" fill="#11181d">MEE6/MEE2</text>
+<text x="16.2" y="178.5" font-size="1.85" text-anchor="start" fill="#11181d">56</text>
+<text x="24.2" y="178.5" font-size="1.85" text-anchor="start" fill="#11181d">Buck converters</text>
+<text x="84.2" y="178.5" font-size="1.85" text-anchor="start" fill="#11181d">12 V -> 5 V 5 A (Pi), 12 V -> 5 V 3 A (servos/logic)</text>
+<text x="244.2" y="178.5" font-size="1.85" text-anchor="start" fill="#11181d">2</text>
+<text x="256.2" y="178.5" font-size="1.85" text-anchor="start" fill="#11181d">pc</text>
+<text x="278.2" y="178.5" font-size="1.85" text-anchor="start" fill="#11181d">5,000</text>
+<text x="300.2" y="178.5" font-size="1.85" text-anchor="start" fill="#11181d">10,000</text>
+<text x="324.2" y="178.5" font-size="1.85" text-anchor="start" fill="#11181d">MEE2</text>
+<text x="16.2" y="185.1" font-size="1.85" text-anchor="start" fill="#11181d">57</text>
+<text x="24.2" y="185.1" font-size="1.85" text-anchor="start" fill="#11181d">Battery</text>
+<text x="84.2" y="185.1" font-size="1.85" text-anchor="start" fill="#11181d">12 V 9 Ah sealed lead-acid</text>
+<text x="244.2" y="185.1" font-size="1.85" text-anchor="start" fill="#11181d">1</text>
+<text x="256.2" y="185.1" font-size="1.85" text-anchor="start" fill="#11181d">pc</text>
+<text x="278.2" y="185.1" font-size="1.85" text-anchor="start" fill="#11181d">25,000</text>
+<text x="300.2" y="185.1" font-size="1.85" text-anchor="start" fill="#11181d">25,000</text>
+<text x="324.2" y="185.1" font-size="1.85" text-anchor="start" fill="#11181d">MEE2</text>
+<text x="16.2" y="191.7" font-size="1.85" text-anchor="start" fill="#11181d">58</text>
+<text x="24.2" y="191.7" font-size="1.85" text-anchor="start" fill="#11181d">Charge controller</text>
+<text x="84.2" y="191.7" font-size="1.85" text-anchor="start" fill="#11181d">PWM 10 A 12 V with load output</text>
+<text x="244.2" y="191.7" font-size="1.85" text-anchor="start" fill="#11181d">1</text>
+<text x="256.2" y="191.7" font-size="1.85" text-anchor="start" fill="#11181d">pc</text>
+<text x="278.2" y="191.7" font-size="1.85" text-anchor="start" fill="#11181d">8,000</text>
+<text x="300.2" y="191.7" font-size="1.85" text-anchor="start" fill="#11181d">8,000</text>
+<text x="324.2" y="191.7" font-size="1.85" text-anchor="start" fill="#11181d">MEE2</text>
+<text x="16.2" y="198.3" font-size="1.85" text-anchor="start" fill="#11181d">59</text>
+<text x="24.2" y="198.3" font-size="1.85" text-anchor="start" fill="#11181d">Solar panel</text>
+<text x="84.2" y="198.3" font-size="1.85" text-anchor="start" fill="#11181d">30 W 12 V mono + simple stand</text>
+<text x="244.2" y="198.3" font-size="1.85" text-anchor="start" fill="#11181d">1</text>
+<text x="256.2" y="198.3" font-size="1.85" text-anchor="start" fill="#11181d">pc</text>
+<text x="278.2" y="198.3" font-size="1.85" text-anchor="start" fill="#11181d">28,000</text>
+<text x="300.2" y="198.3" font-size="1.85" text-anchor="start" fill="#11181d">28,000</text>
+<text x="324.2" y="198.3" font-size="1.85" text-anchor="start" fill="#11181d">MEE2</text>
+<text x="16.2" y="204.9" font-size="1.85" text-anchor="start" fill="#11181d">60</text>
+<text x="24.2" y="204.9" font-size="1.85" text-anchor="start" fill="#11181d">Fuse block + fuses, e-stop, socket</text>
+<text x="84.2" y="204.9" font-size="1.85" text-anchor="start" fill="#11181d">6-way blade, 22 mm e-stop, Anderson SB50</text>
+<text x="244.2" y="204.9" font-size="1.85" text-anchor="start" fill="#11181d">1</text>
+<text x="256.2" y="204.9" font-size="1.85" text-anchor="start" fill="#11181d">set</text>
+<text x="278.2" y="204.9" font-size="1.85" text-anchor="start" fill="#11181d">14,000</text>
+<text x="300.2" y="204.9" font-size="1.85" text-anchor="start" fill="#11181d">14,000</text>
+<text x="324.2" y="204.9" font-size="1.85" text-anchor="start" fill="#11181d">MEE2</text>
+<text x="16.2" y="211.5" font-size="1.85" text-anchor="start" fill="#11181d">61</text>
+<text x="24.2" y="211.5" font-size="1.85" text-anchor="start" fill="#11181d">Thermal cut-out</text>
+<text x="84.2" y="211.5" font-size="1.85" text-anchor="start" fill="#11181d">KSD301 80 C normally-open</text>
+<text x="244.2" y="211.5" font-size="1.85" text-anchor="start" fill="#11181d">1</text>
+<text x="256.2" y="211.5" font-size="1.85" text-anchor="start" fill="#11181d">pc</text>
+<text x="278.2" y="211.5" font-size="1.85" text-anchor="start" fill="#11181d">1,000</text>
+<text x="300.2" y="211.5" font-size="1.85" text-anchor="start" fill="#11181d">1,000</text>
+<text x="324.2" y="211.5" font-size="1.85" text-anchor="start" fill="#11181d">MEE2</text>
+<text x="16.2" y="218.1" font-size="1.85" text-anchor="start" fill="#11181d">62</text>
+<text x="24.2" y="218.1" font-size="1.85" text-anchor="start" fill="#11181d">Cable, glands, enclosures</text>
+<text x="84.2" y="218.1" font-size="1.85" text-anchor="start" fill="#11181d">1.5 / 0.5 mm2 cable, glands, 2 ABS boxes 150x100x45</text>
+<text x="244.2" y="218.1" font-size="1.85" text-anchor="start" fill="#11181d">1</text>
+<text x="256.2" y="218.1" font-size="1.85" text-anchor="start" fill="#11181d">lot</text>
+<text x="278.2" y="218.1" font-size="1.85" text-anchor="start" fill="#11181d">20,000</text>
+<text x="300.2" y="218.1" font-size="1.85" text-anchor="start" fill="#11181d">20,000</text>
+<text x="324.2" y="218.1" font-size="1.85" text-anchor="start" fill="#11181d">MEE2</text>
+<text x="16.2" y="224.7" font-size="1.85" text-anchor="start" fill="#11181d">63</text>
+<text x="24.2" y="224.7" font-size="1.85" text-anchor="start" fill="#11181d">Fasteners</text>
+<text x="84.2" y="224.7" font-size="1.85" text-anchor="start" fill="#11181d">Pop rivets 4 mm, M3-M6 screws, nuts, washers</text>
+<text x="244.2" y="224.7" font-size="1.85" text-anchor="start" fill="#11181d">1</text>
+<text x="256.2" y="224.7" font-size="1.85" text-anchor="start" fill="#11181d">lot</text>
+<text x="278.2" y="224.7" font-size="1.85" text-anchor="start" fill="#11181d">15,000</text>
+<text x="300.2" y="224.7" font-size="1.85" text-anchor="start" fill="#11181d">15,000</text>
+<text x="324.2" y="224.7" font-size="1.85" text-anchor="start" fill="#11181d">Shared</text>
+<text x="16.2" y="231.3" font-size="1.85" text-anchor="start" fill="#11181d">64</text>
+<text x="24.2" y="231.3" font-size="1.85" text-anchor="start" fill="#11181d">PETG filament</text>
+<text x="84.2" y="231.3" font-size="1.85" text-anchor="start" fill="#11181d">1 kg (printed parts, all in hot zone must be PETG or ASA, not PLA)</text>
+<text x="244.2" y="231.3" font-size="1.85" text-anchor="start" fill="#11181d">1</text>
+<text x="256.2" y="231.3" font-size="1.85" text-anchor="start" fill="#11181d">kg</text>
+<text x="278.2" y="231.3" font-size="1.85" text-anchor="start" fill="#11181d">25,000</text>
+<text x="300.2" y="231.3" font-size="1.85" text-anchor="start" fill="#11181d">25,000</text>
+<text x="324.2" y="231.3" font-size="1.85" text-anchor="start" fill="#11181d">Shared</text>
+<text x="15.0" y="238.8" font-size="3.2" text-anchor="start" font-weight="700" fill="#11181d">ESTIMATED TOTAL: N1,107,000  (allow +/-25%; add 10% contingency = N1,217,700)</text>
+<text x="15.0" y="244.8" font-size="2.2" text-anchor="start" fill="#11181d">Biggest items: Raspberry Pi 5 + camera (~N195k). An ESP32-CAM would save ~N170k but lowers vision accuracy for MEE4.</text>
+<polygon points="10.0,287.0 410.0,287.0 410.0,10.0 10.0,10.0" fill="none" stroke="#1b2328" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="0.0,297.0 420.0,297.0 420.0,0.0 0.0,0.0" fill="none" stroke="#1b2328" stroke-width="0.05" stroke-linejoin="round"/>
+<polyline points="60.0,287.0 60.0,290.0" fill="none" stroke="#1b2328" stroke-width="0.18" stroke-linejoin="round"/>
+<polyline points="60.0,10.0 60.0,7.0" fill="none" stroke="#1b2328" stroke-width="0.18" stroke-linejoin="round"/>
+<polyline points="110.0,287.0 110.0,290.0" fill="none" stroke="#1b2328" stroke-width="0.18" stroke-linejoin="round"/>
+<polyline points="110.0,10.0 110.0,7.0" fill="none" stroke="#1b2328" stroke-width="0.18" stroke-linejoin="round"/>
+<polyline points="160.0,287.0 160.0,290.0" fill="none" stroke="#1b2328" stroke-width="0.18" stroke-linejoin="round"/>
+<polyline points="160.0,10.0 160.0,7.0" fill="none" stroke="#1b2328" stroke-width="0.18" stroke-linejoin="round"/>
+<polyline points="210.0,287.0 210.0,290.0" fill="none" stroke="#1b2328" stroke-width="0.18" stroke-linejoin="round"/>
+<polyline points="210.0,10.0 210.0,7.0" fill="none" stroke="#1b2328" stroke-width="0.18" stroke-linejoin="round"/>
+<polyline points="260.0,287.0 260.0,290.0" fill="none" stroke="#1b2328" stroke-width="0.18" stroke-linejoin="round"/>
+<polyline points="260.0,10.0 260.0,7.0" fill="none" stroke="#1b2328" stroke-width="0.18" stroke-linejoin="round"/>
+<polyline points="310.0,287.0 310.0,290.0" fill="none" stroke="#1b2328" stroke-width="0.18" stroke-linejoin="round"/>
+<polyline points="310.0,10.0 310.0,7.0" fill="none" stroke="#1b2328" stroke-width="0.18" stroke-linejoin="round"/>
+<polyline points="360.0,287.0 360.0,290.0" fill="none" stroke="#1b2328" stroke-width="0.18" stroke-linejoin="round"/>
+<polyline points="360.0,10.0 360.0,7.0" fill="none" stroke="#1b2328" stroke-width="0.18" stroke-linejoin="round"/>
+<polygon points="220.0,287.0 410.0,287.0 410.0,253.0 220.0,253.0" fill="#ffffff" stroke="#1b2328" stroke-width="0.6" stroke-linejoin="round"/>
+<polyline points="220.0,277.0 410.0,277.0" fill="none" stroke="#1b2328" stroke-width="0.18" stroke-linejoin="round"/>
+<polyline points="220.0,265.0 410.0,265.0" fill="none" stroke="#1b2328" stroke-width="0.18" stroke-linejoin="round"/>
+<polyline points="320.0,287.0 320.0,265.0" fill="none" stroke="#1b2328" stroke-width="0.18" stroke-linejoin="round"/>
+<polyline points="350.0,287.0 350.0,265.0" fill="none" stroke="#1b2328" stroke-width="0.18" stroke-linejoin="round"/>
+<polyline points="380.0,287.0 380.0,265.0" fill="none" stroke="#1b2328" stroke-width="0.18" stroke-linejoin="round"/>
+<text x="222.0" y="257.5" font-size="2.6" text-anchor="start" font-weight="700" fill="#11181d">AUTONOMOUS HYBRID SOLAR DRYER - V5 DESK MVP</text>
+<text x="222.0" y="262.5" font-size="2.0" text-anchor="start" fill="#11181d">Build drawings · team project (ME1-3, MEE1-6) · units: mm</text>
+<text x="222.0" y="271.0" font-size="3.4" text-anchor="start" font-weight="700" fill="#11181d">BILL OF MATERIALS (2/2)</text>
+<text x="222.0" y="275.0" font-size="1.9" text-anchor="start" fill="#11181d">Purchased parts and stock. Prices: rough Ibadan estimates, Dec 2026 - get 3 quotes</text>
+<text x="322.0" y="268.5" font-size="1.7" text-anchor="start" fill="#11181d">SCALE</text>
+<text x="322.0" y="274.5" font-size="3.2" text-anchor="start" font-weight="700" fill="#11181d">NTS</text>
+<text x="352.0" y="268.5" font-size="1.7" text-anchor="start" fill="#11181d">SHEET</text>
+<text x="352.0" y="274.5" font-size="3.2" text-anchor="start" font-weight="700" fill="#11181d">13 of 14</text>
+<text x="382.0" y="268.5" font-size="1.7" text-anchor="start" fill="#11181d">REV</text>
+<text x="382.0" y="274.5" font-size="3.2" text-anchor="start" font-weight="700" fill="#11181d">A</text>
+<text x="222.0" y="281.5" font-size="1.9" text-anchor="start" fill="#11181d">Drawn: Claude for project team   Date: 14 Dec 2026   Checked: ________   Approved: ________</text>
+<text x="222.0" y="285.2" font-size="1.7" text-anchor="start" fill="#11181d">First-angle projection · Do not scale · General tol. ±1 mm (sheet), ±0.5 mm (shafts, bearings)</text>
+<polygon points="388.0,282.5 397.0,281.0 397.0,278.0 388.0,276.5" fill="none" stroke="#1b2328" stroke-width="0.18" stroke-linejoin="round"/>
+<circle cx="403.0" cy="279.5" r="3.0" fill="none" stroke="#1b2328" stroke-width="0.18"/>
+<circle cx="403.0" cy="279.5" r="1.5" fill="none" stroke="#1b2328" stroke-width="0.18"/>
+<polyline points="387.0,279.5 407.5,279.5" fill="none" stroke="#1b2328" stroke-width="0.18" stroke-linejoin="round" stroke-dasharray="6 1.5 1 1.5"/>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTphMGZkZWU5YS1kYzc5LTRlZGYtYTY1OS02YmUxNDcxNmE4MzYAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaHW3uzd/hbPpSaLTy9ZZBzMAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDo0ODk2NDNkMy1hMDJmLTQ2YmYtODA5MS0wNjZlZGUyMjU5MzhscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoFmpOzZBLjbBuD8lvMSz7GQAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggl3NbVrT9Ry0/oBbdP+kjTtCqnnu/qTxSWo2tdYHUqxekZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaDmCzxCYqKhLgvnb1wOWCUcAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIMvMXTtsP8WL10pomXjeYGHIV7PSAWTAYH8uxeQw5opJZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GYjnZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOmEwZmRlZTlhLWRjNzktNGVkZi1hNjU5LTZiZTE0NzE2YTgzNi9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjIwNWQ1MzIzLTE5MzktNDQ1Yi1iNjRmLTQ3MzU1ZWE1Y2RjN3JjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCCXc1tWtP1HLT+gFt0/6SNO0Kqee7+pPFJaja11gdSrF6JjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggfOV3T+hJqounSq83uxzK/ByT4IzHb/mPSRDpYu5nTuGiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggXOHbac8DP6QSeJETxzUopmMNtpk+ZOox0eyH3cvcr/x0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQPIYkMAsewC55aExVdq5y8NBu/554++vz/vH1AOhRL0CXH9gBx5rYRoU1x+zFmUJvkOdU0X5xGVHDp9B6QeCAoY=</c2pa:manifest></metadata></svg>

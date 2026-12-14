@@ -1,0 +1,546 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Hybrid solar dryer, version 5 (desk MVP)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Barlow+Condensed:wght@500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#E6ECE9;--panel:rgba(248,250,248,.94);--ink:#16212A;--muted:#55636E;--line:#C6D0CC;--sun:#D98E0B;--heat:#C2412A;--ok:#2F7D5B;--chip:#E1E8E4;--btn:#16212A;--btnInk:#F6F8F7;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#12181D;--panel:rgba(24,31,37,.94);--ink:#E7EDEA;--muted:#98A6AF;--line:#33414B;--sun:#F0AE38;--heat:#EC6B50;--ok:#6CC39A;--chip:#253139;--btn:#E7EDEA;--btnInk:#12181D;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#12181D;--panel:rgba(24,31,37,.94);--ink:#E7EDEA;--muted:#98A6AF;--line:#33414B;--sun:#F0AE38;--heat:#EC6B50;--ok:#6CC39A;--chip:#253139;--btn:#E7EDEA;--btnInk:#12181D;color-scheme:dark}
+*{box-sizing:border-box}
+html,body{height:100%;margin:0}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{background:var(--bg);color:var(--ink);font-family:"Barlow",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-size:15px;line-height:1.42}
+h1,h2,h3{font-family:"Barlow Condensed","Arial Narrow",system-ui,sans-serif;font-weight:600;line-height:1.05;margin:0}
+#app{position:relative;height:100%;min-height:640px;overflow:hidden}
+#stage{position:absolute;inset:0}
+#stage canvas{display:block;width:100%;height:100%;touch-action:none}
+#labels{position:absolute;inset:0;pointer-events:none;overflow:hidden}
+.lab{position:absolute;transform:translate(-50%,-100%);pointer-events:auto;cursor:pointer;background:var(--panel);border:1px solid var(--line);color:var(--ink);border-radius:999px;padding:2px 9px 2px 3px;font:inherit;font-size:12.5px;white-space:nowrap;display:flex;gap:6px;align-items:center}
+.lab b{background:var(--btn);color:var(--btnInk);border-radius:999px;padding:0 6px;font-weight:600;font-size:11.5px}
+.lab.copy{pointer-events:none;border-color:var(--sun)}
+.lab:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid var(--sun);outline-offset:2px}
+.panel{position:absolute;z-index:2;background:var(--panel);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+#title{left:16px;top:16px;width:300px;padding:12px 16px}
+#title h1{font-size:23px;white-space:nowrap}
+#title p{margin:4px 0 0;color:var(--muted);font-size:13px}
+#build{left:16px;top:108px;width:300px;max-height:calc(100% - 124px);overflow:auto}
+#read{right:16px;top:16px;width:290px;max-height:calc(100% - 32px);overflow:auto}
+#info{left:50%;bottom:16px;transform:translateX(-50%);width:min(560px,calc(100% - 660px));min-width:330px;display:none;max-height:calc(100% - 32px);overflow:auto}
+#info.open{display:block}
+#info.compact dl{display:none}
+#info .own{display:inline-block;background:var(--btn);color:var(--btnInk);border-radius:999px;padding:1px 10px;font-size:12.5px;font-weight:600}
+#info h2{font-size:25px;margin:6px 30px 8px 0}
+#info dl{display:grid;grid-template-columns:96px 1fr;gap:5px 12px;margin:0;font-size:14px}
+#info dt{color:var(--muted)}
+#info dd{margin:0}
+#infoClose{position:absolute;right:10px;top:10px;width:30px;height:30px;border-radius:50%;border:1px solid var(--line);background:transparent;color:var(--ink);font-size:18px;cursor:pointer;line-height:1}
+.partActs{display:flex;gap:8px;margin-top:12px;flex-wrap:wrap}
+.partActs button{flex:1 1 auto;font:inherit;font-size:14px;font-weight:600;padding:8px 12px;border-radius:9px;border:1px solid var(--btn);background:transparent;color:var(--ink);cursor:pointer}
+.partActs button[aria-pressed="true"]{background:var(--btn);color:var(--btnInk)}
+#hint{position:absolute;left:50%;top:16px;transform:translateX(-50%);font-size:13px;color:#fff;background:rgba(20,28,34,.58);padding:5px 12px;border-radius:999px;pointer-events:none;transition:opacity .6s;z-index:1}
+.grp{border-top:1px solid var(--line);padding-top:10px;margin-top:10px}
+.grp:first-child{border:0;margin:0;padding:0}
+.grp h3{font-size:17px;margin-bottom:6px}
+.row{display:flex;justify-content:space-between;align-items:center;gap:8px;margin:6px 0;font-size:14px}
+.seg{display:flex;background:var(--chip);border-radius:8px;padding:2px;gap:2px;width:100%}
+.seg button{flex:1;border:0;background:transparent;color:var(--ink);font:inherit;font-size:13px;padding:5px 8px;border-radius:6px;cursor:pointer}
+.seg button[aria-pressed="true"]{background:var(--btn);color:var(--btnInk)}
+.tog{position:relative;width:38px;height:22px;flex:none}
+.tog input{position:absolute;inset:0;opacity:0;margin:0;cursor:pointer}
+.tog span{position:absolute;inset:0;background:var(--line);border-radius:999px;transition:background .2s;pointer-events:none}
+.tog span::after{content:"";position:absolute;left:3px;top:3px;width:16px;height:16px;border-radius:50%;background:#fff;transition:transform .2s}
+.tog input:checked+span{background:var(--sun)}
+.tog input:checked+span::after{transform:translateX(16px)}
+select{width:100%;font:inherit;padding:6px 8px;border-radius:8px;border:1px solid var(--line);background:var(--chip);color:var(--ink)}
+.rng label{display:block;font-size:14px;margin:8px 0 4px}
+.btns{display:flex;gap:6px;margin-top:8px}
+.btns button{flex:1;font:inherit;font-weight:600;font-size:14px;border-radius:9px;padding:7px 10px;cursor:pointer;border:1px solid var(--btn);background:var(--btn);color:var(--btnInk)}
+.btns button.ghost{background:transparent;color:var(--ink)}
+#now{font-size:14px;margin:0;min-height:60px}
+.kv{display:flex;justify-content:space-between;gap:8px;font-size:14px;padding:4px 0;border-bottom:1px solid var(--line)}
+.kv:last-child{border:0}
+.kv b{font-weight:600;text-align:right}
+.note{font-size:12.5px;color:var(--muted);margin:8px 0 0}
+.legend{display:flex;flex-wrap:wrap;gap:6px 12px;font-size:12.5px;margin-top:6px}
+.legend[hidden]{display:none}
+.legend i{display:inline-block;width:14px;height:4px;border-radius:2px;margin-right:5px;vertical-align:middle}
+@media (max-width:1150px){#info{width:auto;left:16px;right:16px;transform:none;min-width:0}}
+@media (max-width:900px){
+ #app{height:auto;overflow:visible}
+ #stage{position:relative;height:60vh;min-height:380px}
+ .panel{position:static;width:auto;max-height:none;margin:10px;transform:none}
+}
+@media (prefers-reduced-motion:reduce){#hint{transition:none}}
+</style>
+</head>
+<body>
+<div id="app">
+ <header id="title" class="panel">
+  <h1>Hybrid solar dryer, v5</h1>
+  <p>Desk MVP · V3 layout · 3 belts, 3 drawers</p>
+ </header>
+ <div id="stage" role="img" aria-label="3D model of the desk-size dryer. Drag to orbit, scroll or pinch to zoom, tap a part for details.">
+  <div id="labels"></div>
+  <div id="hint">Drag to orbit, pinch or scroll to zoom, tap any part</div>
+ </div>
+
+ <aside id="info" class="panel" aria-live="polite">
+  <button id="infoClose" aria-label="Close details">×</button>
+  <span class="own" id="iOwn"></span>
+  <h2 id="iName"></h2>
+  <dl>
+   <dt id="d1">What it does</dt><dd id="iDoes"></dd>
+   <dt id="d2">Key parts</dt><dd id="iParts"></dd>
+   <dt id="d3">Build tip</dt><dd id="iBuild"></dd>
+   <dt id="d4">We measure</dt><dd id="iMetric"></dd>
+  </dl>
+  <div class="partActs"><button id="pCopy" aria-pressed="false">Pull out a copy</button><button id="pSpread" aria-pressed="false" hidden>Spread its pieces</button><button id="pIso" aria-pressed="false">Isolate</button><button id="pBack">Zoom out</button></div>
+ </aside>
+
+ <aside id="build" class="panel" aria-label="Controls">
+  <div class="grp">
+   <h3>Run it</h3>
+   <div class="btns"><button id="run">Run a batch</button><button id="reset" class="ghost">Reset</button></div>
+   <div class="row"><div class="seg" data-key="wx"><button data-v="sun">Sunny</button><button data-v="rain">Rain</button><button data-v="night">Night</button></div></div>
+  </div>
+  <div class="grp">
+   <h3>Find</h3>
+   <div class="rng"><label for="jump">Go to part</label><select id="jump"><option value="">Choose a part</option></select></div>
+   <div class="rng"><label for="jumpP">Go to person</label><select id="jumpP"><option value="">Choose a team member</option></select></div>
+  </div>
+  <div class="grp">
+   <h3>View</h3>
+   <div class="row"><span>Part labels</span><label class="tog"><input type="checkbox" data-key="labels" aria-label="Part labels"><span></span></label></div>
+   <div class="row"><span>Cutaway (open panels)</span><label class="tog"><input type="checkbox" data-key="cutaway" aria-label="Cutaway"><span></span></label></div>
+   <div class="row"><span>Electrical wiring</span><label class="tog"><input type="checkbox" data-key="wiring" aria-label="Electrical wiring"><span></span></label></div>
+   <div class="row"><span>Airflow</span><label class="tog"><input type="checkbox" data-key="air" aria-label="Airflow"><span></span></label></div>
+   <div class="legend" id="wLegend" hidden><span><i style="background:#d33"></i>+12 V</span><span><i style="background:#222"></i>0 V</span><span><i style="background:#2b7bd6"></i>motor / servo</span><span><i style="background:#2fa36b"></i>sensor</span><span><i style="background:#e0a100"></i>data link</span></div>
+  </div>
+ </aside>
+
+ <aside id="read" class="panel" aria-label="Status">
+  <p id="now">Press “Run a batch” to watch sorting, loading, drying and unloading.</p>
+  <div class="grp">
+   <div class="kv"><span>Heat from</span><b id="kSrc">Sun</b></div>
+   <div class="kv"><span>Top zone (leaves)</span><b id="kZ3">42 °C</b></div>
+   <div class="kv"><span>Middle zone (tomato)</span><b id="kZ2">56 °C</b></div>
+   <div class="kv"><span>Bottom zone (chips)</span><b id="kZ1">64 °C</b></div>
+   <div class="kv"><span>Drawers 1 / 2 / 3</span><b id="kBin">0 / 0 / 0 g</b></div>
+   <div class="kv"><span>Size</span><b>0.8 × 0.4 m, 0.96 m tall</b></div>
+   <div class="kv"><span>Batch</span><b>~1 kg fresh</b></div>
+   <div class="kv"><span>Build cost (estimate)</span><b>₦0.55–0.95M</b></div>
+  </div>
+  <p class="note">V3 at full size: ~₦2.7M. Numbers are design estimates, not test results.</p>
+ </aside>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js"></script>
+<script>
+(function(){
+"use strict";
+const $=s=>document.querySelector(s);
+const cfg={wx:"sun",labels:true,cutaway:false,wiring:false,air:true};
+
+const INFO={
+ collector:{n:"Solar air collector",o:"ME1",d:"Two stages in series. Stage 1: the front wing is a cheap flat panel (black roofing sheet under polycarbonate) that pre-warms the air. Stage 2: the roof is 7 evacuated glass tubes (58 × 500 mm) over a mirror sheet; air goes down a thin inner pipe in each tube and back, picking up heat, then into the manifold. Tubes keep their efficiency on hazy days and at high temperature, so the air can reach 70–80 °C; a bleed flap mixes in cool air so each zone gets exactly what it needs.",p:"Flat wing: aluminium roofing sheet, twin-wall polycarbonate, rockwool. Tubes: 7 borosilicate evacuated tubes 58 × 500 mm, 20 mm aluminium inner pipes, insulated manifold box with silicone grommets, aluminium reflector, servo bleed flap",b:"Hold each tube in rubber clips so it can be pulled out and replaced (about ₦5–10k each). Never let the fan stop in sunshine: empty tubes can pass 150 °C.",m:"Air temperature after each stage, airflow, sunlight on a reference cell → efficiency of flat vs tubes"},
+ pcm:{n:"Wax heat wall",o:"ME1",d:"About 1.5 kg of paraffin in thin aluminium tubes behind the chamber. Midday heat melts it; after sunset it gives heat back to the three zones.",p:"Paraffin (melting point ~45–55 °C), 10 aluminium tubes, insulated back cover",b:"Start with 0.5 kg in 3 tubes and log how long it keeps the chamber warm.",m:"Wax temperature, minutes of heat after sunset"},
+ chamber:{n:"Three-zone chamber",o:"ME2",d:"Three stacked zones, one belt each, separated by insulated shelves. Each zone has its own servo damper from the hot-air duct, so each holds its own temperature: leaves on top (~42 °C), tomato in the middle (~56 °C), chips at the bottom (~64 °C).",p:"Insulated board box, acrylic front door, 2 shelves, 3 servo dampers, exhaust slots to a small chimney",b:"Run CFD on the three damper openings so each zone gets an even sweep of air.",m:"Temperature and air speed per zone; how independent the zones really are"},
+ fans:{n:"Fans",o:"ME2",d:"One 12 V fan pulls air through the collector; its speed and the dampers set each zone’s temperature. A small fan drives the night loop through the silica gel.",p:"80 mm 12 V fan (~3 W), 40 mm 12 V fan for the gel loop",b:"Keep fans on the cool side of the ducts.",m:"Airflow per zone"},
+ gel:{n:"Silica gel night cassette",o:"ME2",d:"About 0.5 kg of orange cobalt-free silica gel. At night the chamber seals and air goes round through it; next day collector air dries it again.",p:"Mesh cassette, dust filter, 40 mm fan, 2 flaps",b:"Weigh the cassette night and morning to see the real water uptake.",m:"Grams of water taken up per night"},
+ belts:{n:"Belt trays and combs",o:"ME3",d:"Three food-grade polypropylene mesh belts, one per zone. Loading: slices drop at the left end while the belt creeps right, so they spread in one layer. Drying: the belt jogs back and forth under a fixed comb that turns the pieces. Unloading: the belt runs forward and pieces drop off the right end into a chute.",p:"3 PP modular mesh belts (rated 100 °C+), 6 rollers, 3 small 12 V gearmotors at the back (outside the hot air), 3 combs",b:"PP mesh releases sticky tomato better than steel; motors stay outside the hot zone.",m:"Layer evenness, moisture spread along each belt, product left on the belt"},
+ lift:{n:"Loading lift and chutes",o:"MEE5",d:"A small bucket on a lead screw takes slices from the slicer up or down to the chosen belt, tips them onto the belt’s left end, and comes back. Short chutes at the right end send dried product into each belt’s own drawer.",p:"Lead screw + stepper motor, bucket with tipping servo, 3 stainless chutes",b:"Home the lift with a limit switch at every power-up.",m:"Position accuracy, pieces lost between slicer and belt"},
+ sorter:{n:"Hopper, sorting and slicer",o:"MEE5",d:"The farmer tips washed produce into the hopper. A pocket wheel lets out one piece at a time onto rollers under the camera. A flap drops bad pieces into the reject cup; good pieces go through the slicer (5 mm) into the lift bucket. Leaves skip the slicer.",p:"Hopper, pocket wheel + gearmotor, roller channel, reject servo flap, reject cup, small disc slicer",b:"Size the wheel pockets for 5–8 cm tomatoes; peppers and leaves use the side bypass.",m:"Pieces per minute, slice thickness spread, wrong rejects"},
+ vision:{n:"Vision camera",o:"MEE4",d:"A camera in a lit hood above the rollers names each piece and checks for rot. The Raspberry Pi 5 is switched off except while sorting.",p:"Raspberry Pi 5, camera module, LED ring, light-tight hood",b:"Steady lighting matters more than the model. Collect your own photos of good and bad produce.",m:"Classification and rot-detection accuracy"},
+ sensors:{n:"Moisture sensing",o:"MEE1",d:"Each belt frame rests on 2 load cells, so the machine weighs every belt the whole time. Humidity and temperature in each zone, plus the weight trend, give each belt’s moisture and its finish time.",p:"6 load cells + 3 HX711, 3 SHT31 (one per zone), 1 SHT31 at exhaust, DS18B20 on wax and collector",b:"Calibrate against oven-dry samples for each produce.",m:"Moisture error against oven-dry reference"},
+ control:{n:"Boards, power and safety",o:"MEE2",d:"Board A runs climate and safety; board B runs the belts, lift, sorting and drawers. They talk over a wire and each has a watchdog. A 30 W panel charges a 12 V 9 Ah battery through a charge controller, with a fuse box and an emergency stop.",p:"2 ESP32 boards, servo driver, motor drivers, charge controller, fuses, emergency stop, 12 V 9 Ah battery",b:"If board A fails, fans run full, dampers open and the bleed flap opens; if board B fails, belts just stop. A hard-wired thermal cut-out (opens the bleed at 80 °C) does not depend on software, because the tubes can overheat if the fan ever stops in sunshine.",m:"Fault tests passed, energy per day"},
+ wiring:{n:"Electrical wiring",o:"MEE2",d:"Red and black carry 12 V; blue go to motors and servos; green to sensors; yellow is the data link between the boards and the Pi.",p:"Fused 12 V bus, shielded sensor cable, twisted-pair data link, cable glands",b:"Keep all cables on the cool outside of the chamber.",m:"Voltage drop, fault isolation"},
+ pv:{n:"Solar power panel",o:"MEE2",d:"30 W panel on its own small stand, not built into the machine. It plugs into a weatherproof socket on the base with a 5 m lead, so the panel can sit in full sun while the dryer stands wherever is convenient. The desk unit needs about 0.1 kWh a day.",p:"30 W panel, folding stand, 5 m lead, weatherproof plug and socket (Anderson or MC4), reverse-polarity protection",b:"Point it at the noon sun, tilt 10–15°, clamp against wind; rain does no harm. Unplugging it never stops the machine: the battery carries on.",m:"Energy in per day"},
+ ai:{n:"AI controller",o:"MEE3",d:"An ESP32-S3 next to board A runs the AI: picks sun, wax or gel; sets each zone’s damper and fan speed; decides when each belt is dry and when to unload; predicts finish time.",p:"ESP32-S3, TinyML model trained on drying logs, fuzzy rules, SMS module",b:"Compare against plain thermostat control on identical batches.",m:"Energy per gram of water removed, drying time, prediction error"},
+ storage:{n:"Three sealed drawers",o:"MEE6",d:"One drawer per belt, so three produce are stored apart. Each is a food-grade plastic box with a gasket lid and a humidity + temperature sensor; the phone estimates days left before mould risk.",p:"3 PP boxes (~4 L) on slides, gasket lids, 3 SHT31 sensors",b:"No CO₂ sensors: sealed-box humidity already tracks the product’s water activity.",m:"Predicted vs measured safe storage days"},
+ frame:{n:"Frame and base",o:"Shared",d:"Aluminium angle frame on a shallow base tray that holds the battery and boards. Sized to sit on half a desk.",p:"20 mm aluminium angle, 12 mm ply base, rubber feet",b:"Keep the base ventilated so electronics stay cool.",m:"—"}
+};
+const PEOPLE=[
+ {c:"ME1",n:"Jamiat Opeyemi Akande",t:"Solar thermal collector integrated with phase-change material thermal storage for agricultural drying",k:["collector","pcm"],a:"The solar air collector and the wax heat wall.",m:"Collector efficiency, minutes of heat after sunset"},
+ {c:"ME2",n:"Obaloluwa Vincent Ayeni",t:"Design, CFD simulation and experimental evaluation of an independently controlled multi-zone drying chamber",k:["chamber","fans","gel"],a:"The three-zone chamber, dampers, fans and silica gel loop.",m:"Temperature per zone, independence of zones, night water removal"},
+ {c:"ME3",n:"Beloved Oyebode Adeoye",t:"Autonomous mechanical product agitation and redistribution mechanism for agricultural drying",k:["belts"],a:"Three belt trays that spread, turn and unload the product.",m:"Layer evenness, moisture spread, product left after unloading"},
+ {c:"MEE1",n:"Emmanuel Adesope Arasanyin",t:"Sensor-fusion-based moisture estimation for autonomous agricultural drying",k:["sensors"],a:"Belt load cells and humidity sensors fused into moisture per belt.",m:"Error against oven-dry samples"},
+ {c:"MEE2",n:"Mayowa Samuel Elegbede",t:"Embedded control and safety architecture for an autonomous hybrid agricultural dryer",k:["control","wiring","pv"],a:"Both boards, solar power, wiring and safety.",m:"Fault tests, energy balance"},
+ {c:"MEE3",n:"Oluwatoyin Muftaudeen Jimoh",t:"AI-based adaptive control system for energy-efficient agricultural drying",k:["ai"],a:"The AI that runs each zone and decides when to unload.",m:"Energy per gram of water, drying time vs thermostat"},
+ {c:"MEE4",n:"Olatunde Akolade Salako",t:"Computer vision-based agricultural product quality assessment and classification",k:["vision"],a:"The sorting camera on the Raspberry Pi 5.",m:"Classification and rot-detection accuracy"},
+ {c:"MEE5",n:"Praise Timilehin Olumuyiwa",t:"Automated mechatronic product handling and sorting system",k:["sorter","lift"],a:"Hopper, wheel, reject flap, slicer, loading lift and chutes.",m:"Throughput, slice evenness, sorting errors"},
+ {c:"MEE6",n:"Babatunde Muhibudeen Raji",t:"IoT-enabled monitoring and predictive storage management for dried products",k:["storage"],a:"Three sealed drawers, their sensors and the phone app.",m:"Predicted vs measured safe storage days"}
+];
+
+/* ================= three ================= */
+const stage=$("#stage");
+const renderer=new THREE.WebGLRenderer({antialias:true});
+renderer.setPixelRatio(Math.min(window.devicePixelRatio||1,2));
+renderer.outputEncoding=THREE.sRGBEncoding;renderer.toneMapping=THREE.ACESFilmicToneMapping;
+renderer.shadowMap.enabled=true;renderer.shadowMap.type=THREE.PCFSoftShadowMap;
+stage.insertBefore(renderer.domElement,stage.firstChild);
+const scene=new THREE.Scene();
+const camera=new THREE.PerspectiveCamera(36,1,.02,60);
+const Y0=.75; // desk top height
+const narrow=window.innerWidth<900;
+camera.position.set(narrow?1.5:1.25,Y0+(narrow?1.05:.85),narrow?2.4:1.95);
+const controls=new THREE.OrbitControls(camera,renderer.domElement);
+controls.target.set(-.02,Y0+.42,0);controls.enableDamping=true;controls.dampingFactor=.08;controls.maxPolarAngle=1.55;controls.minDistance=.35;controls.maxDistance=7;
+const HOME_P=camera.position.clone(),HOME_T=controls.target.clone();
+
+const lin=h=>new THREE.Color(h).convertSRGBToLinear();
+const std=(h,me,ro,x)=>new THREE.MeshStandardMaterial(Object.assign({color:lin(h),metalness:me,roughness:ro},x||{}));
+const M={
+ frame:std(0xb8bec4,.8,.35),body:std(0x2f5e58,.2,.55),bodyD:std(0x234844,.2,.6),
+ absorber:std(0x15181b,.4,.45),glaze:new THREE.MeshPhysicalMaterial({color:lin(0xe8f3f8),roughness:.05,transparent:true,opacity:.22,depthWrite:false}),
+ door:new THREE.MeshPhysicalMaterial({color:lin(0xdbe9ee),roughness:.06,transparent:true,opacity:.14,depthWrite:false}),
+ steel:std(0xb9bfc4,.85,.3),dark:std(0x262b30,.3,.6),pv:std(0x1a2b4d,.45,.22),
+ belt:std(0xe9ece6,0,.8),roller:std(0x9aa3ab,.8,.3),wax:std(0xf0e6cf,0,.7,{emissive:lin(0xff9a2a),emissiveIntensity:.15}),
+ box:std(0xf4f4f0,0,.55),lid:std(0x2b5d9e,.05,.55),rubber:std(0x1c1e21,0,.9),
+ led:std(0x9fe3c0,0,.3,{emissive:lin(0x4fbf8a),emissiveIntensity:.7}),cam:std(0x1d2a4a,.4,.3),sensor:std(0xf4f4f0,0,.5),
+ bad:std(0x5a4326,0,.7),estop:std(0xd4231c,.1,.5),desk:std(0x4a2a24,.1,.45),floor:std(0xd8cfbd,0,.95),
+ wP:new THREE.MeshBasicMaterial({color:0xdd3333}),wN:new THREE.MeshBasicMaterial({color:0x222222}),wM:new THREE.MeshBasicMaterial({color:0x2b7bd6}),wS:new THREE.MeshBasicMaterial({color:0x2fa36b}),wD:new THREE.MeshBasicMaterial({color:0xe0a100})
+};
+const box=(w,h,d)=>new THREE.BoxGeometry(w,h,d),cyl=(r,h,s)=>new THREE.CylinderGeometry(r,r,h,s||16);
+function mk(g,m,x,y,z,p){const o=new THREE.Mesh(g,m);o.position.set(x,y,z);o.castShadow=o.receiveShadow=true;(p||scene).add(o);return o}
+const parts={};function part(k){const g=new THREE.Group();g.userData.key=k;scene.add(g);parts[k]=g;return g}
+const cutaway=[];
+const H=y=>Y0+y,V=(x,y,z)=>new THREE.Vector3(x,Y0+y,z);
+
+/* lights, room, desk */
+const hemi=new THREE.HemisphereLight(0xf4f1e8,0x6a5a48,.8);scene.add(hemi);
+const sun=new THREE.DirectionalLight(0xfff0d8,1.15);sun.position.set(1.5,4.5,2.5);sun.castShadow=true;sun.shadow.mapSize.set(2048,2048);
+Object.assign(sun.shadow.camera,{left:-1.5,right:1.5,top:1.5,bottom:-1.5,near:.5,far:10});sun.shadow.bias=-.0004;sun.shadow.normalBias=.01;scene.add(sun);
+scene.background=lin(0xe9e4d6);
+const fl=mk(new THREE.PlaneGeometry(12,12),M.floor,0,0,0);fl.rotation.x=-Math.PI/2;fl.castShadow=false;
+const deskTop=mk(box(1.7,.05,.85),M.desk,.35,Y0-.025,.05);
+[[-.45,-.32],[1.15,-.32],[-.45,.42],[1.15,.42]].forEach(([x,z])=>mk(box(.08,Y0-.05,.08),M.desk,x,(Y0-.05)/2,z));
+mk(box(1.56,.4,.02),M.desk,.35,Y0-.25,-.32);
+// half-desk outline
+const half=mk(box(.85,.002,.85),new THREE.MeshBasicMaterial({color:0xffb020,transparent:true,opacity:.18,depthWrite:false}),-.075,Y0+.002,.05);half.castShadow=false;half.receiveShadow=false;
+
+/* ================= layout (m, on the desk) ================= */
+const XL=-.40,XR=.40,ZB=-.20,ZF=.20;
+const CH_X0=-.10,CH_X1=.26,CH_Y0=.12,CH_Y1=.72,CH_Z=.17;
+const BELT_Y=[.25,.43,.61],BX0=-.07,BX1=.23,BW=.28; // belt rollers at BX0/BX1, width BW (z)
+const DR_X=.335,DR_Y=[.11,.29,.47],DR_H=.11;
+const LIFT_X=-.135,LIFT_RX=-.135,RECV_Y=.52;
+const ROOF_Y=.80;
+
+/* frame + base */
+const frameP=part("frame");
+mk(box(.8,.1,.4),M.bodyD,0,H(.05),0,frameP);
+mk(box(.4,.05,.005),std(0x1b3330,.2,.7),-.15,H(.05),ZF+.003,frameP); // vent strip
+[[XL,ZB],[XR,ZB],[XL,ZF],[XR,ZF]].forEach(([x,z])=>mk(box(.02,ROOF_Y-.1,.02),M.frame,x,H((ROOF_Y+.1)/2),z,frameP));
+[[XL+.02,ZB+.02],[XR-.02,ZB+.02],[XL+.02,ZF-.02],[XR-.02,ZF-.02]].forEach(([x,z])=>mk(cyl(.015,.01,10),M.rubber,x,H(.005),z,frameP));
+
+/* chamber (ME2) */
+const chamber=part("chamber");
+const chW=CH_X1-CH_X0,chH=CH_Y1-CH_Y0,chM=(CH_Y1+CH_Y0)/2,chC=(CH_X1+CH_X0)/2;
+mk(box(chW+.02,.015,2*CH_Z+.02),M.body,chC,H(CH_Y0),0,chamber);
+mk(box(chW+.02,.015,2*CH_Z+.02),M.body,chC,H(CH_Y1),0,chamber);
+[.34,.52].forEach(y=>mk(box(chW,.012,2*CH_Z),M.body,chC,H(y),0,chamber)); // zone shelves
+const wL=mk(box(.012,chH,2*CH_Z),M.body,CH_X0,H(chM),0,chamber),wR=mk(box(.012,chH,2*CH_Z),M.body,CH_X1,H(chM),0,chamber);
+// openings in side walls at each belt level (drawn as dark slots)
+BELT_Y.forEach(y=>{mk(box(.014,.035,BW),M.dark,CH_X0,H(y+.025),0,chamber);mk(box(.014,.03,BW),M.dark,CH_X1,H(y+.01),0,chamber)});
+const door=mk(box(chW,chH,.006),M.door,chC,H(chM),CH_Z+.004,chamber);
+const dampers=BELT_Y.map(y=>mk(box(.12,.03,.01),M.dark,chC,H(y+.06),-CH_Z+.006,chamber));
+const chim=mk(cyl(.022,.17),M.bodyD,.18,H(CH_Y1+.085),.12,chamber);
+cutaway.push(wL,wR);
+
+/* wax wall (ME1) */
+const pcm=part("pcm");
+const pcmCase=mk(box(chW,chH,.05),M.bodyD,chC,H(chM),-CH_Z-.03,pcm);cutaway.push(pcmCase);
+for(let i=0;i<10;i++)mk(cyl(.012,chH-.04,10),M.wax,CH_X0+.02+i*.035,H(chM),-CH_Z-.03,pcm);
+mk(box(.1,ROOF_Y-CH_Y1,.04),M.bodyD,chC,H((ROOF_Y+CH_Y1)/2),-CH_Z-.04,pcm); // duct from roof
+
+/* collector (ME1): roof over the whole unit + short front wing; hopper pokes through */
+const collector=part("collector");
+function panel(par,len,w,dz){mk(box(len,.03,w),M.bodyD,0,-.018,dz,par);const n=Math.round(w/.03);for(let i=0;i<n;i++){const r=mk(box(len,.006,.016),M.absorber,0,0,dz-w/2+.015+i*.03,par);r.rotation.x=(i%2?.6:-.6)}mk(box(len+.004,.003,w),M.glaze,0,.016,dz,par)}
+// evacuated-tube booster on the roof: 7 tubes 58 x 500 mm with a reflector, air manifold at the right end
+const tubeGlass=new THREE.MeshPhysicalMaterial({color:lin(0xa8bccf),roughness:.04,metalness:.1,transparent:true,opacity:.42,depthWrite:false});
+const tubeAbs=std(0x0f1620,.5,.3);
+mk(box(.6,.004,.44),std(0xdfe3e6,.95,.1),.1,H(ROOF_Y-.035),0,collector); // reflector sheet under the tubes
+for(let i=0;i<7;i++){const z=-.18+i*.06;const g=mk(cyl(.029,.48,18),tubeGlass,.08,H(ROOF_Y),z,collector);g.rotation.z=Math.PI/2;const a=mk(cyl(.022,.47,14),tubeAbs,.08,H(ROOF_Y),z,collector);a.rotation.z=Math.PI/2;const cap=mk(cyl(.026,.015,14),M.dark,-.165,H(ROOF_Y),z,collector);cap.rotation.z=Math.PI/2}
+mk(box(.07,.08,.46),M.bodyD,.365,H(ROOF_Y),0,collector); // insulated air manifold
+[-1,1].forEach(z=>mk(box(.6,.01,.01),M.frame,.1,H(ROOF_Y-.04),z*.22,collector));
+const bleed=mk(box(.004,.05,.07),M.steel,.40,H(ROOF_Y-.075),-.12,collector); // cold-air bleed flap
+const wing=new THREE.Group();wing.position.set(0,H(ROOF_Y),ZF+.01);wing.rotation.x=.2;collector.add(wing);panel(wing,.84,.2,.1);
+
+/* fans (ME2) */
+const fans=part("fans");
+mk(box(.08,.08,.03),M.dark,.33,H(ROOF_Y-.08),-.2,fans);
+const blades=new THREE.Group();blades.position.set(.33,H(ROOF_Y-.08),-.218);blades.rotation.y=Math.PI/2;fans.add(blades);
+for(let i=0;i<5;i++){const b=mk(box(.003,.06,.015),M.steel,0,0,0,blades);b.rotation.x=i*Math.PI*2/5}
+mk(box(.04,.04,.04),M.dark,DR_X,H(.70),-.15,fans); // gel fan
+
+/* silica gel (ME2) */
+const gelP=part("gel");
+mk(box(.12,.1,.22),M.bodyD,DR_X,H(.66),.02,gelP);
+const gelFace=mk(box(.1,.08,.004),std(0xe0821e,0,.8),DR_X,H(.66),.132,gelP);
+
+/* belts (ME3) */
+const beltsP=part("belts");
+const rollers=[],combs=[];
+BELT_Y.forEach((y,i)=>{
+ [BX0,BX1].forEach(x=>{const r=mk(cyl(.018,BW+.02,14),M.roller,x,H(y-.018),0,beltsP);r.rotation.x=Math.PI/2;rollers.push({r,i})});
+ mk(box(BX1-BX0,.004,BW),M.belt,(BX0+BX1)/2,H(y),0,beltsP);mk(box(BX1-BX0,.004,BW),M.belt,(BX0+BX1)/2,H(y-.036),0,beltsP);
+ const c=new THREE.Group();c.position.set(.08,H(y+.04),0);beltsP.add(c);mk(box(.012,.01,BW),M.steel,0,0,0,c);for(let k=0;k<9;k++)mk(box(.003,.03,.004),M.steel,0,-.018,-BW/2+.015+k*.031,c);combs.push(c);
+ mk(box(.05,.04,.04),M.dark,BX1,H(y-.018),-CH_Z-.08,beltsP); // gearmotor behind the wax wall
+ mk(cyl(.004,.08,8),M.steel,BX1,H(y-.018),-CH_Z-.04,beltsP).rotation.x=Math.PI/2});
+
+/* lift + chutes (MEE5) */
+const liftP=part("lift");
+mk(box(.012,.62,.012),M.frame,LIFT_X-.03,H(.44),-.1,liftP);mk(box(.012,.62,.012),M.frame,LIFT_X+.03,H(.44),-.1,liftP);
+const screw=mk(cyl(.005,.6,8),M.steel,LIFT_X,H(.44),-.1,liftP);
+mk(box(.04,.04,.04),M.dark,LIFT_X,H(.765),-.1,liftP);
+const bucketG=new THREE.Group();liftP.add(bucketG);
+const bucketTilt=new THREE.Group();bucketG.add(bucketTilt);
+mk(box(.07,.004,.16),M.steel,0,0,0,bucketTilt);mk(box(.004,.03,.16),M.steel,-.035,.015,0,bucketTilt);mk(box(.07,.03,.004),M.steel,0,.015,.08,bucketTilt);mk(box(.07,.03,.004),M.steel,0,.015,-.08,bucketTilt);
+mk(box(.07,.02,.02),M.dark,0,.0,-.09,bucketG); // carriage nut on the screw
+bucketG.position.set(LIFT_X,H(RECV_Y),0);
+const chutes=[];BELT_Y.forEach((y,i)=>{const c=mk(box(.08,.003,BW-.04),M.steel,(CH_X1+DR_X-.04)/2+.005,H(y-.012),0,liftP);c.rotation.z=-.35;chutes.push(c)});
+
+/* sorter (MEE5) */
+const sorter=part("sorter");
+const HX=-.30;
+const hopM=M.steel.clone();hopM.side=THREE.DoubleSide;
+mk(new THREE.CylinderGeometry(.12,.04,.13,4,1,true),hopM,HX,H(.89),0,sorter).rotation.y=Math.PI/4;
+const wheel=mk(cyl(.035,.08,10),M.dark,HX,H(.80),0,sorter);wheel.rotation.x=Math.PI/2;
+const rol=new THREE.Group();rol.position.set(HX+.05,H(.735),0);rol.rotation.z=-.15;sorter.add(rol);
+for(let i=0;i<6;i++){const r=mk(cyl(.006,.07,8),M.steel,-.05+i*.02,0,0,rol);r.rotation.x=Math.PI/2}
+const rejFlap=mk(box(.04,.003,.07),M.steel,HX+.11,H(.71),0,sorter);
+mk(cyl(.045,.08,16),M.lid,HX-.04,H(.36),0,sorter);mk(box(.1,.006,.1),M.frame,HX-.04,H(.317),0,sorter); // reject cup
+const rejChute=mk(box(.33,.003,.05),M.steel,-.28,H(.55),0,sorter);rejChute.rotation.z=1.19;
+const slicer=mk(box(.07,.06,.09),M.dark,HX+.13,H(.635),0,sorter);
+const slOut=mk(box(.07,.003,.08),M.steel,HX+.15,H(.575),0,sorter);slOut.rotation.z=-.4;
+[[-1,-1],[-1,1],[1,-1],[1,1]].forEach(([a,b])=>mk(box(.01,.72,.01),M.frame,HX+.03+a*.08,H(.46),b*.07,sorter));
+
+/* vision (MEE4) */
+const vision=part("vision");
+mk(box(.08,.04,.09),M.dark,HX+.075,H(.79),0,vision);
+mk(box(.07,.003,.08),std(0xffffff,0,.5,{emissive:lin(0xffffff),emissiveIntensity:.5}),HX+.075,H(.769),0,vision);
+mk(box(.09,.025,.06),M.cam,-.25,H(.12),-.11,vision); // Pi 5 in the base
+
+/* storage (MEE6) */
+const storage=part("storage");
+const drawerFill=[];
+DR_Y.forEach((y,i)=>{mk(box(.12,DR_H,.36),M.box,DR_X,H(y+DR_H/2),0,storage);mk(box(.124,.01,.364),M.lid,DR_X,H(y+DR_H+.005),0,storage);
+ mk(box(.02,.01,.004),M.dark,DR_X,H(y+DR_H/2),.183,storage);mk(box(.02,.008,.02),M.sensor,DR_X+.03,H(y+DR_H+.014),-.12,storage);
+ const f=mk(box(.1,.002,.3),std(i===2?0x3c6b2a:i===1?0x7a2a16:0xd18d48,0,.8),DR_X,H(y+.004),0,storage);f.visible=false;drawerFill.push(f)});
+// drawer openings under each chute (funnel lip)
+DR_Y.forEach(y=>mk(box(.06,.004,.2),M.steel,DR_X-.03,H(y+DR_H+.012),0,storage));
+
+/* sensors (MEE1) */
+const sensors=part("sensors");
+BELT_Y.forEach(y=>{[-1,1].forEach(z=>mk(box(.02,.01,.02),M.sensor,BX0,H(y-.045),z*(BW/2-.01),sensors));mk(box(.02,.015,.01),M.sensor,CH_X0+.02,H(y+.07),CH_Z-.02,sensors)});
+
+/* control, ai, pv (MEE2/MEE3) */
+const control=part("control");
+const BOX_A=V(.02,.06,.13),BOX_B=V(-.12,.06,.13),BAT=V(.24,.055,-.08),CC=V(.24,.055,.1),FUSE=V(.18,.05,.205);
+mk(box(.1,.04,.07),M.dark,BOX_A.x,BOX_A.y,BOX_A.z,control);mk(box(.03,.006,.01),M.led,BOX_A.x,BOX_A.y+.015,BOX_A.z+.036,control);
+mk(box(.1,.04,.07),M.dark,BOX_B.x,BOX_B.y,BOX_B.z,control);
+mk(box(.15,.07,.065),std(0x30343a,.2,.6),BAT.x,BAT.y,BAT.z,control);
+mk(box(.08,.04,.05),std(0x2a4a7a,.3,.5),CC.x,CC.y,CC.z,control);
+mk(box(.06,.06,.02),std(0xe0c34a,.1,.6),FUSE.x,FUSE.y,FUSE.z,control);const es=mk(cyl(.015,.012,16),M.estop,FUSE.x,FUSE.y+.01,FUSE.z+.014,control);es.rotation.x=Math.PI/2;
+mk(box(.012,.035,.05),std(0xd9a400,.2,.5),.406,H(.05),-.12,control); // solar plug socket on the base
+const ai=part("ai");mk(box(.05,.03,.05),std(0x3d2a6e,.3,.5),.11,H(.06),.13,ai);
+const pv=part("pv");const pg=new THREE.Group();pg.position.set(1.0,H(.38),-.2);pg.rotation.z=.45;pv.add(pg);
+mk(box(.42,.015,.33),M.frame,0,0,0,pg);mk(box(.4,.005,.31),M.pv,0,.009,0,pg);mk(box(.015,.36,.015),M.frame,1.0,H(.18),-.2,pv);mk(box(.16,.01,.16),M.frame,1.0,H(.005),-.2,pv);
+
+/* wiring (MEE2) */
+const wiring=part("wiring");
+function cable(pts,mat,r){const c=new THREE.CatmullRomCurve3(pts,false,"catmullrom",.1);const m=mk(new THREE.TubeGeometry(c,Math.max(8,pts.length*10),r||.003,6,false),mat,0,0,0,wiring);m.castShadow=false;return m}
+cable([V(.98,.36,-.18),V(.9,.05,-.15),V(.45,.06,.05),V(CC.x+.04,CC.y,CC.z)],M.wP,.0045);
+cable([V(.99,.36,-.2),V(.91,.04,-.17),V(.45,.05,.03),V(CC.x+.04,CC.y-.01,CC.z-.01)],M.wN,.0045);
+cable([V(CC.x,CC.y,CC.z-.03),V(BAT.x,BAT.y+.04,BAT.z+.03)],M.wP,.0045);
+cable([V(BAT.x+.07,BAT.y+.03,BAT.z),V(.35,.1,.05),V(FUSE.x,FUSE.y-.03,FUSE.z)],M.wP,.0045);
+cable([V(FUSE.x-.02,FUSE.y-.03,FUSE.z),V(.2,.09,.17),V(BOX_A.x+.05,BOX_A.y,BOX_A.z)],M.wP);
+cable([V(FUSE.x-.03,FUSE.y-.03,FUSE.z),V(.1,.1,.18),V(BOX_B.x+.05,BOX_B.y+.01,BOX_B.z)],M.wP);
+cable([V(BOX_A.x-.05,BOX_A.y,BOX_A.z),V(BOX_B.x+.05,BOX_B.y-.01,BOX_B.z)],M.wD);
+cable([V(BOX_B.x-.05,BOX_B.y,BOX_B.z),V(-.2,.1,0),V(-.25,.12,-.08)],M.wD);
+// board A: main fan, dampers, gel fan, sensors
+cable([V(BOX_A.x,BOX_A.y+.02,BOX_A.z-.03),V(.3,.12,-.19),V(.3,.75,-.21),V(.33,ROOF_Y-.1,-.2)],M.wM);cable([V(.31,.74,-.2),V(.40,ROOF_Y-.1,-.12)],M.wM,.0025);
+BELT_Y.forEach(y=>cable([V(.29,.12,-.195),V(.29,y+.06,-.195),V(chC+.06,y+.06,-CH_Z-.004)],M.wM,.0025));
+cable([V(.3,.68,-.2),V(DR_X,.70,-.17)],M.wM);
+BELT_Y.forEach((y,i)=>cable([V(.28,.13,-.185),V(.28,y-.04,-.18),V(BX0,y-.045,-BW/2+.01)],M.wS,.0022));
+// board B: belt motors, lift, sorter, reject, slicer
+BELT_Y.forEach(y=>cable([V(BOX_B.x,BOX_B.y+.02,BOX_B.z-.03),V(-.12,.1,-.26),V(BX1,y-.018,-CH_Z-.1)],M.wM,.0025));
+cable([V(BOX_B.x-.03,BOX_B.y+.02,BOX_B.z),V(LIFT_X,.1,-.06),V(LIFT_X+.02,.745,-.1)],M.wM);
+cable([V(BOX_B.x-.04,BOX_B.y+.02,BOX_B.z-.02),V(-.36,.12,.08),V(-.36,.78,.06),V(HX,.8,.04)],M.wM);
+cable([V(-.36,.6,.07),V(HX+.13,.635,.045)],M.wM);cable([V(-.36,.7,.07),V(HX+.11,.71,.035)],M.wM);
+DR_Y.forEach(y=>cable([V(.3,.1,-.17),V(.3,y+DR_H+.01,-.16),V(DR_X+.03,y+DR_H+.014,-.12)],M.wS,.0022));
+
+/* air particles */
+const airP=BELT_Y.map(y=>new THREE.CatmullRomCurve3([V(-.3,ROOF_Y,.38),V(.2,ROOF_Y,.32),V(.36,ROOF_Y,.1),V(-.12,ROOF_Y,.02),V(.34,ROOF_Y,-.08),V(.33,ROOF_Y-.08,-.2),V(chC,ROOF_Y-.03,-CH_Z-.04),V(chC,y+.07,-CH_Z-.02),V(chC,y+.06,0),V(chC+.05,y+.06,CH_Z-.03),V(.18,CH_Y1+.01,.12),V(.18,CH_Y1+.25,.12)],false,"centripetal",.3));
+const gelPath=new THREE.CatmullRomCurve3([V(chC,.7,0),V(DR_X,.7,-.05),V(DR_X,.63,.05),V(chC,.48,0),V(chC,.3,0),V(chC-.06,.6,0)],true);
+const dots=[];const dg=new THREE.SphereGeometry(.006,8,6);
+for(let i=0;i<90;i++){const d=new THREE.Mesh(dg,new THREE.MeshBasicMaterial({color:0x6aa8d8}));d.userData={t:i/90,o:Math.random()-.5,z:i%3};scene.add(d);dots.push(d)}
+const cCold=new THREE.Color(0x6aa8d8),cWet=new THREE.Color(0xb7c4cc),zoneCol=[new THREE.Color(0xff5a1a),new THREE.Color(0xf08a30),new THREE.Color(0xf0c040)];
+
+/* labels */
+const LAB=[["collector",[.1,ROOF_Y+.08,.3]],["pcm",[CH_X0-.01,.5,-CH_Z-.06]],["chamber",[chC,CH_Y1-.03,CH_Z+.02]],["fans",[.33,.69,-.22]],["gel",[DR_X,.74,.12]],
+ ["belts",[.08,BELT_Y[1]+.07,CH_Z]],["lift",[LIFT_X,.48,.12]],["sorter",[HX,.98,0]],["vision",[HX+.075,.85,.08]],["sensors",[BX0,BELT_Y[0]-.02,BW/2]],
+ ["storage",[DR_X,.42,ZF]],["control",[.18,.13,ZF]],["wiring",[.0,.13,ZF+.02]],["pv",[1.0,.6,-.2]],["ai",[.11,.16,ZF]],["frame",[XL,.08,ZF]]];
+const labEls=LAB.map(([k,p])=>{const b=document.createElement("button");b.className="lab";b.innerHTML="<b>"+INFO[k].o+"</b>"+INFO[k].n;b.addEventListener("click",e=>{e.stopPropagation();select(k,true)});$("#labels").appendChild(b);const pp=new THREE.Vector3(p[0],H(p[1]),p[2]);return{k,el:b,p:pp}});
+
+/* ================= select / isolate / copy ================= */
+const jump=$("#jump"),jumpP=$("#jumpP");
+Object.keys(INFO).forEach(k=>{const o=document.createElement("option");o.value=k;o.textContent=INFO[k].o+" · "+INFO[k].n;jump.appendChild(o)});
+PEOPLE.forEach((p,i)=>{const o=document.createElement("option");o.value=i;o.textContent=p.c+" · "+p.n;jumpP.appendChild(o)});
+jump.addEventListener("change",()=>{if(jump.value)select(jump.value,true)});
+jumpP.addEventListener("change",()=>{if(jumpP.value!=="")selectPerson(+jumpP.value)});
+Object.values(parts).forEach(g=>{const mats=[];g.traverse(o=>{if(o.isMesh){o.material=o.material.clone();mats.push(o.material);o.material.userData={o:o.material.opacity,t:o.material.transparent,dw:o.material.depthWrite}}});g.userData.mats=mats;g.userData.a=1});
+function setGhost(g,a){if(g.userData.a===a)return;g.userData.a=a;g.userData.mats.forEach(m=>{const t=a<.99;m.transparent=t||m.userData.t;m.opacity=m.userData.o*a;m.depthWrite=t?false:m.userData.dw;m.needsUpdate=true})}
+let selKeys=[],iso=false,fly=null,selBox=null;
+function applyGhosts(){Object.entries(parts).forEach(([k,g])=>{let a=1;if(iso&&selKeys.length&&!selKeys.includes(k))a=.12;else if(cfg.wiring&&!selKeys.length&&!["wiring","control","pv","ai"].includes(k))a=.35;setGhost(g,a)})}
+function unionBox(keys){const b=new THREE.Box3();keys.forEach(k=>{if(parts[k].visible)b.union(new THREE.Box3().setFromObject(parts[k]))});return b}
+function flyTo(keys,mult){const b=unionBox(keys);if(b.isEmpty())return;const c=b.getCenter(new THREE.Vector3());const sz=Math.max(.25,b.getSize(new THREE.Vector3()).length());const dir=camera.position.clone().sub(controls.target).normalize();if(dir.y<.25){dir.y=.25;dir.normalize()}fly={t:c,p:c.clone().addScaledVector(dir,Math.max(.6,sz*mult))}}
+controls.addEventListener("start",()=>{fly=null});
+function showInfo(own,name,rows){$("#iOwn").textContent=own;$("#iName").textContent=name;["iDoes","iParts","iBuild","iMetric"].forEach((id,i)=>{$("#"+id).textContent=rows[i][1];$("#d"+(i+1)).textContent=rows[i][0]});$("#info").classList.add("open")}
+function select(k,doFly){resetCopy();if(k==="wiring"&&!cfg.wiring){cfg.wiring=true;syncUI()}selKeys=[k];jumpP.value="";jump.value=k;const I=INFO[k];const who=PEOPLE.find(p=>p.c===I.o);
+ showInfo(I.o+(who?" · "+who.n:""),I.n,[["What it does",I.d],["Key parts",I.p],["Build tip",I.b],["We measure",I.m]]);
+ setBox();if(doFly){iso=true;$("#pIso").setAttribute("aria-pressed","true");flyTo([k],1.6)}applyGhosts();$("#hint").style.opacity=0}
+function selectPerson(i){resetCopy();const P=PEOPLE[i];if(P.k.includes("wiring")&&!cfg.wiring){cfg.wiring=true;syncUI()}selKeys=P.k.slice();jump.value="";
+ showInfo(P.c+" · "+P.n,P.n.split(" ")[0]+"’s part",[["Topic",P.t],["Builds",P.k.map(k=>INFO[k].n).join(", ")],["Area",P.a],["We measure",P.m]]);
+ setBox();iso=true;$("#pIso").setAttribute("aria-pressed","true");flyTo(selKeys,1.5);applyGhosts()}
+function setBox(){if(selBox){scene.remove(selBox);selBox=null}selBox=new THREE.Box3Helper(unionBox(selKeys),new THREE.Color(0xffb020));scene.add(selBox)}
+function deselect(){resetCopy();selKeys=[];iso=false;jump.value="";jumpP.value="";$("#info").classList.remove("open");if(selBox){scene.remove(selBox);selBox=null}$("#pIso").setAttribute("aria-pressed","false");applyGhosts()}
+$("#infoClose").addEventListener("click",deselect);
+document.addEventListener("keydown",e=>{if(e.key==="Escape")deselect()});
+$("#pIso").addEventListener("click",()=>{if(!selKeys.length)return;iso=!iso;$("#pIso").setAttribute("aria-pressed",String(iso));applyGhosts()});
+$("#pBack").addEventListener("click",()=>{deselect();fly={t:HOME_T.clone(),p:HOME_P.clone()}});
+let copyG=null,copyOff=0,copyTarget=0,copySpread=false,copyAmt=0;
+const copyLab=document.createElement("div");copyLab.className="lab copy";copyLab.style.display="none";$("#labels").appendChild(copyLab);
+function prepExplode(g){g.updateMatrixWorld(true);const gb=new THREE.Box3().setFromObject(g);const pc=gb.getCenter(new THREE.Vector3());const bs=Math.max(.1,gb.getSize(new THREE.Vector3()).length());const list=[];
+ g.traverse(o=>{if(!o.isMesh||o.userData.floor)return;const wc=new THREE.Box3().setFromObject(o).getCenter(new THREE.Vector3());const d=wc.clone().sub(pc);const off=d.clone().multiplyScalar(1.2);if(d.length()>1e-4)off.addScaledVector(d.clone().normalize(),.1*bs);else off.set(0,.1*bs,0);off.y=Math.max(0,off.y);const p=o.parent;const a=p.worldToLocal(wc.clone()),b=p.worldToLocal(wc.clone().add(off));list.push({o,base:o.position.clone(),off:b.sub(a)})});
+ g.userData.exp=list}
+function resetCopy(){if(copyG){scene.remove(copyG);copyG=null}copyLab.style.display="none";copySpread=false;copyAmt=0;$("#pSpread").hidden=true;$("#pSpread").setAttribute("aria-pressed","false");$("#pSpread").textContent="Spread its pieces";$("#pCopy").setAttribute("aria-pressed","false");$("#pCopy").textContent="Pull out a copy";$("#info").classList.remove("compact")}
+function makeCopy(){const bx=unionBox(selKeys);copyG=new THREE.Group();const inner=new THREE.Group();copyG.add(inner);
+ selKeys.forEach(k=>{const c=parts[k].clone(true);c.traverse(o=>{if(o.isMesh){o.material=o.material.clone();o.material.opacity=o.material.userData.o;o.material.transparent=o.material.userData.t;o.material.depthWrite=o.material.userData.dw}});inner.add(c)});
+ const sz=bx.getSize(new THREE.Vector3()),ctr=bx.getCenter(new THREE.Vector3());
+ inner.position.y=Y0-bx.min.y+.002; // sit the copy on the desk
+ const f=new THREE.Mesh(new THREE.PlaneGeometry(sz.x+.15,sz.z+.15),new THREE.MeshBasicMaterial({color:0xffb020,transparent:true,opacity:.2,depthWrite:false}));f.rotation.x=-Math.PI/2;f.position.set(ctr.x,Y0+.003,ctr.z);f.userData.floor=true;copyG.add(f);
+ copyTarget=.48-bx.min.x;copyOff=0;scene.add(copyG);prepExplode(inner);copyG.userData.box=bx;copyG.userData.inner=inner;
+ copyLab.innerHTML="<b>Copy</b>"+$("#iName").textContent;copyLab.style.display=""}
+$("#pCopy").addEventListener("click",()=>{if(!selKeys.length)return;
+ if(!copyG){makeCopy();iso=false;$("#pIso").setAttribute("aria-pressed","false");applyGhosts();$("#pCopy").setAttribute("aria-pressed","true");$("#pCopy").textContent="Put the copy away";$("#pSpread").hidden=false;$("#info").classList.add("compact");
+  const b=copyG.userData.box,c=b.getCenter(new THREE.Vector3());c.x+=copyTarget;c.y=Y0+(b.max.y-b.min.y)/2;const t=c.clone().lerp(new THREE.Vector3(0,Y0+.4,0),.35);const sz=b.getSize(new THREE.Vector3()).length();fly={t,p:t.clone().add(new THREE.Vector3(.5,.7,1.4).normalize().multiplyScalar(Math.max(1.7,sz*3)))}}
+ else{resetCopy();flyTo(selKeys,1.6)}});
+$("#pSpread").addEventListener("click",()=>{if(!copyG)return;copySpread=!copySpread;$("#pSpread").setAttribute("aria-pressed",String(copySpread));$("#pSpread").textContent=copySpread?"Close up its pieces":"Spread its pieces"});
+const ray=new THREE.Raycaster(),mv=new THREE.Vector2();let downAt=null;
+renderer.domElement.addEventListener("pointerdown",e=>{downAt=[e.clientX,e.clientY];$("#hint").style.opacity=0});
+renderer.domElement.addEventListener("pointerup",e=>{if(!downAt)return;const d=Math.hypot(e.clientX-downAt[0],e.clientY-downAt[1]);downAt=null;if(d>6)return;
+ const r=renderer.domElement.getBoundingClientRect();mv.set((e.clientX-r.left)/r.width*2-1,-(e.clientY-r.top)/r.height*2+1);ray.setFromCamera(mv,camera);
+ if(copyG&&ray.intersectObject(copyG,true).length)return;
+ const hits=ray.intersectObjects(Object.values(parts).filter(g=>g.visible),true);
+ for(const h of hits){if(!h.object.visible||(h.object.material&&h.object.material.opacity<.3))continue;let o=h.object;while(o&&!(o.userData&&o.userData.key))o=o.parent;if(o){select(o.userData.key,false);return}}
+ deselect()});
+
+/* UI */
+function syncUI(){document.querySelectorAll(".seg[data-key]").forEach(s=>s.querySelectorAll("button").forEach(b=>b.setAttribute("aria-pressed",String(cfg[s.dataset.key]===b.dataset.v))));
+ document.querySelectorAll("input[type=checkbox][data-key]").forEach(i=>i.checked=!!cfg[i.dataset.key]);
+ cutaway.forEach(m=>m.visible=!cfg.cutaway);door.visible=!cfg.cutaway;parts.wiring.visible=cfg.wiring;$("#wLegend").hidden=!cfg.wiring;applyGhosts();env()}
+document.querySelectorAll(".seg[data-key]").forEach(s=>s.addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;cfg[s.dataset.key]=b.dataset.v;syncUI()}));
+document.querySelectorAll("input[type=checkbox][data-key]").forEach(i=>i.addEventListener("change",()=>{cfg[i.dataset.key]=i.checked;syncUI()}));
+function env(){const n=cfg.wx==="night",r=cfg.wx==="rain";
+ scene.background=lin(n?0x2a2e33:r?0xd6d6cf:0xe9e4d6);sun.intensity=n?.05:r?.45:1.15;hemi.intensity=n?.35:.8;
+ $("#kSrc").textContent=n?"Wax, then silica gel (sealed)":r?"Sun (weak) + wax":"Sun";
+ $("#kZ3").textContent=n?"35 °C":r?"38 °C":"42 °C";$("#kZ2").textContent=n?"38 °C":r?"44 °C":"56 °C";$("#kZ1").textContent=n?"40 °C":r?"48 °C":"64 °C";
+ gelFace.material.color.copy(lin(0xe0821e)).lerp(lin(0x4f9a5a),n?.6:.1)}
+
+/* ================= batch cycle ================= */
+const PROD=[{n:"sweet potato chips",fresh:0xe9a35a,dried:0xd18d48,leaf:false},{n:"tomato",fresh:0xd23a24,dried:0x6e2414,leaf:false},{n:"moringa leaves",fresh:0x4f8f2e,dried:0x3c6b2a,leaf:true}];
+const items=[];  // pieces lying on belts: {m, belt, x, z}
+const bits=[];
+const sliceG=new THREE.CylinderGeometry(.022,.022,.005,12),wholeG=new THREE.SphereGeometry(.03,12,10),leafG=new THREE.BoxGeometry(.04,.003,.022);
+function addBit(path,mat,dur,geo,onDone){const m=new THREE.Mesh(geo,mat);m.castShadow=true;scene.add(m);bits.push({m,path:path.map(p=>p.clone()),t:0,dur,onDone})}
+function stepBits(dt){for(let i=bits.length-1;i>=0;i--){const b=bits[i];b.t+=dt/b.dur;if(b.t>=1){scene.remove(b.m);bits.splice(i,1);if(b.onDone)b.onDone();continue}
+ const n=b.path.length-1,s=Math.min(.9999,b.t)*n,k=Math.floor(s),f=s-k;const e=f*f*(3-2*f);b.m.position.lerpVectors(b.path[k],b.path[k+1],e);b.m.rotation.y+=dt*3}}
+const matFresh=PROD.map(p=>std(p.fresh,0,.5)),matDry=PROD.map(p=>std(p.dried,0,.8));
+let drawerG=[0,0,0];
+function say(t){$("#now").textContent=t}
+const wait=ms=>new Promise(r=>setTimeout(r,ms));
+let running=false,beltMove=[0,0,0],bucketY=RECV_Y,bucketTiltT=0,jogT=0,dryness=[0,0,0],rejKick=0;
+function moveBelt(i,dx,ms){return new Promise(res=>{const st=performance.now();const xs=items.filter(it=>it.belt===i).map(it=>[it,it.x]);
+ (function f(){const k=Math.min(1,(performance.now()-st)/ms);xs.forEach(([it,x0])=>it.x=x0+dx*k);beltMove[i]=dx>0?1:-1;if(k<1)requestAnimationFrame(f);else{beltMove[i]=0;res()}})()})}
+function moveBucket(y,ms){return new Promise(res=>{const y0=bucketY,st=performance.now();(function f(){const k=Math.min(1,(performance.now()-st)/ms);const e=k*k*(3-2*k);bucketY=y0+(y-y0)*e;if(k<1)requestAnimationFrame(f);else res()})()})}
+async function loadBelt(i){const P=PROD[i];const z0=[-.09,-.03,.03,.09];
+ for(let round=0;round<3;round++){
+  say("Sorting "+P.n+": one piece at a time under the camera"+(P.leaf?" (leaves skip the slicer).":"; bad ones drop into the reject cup."));
+  const good=[];
+  for(let k=0;k<2;k++){const bad=!P.leaf&&round===1&&k===1;
+   await new Promise(res=>{const path=[V(HX,.95,0),V(HX,.83,0),V(HX,.765,0),V(HX+.06,.745,0),V(HX+.1,.725,0)].concat(bad?[V(-.22,.69,0),V(-.3,.5,0),V(HX-.04,.42,0)]:[V(HX+.13,.67,0)]);
+    if(bad)setTimeout(()=>rejKick=.5,900);addBit(path,bad?M.bad:matFresh[i],1.3,P.leaf?leafG:wholeG,()=>{if(!bad)good.push(1);res()})});}
+  // slices (or leaves) fall into the lift bucket waiting at the slicer
+  const n=good.length*2;
+  await Promise.all(Array.from({length:n},(_,j)=>new Promise(res=>setTimeout(()=>addBit([V(HX+.15,.58,0),V(LIFT_X+.01,RECV_Y+.03,(j%4-1.5)*.03)],matFresh[i],.45,P.leaf?leafG:sliceG,res),j*90))));
+  say("Lift carries the bucket to belt "+(i+1)+" and tips it onto the belt’s left end.");
+  await moveBucket(BELT_Y[i]+.03,900);bucketTiltT=1;
+  for(let j=0;j<n;j++){const z=z0[j%4]+(Math.random()-.5)*.02;const x=BX0+.03+(j>=4?.05:0);
+   const m=new THREE.Mesh(P.leaf?leafG:sliceG,matFresh[i].clone());m.castShadow=true;scene.add(m);const it={m,belt:i,x,z,fly:0};items.push(it)}
+  await wait(500);bucketTiltT=0;
+  say("Belt "+(i+1)+" creeps right so the next pieces land on a clear spot.");
+  await moveBelt(i,.06,800);await moveBucket(RECV_Y,700)}}
+async function unloadBelt(i){say("Belt "+(i+1)+" is dry (weight stopped falling). It runs forward; pieces drop down the chute into drawer "+(i+1)+".");
+ const xs=items.filter(it=>it.belt===i);
+ await moveBelt(i,.3,2600);}
+async function runBatch(){if(running)return;running=true;$("#run").disabled=true;
+ for(const i of [2,1,0])await loadBelt(i);
+ say("Drying. Each zone holds its own temperature; belts jog under the combs every half hour to turn the pieces.");
+ for(let k=0;k<3;k++){await Promise.all([0,1,2].map(i=>moveBelt(i,.025,500)));await Promise.all([0,1,2].map(i=>moveBelt(i,-.025,500)));
+  for(let s=0;s<20;s++){dryness=dryness.map((d,i)=>Math.min(1,d+[.012,.012,.02][i]));await wait(40)}}
+ dryness=[1,1,1];await wait(400);
+ for(const i of [2,1,0])await unloadBelt(i);
+ say("Batch done: three produce dried and sealed in three separate drawers. The phone shows each drawer’s weight and days of safe storage.");
+ running=false;$("#run").disabled=false}
+$("#run").addEventListener("click",runBatch);
+$("#reset").addEventListener("click",()=>{if(running)return;items.forEach(it=>scene.remove(it.m));items.length=0;drawerG=[0,0,0];dryness=[0,0,0];drawerFill.forEach(f=>f.visible=false);say("Press “Run a batch” to watch sorting, loading, drying and unloading.")});
+function updateItems(){for(let k=items.length-1;k>=0;k--){const it=items[k];const i=it.belt;const y=BELT_Y[i];
+ if(it.x>BX1+.005){ // falls off the right end, down the chute, into its drawer
+  scene.remove(it.m);items.splice(k,1);const dy=DR_Y[i];
+  addBit([V(BX1+.01,y+.01,it.z),V(CH_X1+.04,y-.03,it.z*.6),V(DR_X-.02,dy+DR_H+.02,it.z*.5),V(DR_X,dy+.01,it.z*.5)],matDry[i],.6,PROD[i].leaf?leafG:sliceG,()=>{drawerG[i]+=12;drawerFill[i].visible=true;drawerFill[i].position.y=H(dy+.004+Math.min(.09,drawerG[i]*.0007))});continue}
+ it.m.position.set(it.x,H(y+.005),it.z);it.m.material.color.copy(lin(PROD[i].fresh)).lerp(lin(PROD[i].dried),dryness[i]);const d=dryness[i];it.m.scale.set(1-.25*d,1,1-.25*d)}}
+
+/* ================= loop ================= */
+function resize(){const w=stage.clientWidth,h=stage.clientHeight;renderer.setSize(w,h,false);camera.aspect=w/h;camera.updateProjectionMatrix()}
+window.addEventListener("resize",resize);resize();
+const reduce=window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+let last=performance.now();const v=new THREE.Vector3();
+function frame(now){const dt=Math.max(0,Math.min(.05,(now-last)/1000));last=now;
+ stepBits(dt);updateItems();
+ bucketG.position.y=H(bucketY);bucketTilt.rotation.z+=((bucketTiltT?-1.1:0)-bucketTilt.rotation.z)*Math.min(1,dt*8);
+ screw.rotation.y+=dt*(Math.abs(bucketY-RECV_Y)>.002?8:0);
+ rollers.forEach(R=>R.r.rotation.y+=dt*beltMove[R.i]*10);
+ if(rejKick>0){rejKick-=dt;rejFlap.rotation.z=.7}else rejFlap.rotation.z=0;
+ if(running&&!reduce)wheel.rotation.y+=dt*1.5;
+ const night=cfg.wx==="night",on=cfg.air;
+ dampers.forEach(d=>d.rotation.x=on&&!night?.9:0);
+ if(on&&!night&&!reduce)blades.rotation.x+=dt*20;
+ dots.forEach(d=>{d.visible=on;if(!on)return;let t=d.userData.t+(reduce?0:dt*.05);if(t>=1)t-=1;d.userData.t=t;
+  if(night){gelPath.getPointAt(t,v);v.z+=d.userData.o*.12;d.position.copy(v);d.material.color.copy(t>.1&&t<.35?zoneCol[2]:cWet);return}
+  airP[d.userData.z].getPointAt(t,v);v.z+=d.userData.o*(t>.55&&t<.8?.22:.06);v.x+=t>.55&&t<.8?d.userData.o*.2:0;d.position.copy(v);
+  const hot=zoneCol[d.userData.z];if(t<.05)d.material.color.copy(cCold);else if(t<.4)d.material.color.copy(cCold).lerp(hot,cfg.wx==="rain"?.5:Math.min(1,(t-.05)/.25));else d.material.color.copy(hot).lerp(cWet,Math.min(1,(t-.6)/.25))});
+ $("#kBin").textContent=drawerG.map(g=>Math.round(g)).join(" / ")+" g";
+ if(copyG){copyOff+=(copyTarget-copyOff)*.08;copyG.position.x=copyOff;copyAmt+=((copySpread?1:0)-copyAmt)*.1;const L=copyG.userData.inner.userData.exp;if(L)L.forEach(e=>e.o.position.copy(e.base).addScaledVector(e.off,copyAmt*.8));
+  const b=copyG.userData.box;v.set((b.min.x+b.max.x)/2+copyOff,Y0+(b.max.y-b.min.y)+.06,(b.min.z+b.max.z)/2).project(camera);if(v.z<1){copyLab.style.display="";copyLab.style.left=((v.x+1)/2*stage.clientWidth)+"px";copyLab.style.top=((1-v.y)/2*stage.clientHeight)+"px"}else copyLab.style.display="none"}
+ if(fly){controls.target.lerp(fly.t,.08);camera.position.lerp(fly.p,.08);if(camera.position.distanceTo(fly.p)<.003)fly=null}
+ if(selBox&&selKeys.length)selBox.box.copy(unionBox(selKeys));
+ controls.update();renderer.render(scene,camera);
+ const W=stage.clientWidth,Hh=stage.clientHeight;
+ labEls.forEach(L=>{const g=parts[L.k];if(!cfg.labels||!g.visible||(iso&&selKeys.length&&!selKeys.includes(L.k))||(cfg.wiring&&!selKeys.length&&!["wiring","control","pv","ai"].includes(L.k))){L.el.style.display="none";return}
+  v.copy(L.p).project(camera);if(v.z>1||Math.abs(v.x)>1.05||Math.abs(v.y)>1.05){L.el.style.display="none";return}
+  L.el.style.display="";L.el.style.left=((v.x+1)/2*W)+"px";L.el.style.top=((1-v.y)/2*Hh)+"px"});
+ requestAnimationFrame(frame)}
+syncUI();
+requestAnimationFrame(frame);
+setTimeout(()=>{$("#hint").style.opacity=0},7000);
+})();
+</script>
+</body>
+</html>
